@@ -1,8 +1,9 @@
 # GA4 Daily Report (auto-generated)
-# Generated: 2026-11-30 11:35:40 CST
-# Workflow run: 46348009422
+# Generated: 2026-12-01 11:43:37 CST
+# Workflow run: 46570570220
 # Source: .github/workflows/ga4-daily.yml
 # ---
+[window override] 2026-11-01 ~ 2026-11-30
 ============================================================
   Cathay Tales GA4 数据简报
   Property ID: 540045995
@@ -11,14 +12,14 @@
 
 📊 概览 (2026-11-01 ~ 2026-11-30)
 ------------------------------------------------------------
-  活跃用户 (Active Users)     : 441
-  新用户 (New Users)          : 440
-  会话数 (Sessions)           : 505
-  页面浏览 (Page Views)       : 595
-  每会话 PV (Pages/Session)   : 1.18
-  人均参与时长                 : 21.1 秒 (0.4 分)
-  参与率 (Engagement Rate)    : 15.2%
-  跳出率 (Bounce Rate)        : 84.8%
+  活跃用户 (Active Users)     : 457
+  新用户 (New Users)          : 456
+  会话数 (Sessions)           : 521
+  页面浏览 (Page Views)       : 611
+  每会话 PV (Pages/Session)   : 1.17
+  人均参与时长                 : 20.4 秒 (0.3 分)
+  参与率 (Engagement Rate)    : 15.0%
+  跳出率 (Bounce Rate)        : 85.0%
 
 📈 每日趋势 (2026-11-01 ~ 2026-11-30)
 ------------------------------------------------------------
@@ -52,13 +53,13 @@
   2026-11-27         16       16       16       34
   2026-11-28         20       19       21       39
   2026-11-29         27       27       29       28
-  2026-11-30          3        3        3        3
+  2026-11-30         19       19       19       19
 
 📄 Top 10 页面 (2026-11-01 ~ 2026-11-30)
 ------------------------------------------------------------
    1. /
       Cathay Tales — Classical Chinese Tales i
-      PV=102  独立访客=90  人均停留=7s
+      PV=105  独立访客=93  人均停留=7s
    2. /posts/the-fox-woman-who-kept-her-vow
       The Fox Woman Who Kept Her Vow: A Tang D
       PV=49  独立访客=23  人均停留=93s
@@ -67,7 +68,7 @@
       PV=22  独立访客=16  人均停留=57s
    4. /posts/the-fox-girl-who-laughed-at-everything
       The Fox Girl Who Laughed at Everything: 
-      PV=18  独立访客=10  人均停留=11s
+      PV=19  独立访客=11  人均停留=10s
    5. /posts/the-two-hundred-year-old-fox-who-refused-to-seduce
       The Two-Hundred-Year-Old Fox Who Refused
       PV=17  独立访客=14  人均停留=6s
@@ -93,12 +94,12 @@
   /posts/the-fox-woman-who-kept-her-vow           49   23  109.7s   53.1% 🔥 13.8
   /posts/the-chrysanthemum-wife-who-sold-flowe    12    9  209.2s   45.5% 🔥 22.9
   /hubs/fox-spirits                               22   16   56.8s   38.1% 🔥 10.9
-  /                                              102   90    8.4s   64.0% 🔻  4.3
-  /posts/the-sheep-trader-who-slept-above-a-gr     7    6  109.2s   71.4% 🔥 12.0
+  /                                              105   93    8.2s   65.0% 🔻  4.2
+  /posts/the-sheep-trader-who-slept-above-a-gr     8    7   94.0s   75.0% 🔥 10.3
   /posts/the-fox-wife-who-raised-her-in-laws       6    4  125.8s   16.7% 🔥 18.8
   /posts/the-night-the-foxes-tried-to-saw-down    13    8   40.6s   55.6% ✓   7.8
   /posts/the-fox-scholar-who-passed-the-immort     2    2  154.0s   50.0% 🔥 17.8
-  /posts/the-fox-girl-who-laughed-at-everythin    18   10   23.2s   70.6% 🔻  4.9
+  /posts/the-fox-girl-who-laughed-at-everythin    19   11   21.1s   72.2% 🔻  4.5
   /posts/the-flies-that-pointed-to-the-killer      4    4   47.2s   75.0% ✓   6.4
   /hubs/love-across-death                         12    9   12.6s   50.0% ✓   6.0
   /posts/the-curly-bearded-stranger               13   11    8.9s   76.9% 🔻  3.1
@@ -108,32 +109,32 @@
   /posts/the-tavern-daughter-who-came-back-fro     1    1   50.0s    0.0% 🔥 14.2
   /posts/the-bones-that-turned-black-after-bur     2    2   23.0s   50.0% ✓   6.9
   /posts/the-consort-behind-the-curtain            2    2   22.0s   50.0% ✓   6.8
-  /posts/the-boy-who-followed-his-soul             2    2   20.5s   50.0% ✓   6.7
+  /posts/the-boy-who-followed-his-soul             3    3   13.7s   66.7% 🔻  4.5
   /hubs/taoist-marvels                             7    6    6.7s   57.1% 🔻  4.8
 
 🛬 Top 15 着陆页（用户进站第一页 = SEO/外链入口）
 ----------------------------------------------------------------------
   路径                                                会话     用户      参与率       人均
-  /                                                 90     85   31.1%   49.3s
+  /                                                 93     88   30.1%   47.7s
   /posts/the-fox-woman-who-kept-her-vow             38     22   52.6%  116.9s
-  (not set)                                         16      7    0.0%    1.6s
+  (not set)                                         17      7    0.0%    1.6s
+  /posts/the-fox-girl-who-laughed-at-everythin      13      9   15.4%   24.9s
   /posts/the-curly-bearded-stranger                 12     11   25.0%    9.5s
-  /posts/the-fox-girl-who-laughed-at-everythin      12      8   16.7%   28.0s
   /posts/the-painted-skin                           12     12    0.0%    0.0s
   /posts/the-two-hundred-year-old-fox-who-refu      12     12    8.3%    3.5s
   /posts/the-fisherman-who-drank-with-a-ghost       10      4    0.0%    0.5s
   /hubs/fox-spirits                                  9      9   11.1%    6.8s
   /posts/the-fox-bride-and-the-stolen-cup            8      8    0.0%    0.0s
-  /posts/the-sheep-trader-who-slept-above-a-gr       7      6   28.6%  109.2s
-  /posts/the-young-man-who-sold-a-ghost              7      6    0.0%    1.7s
+  /posts/the-sheep-trader-who-slept-above-a-gr       8      7   25.0%   94.0s
+  /posts/the-young-man-who-sold-a-ghost              8      7    0.0%    1.9s
+  /posts/the-ghost-who-kept-her-lover-alive          7      7    0.0%    0.0s
   /hubs/afterlife-and-underworld                     6      6   33.3%    2.8s
   /hubs/love-across-death                            6      6   16.7%    0.0s
-  /posts/the-chrysanthemum-wife-who-sold-flowe       6      6   16.7%   31.7s
 
 🚀 Top 10 流量来源 (2026-11-01 ~ 2026-11-30)
 ------------------------------------------------------------
   来源 / 媒介                                   会话       用户       参与会话
-  (direct) / (none)                        385      382         18
+  (direct) / (none)                        401      398         19
   google / organic                          54       30         28
   online.uwest.edu / referral               31        9         14
   chatgpt.com / ai-assistant                25       16         16
@@ -154,9 +155,9 @@
 🔍 来源 × 国家交叉 (Top 20, 2026-11-01 ~ 2026-11-30)
 ----------------------------------------------------------------------
   来源                   国家                       会话     用户     参与       人均时长
-  (direct)             Singapore               228    226      1      0.2s
-  (direct)             United States            48     48      4      2.8s
-  (direct)             China                    42     42      0      0.0s
+  (direct)             Singapore               234    232      1      0.2s
+  (direct)             United States            51     51      4      2.8s
+  (direct)             China                    47     47      1      0.0s
   online.uwest.edu     United States            31      9     14    116.4s
   google               United States            16      8     12    144.6s
   google               Singapore                11      4      4    363.5s
@@ -168,39 +169,38 @@
   google               Australia                 4      2      0      0.0s
   google               Canada                    4      4      2     13.8s
   (direct)             (not set)                 3      3      0      0.0s
+  (direct)             Argentina                 3      3      1      9.3s
   (direct)             Bangladesh                3      3      0      0.7s
   (direct)             Indonesia                 3      3      1      0.0s
   (direct)             South Africa              3      3      1      3.7s
   (direct)             United Kingdom            3      3      1     10.3s
   (direct)             Venezuela                 3      3      1      7.0s
-  (direct)             Vietnam                   3      3      0      4.0s
 
 🌏 Top 10 国家 (2026-11-01 ~ 2026-11-30)
 ------------------------------------------------------------
-   1. Singapore                 用户=   231  会话=   240
-   2. United States             用户=    68  会话=   103
-   3. China                     用户=    45  会话=    45
+   1. Singapore                 用户=   237  会话=   246
+   2. United States             用户=    71  会话=   106
+   3. China                     用户=    50  会话=    50
    4. Brazil                    用户=     9  会话=     9
    5. Germany                   用户=     8  会话=     8
    6. Canada                    用户=     7  会话=     9
    7. Indonesia                 用户=     5  会话=     9
    8. Taiwan                    用户=     5  会话=     6
-   9. India                     用户=     4  会话=     6
-  10. United Kingdom            用户=     4  会话=     4
+   9. Argentina                 用户=     4  会话=     4
+  10. India                     用户=     4  会话=     6
 
 👥 新 vs 老用户对比（粘性指标）
 ----------------------------------------------------------------------
   类型                  用户     会话    PV       人均时长     人均PV
-  new                441    442   493     11.1s     1.12
+  new                457    458   509     10.8s     1.11
   returning           22     36    83    199.2s     3.77
-  (unknown)            0      2     1      0.0s     0.00
-  (not set)            0     25    18      0.0s     0.00
+  (not set)            0     27    19      0.0s     0.00
 
 📱 设备分布 (2026-11-01 ~ 2026-11-30)
 ------------------------------------------------------------
-  desktop      用户=   386 (87.1%)  会话=   433
-  mobile       用户=    55 (12.4%)  会话=    70
-  tablet       用户=     2 (0.5%)  会话=     4
+  desktop      用户=   401 (87.4%)  会话=   448
+  mobile       用户=    56 (12.2%)  会话=    71
+  tablet       用户=     2 (0.4%)  会话=     4
 
 🕐 24 小时流量分布（UTC，北京时间 +8）
 ----------------------------------------------------------------------
@@ -218,23 +218,23 @@
     10   18:00    22    23   26  ████████████████
     11   19:00    32    33   46  ██████████████████████████████
     12   20:00    28    28   35  ██████████████████████
-    13   21:00    21    24   37  ████████████████████████
+    13   21:00    23    26   39  █████████████████████████
     14   22:00    26    27   29  ██████████████████
-    15   23:00    19    22   23  ███████████████
+    15   23:00    21    24   25  ████████████████
     16    0:00    16    19   19  ████████████
     17    1:00    28    30   32  ████████████████████
-    18    2:00    27    28   29  ██████████████████
-    19    3:00    18    18   19  ████████████
+    18    2:00    28    29   30  ███████████████████
+    19    3:00    19    19   20  █████████████
     20    4:00    22    24   24  ███████████████
-    21    5:00    21    21   20  █████████████
-    22    6:00    26    26   29  ██████████████████
-    23    7:00    24    24   26  ████████████████
+    21    5:00    28    28   27  █████████████████
+    22    6:00    29    29   31  ████████████████████
+    23    7:00    25    25   27  █████████████████
 
 📅 周几流量分布（0=周日, 6=周六）
 ----------------------------------------------------------------------
   星期        用户    会话    PV       人均时长  柱状(PV)
   周日       123   134   140      5.1s  █████████████████████████
-  周一        81    88    89      4.6s  ███████████████
+  周一        97   104   105      4.0s  ██████████████████
   周二        51    56    63      3.4s  ███████████
   周三        52    57    65     44.6s  ███████████
   周四        53    66    96     58.4s  █████████████████
@@ -288,6 +288,9 @@
   2026-11-29 | China                  users=  10 sess=  10 eng=  0
   2026-11-29 | Singapore              users=   5 sess=   6 eng=  0
   2026-11-29 | Brazil                 users=   3 sess=   3 eng=  0
+  2026-11-30 | China                  users=   6 sess=   6 eng=  1
+  2026-11-30 | Singapore              users=   6 sess=   6 eng=  0
+  2026-11-30 | United States          users=   3 sess=   3 eng=  0
 
 🎯 增长信号分析（旺财自动总结）
 ----------------------------------------------------------------------
@@ -296,10 +299,10 @@
     /posts/the-chrysanthemum-wife-who-sold-flowers-and 质量22.9 停留209s PV12
     /posts/the-fox-wife-who-raised-her-in-laws         质量18.8 停留126s PV6
     /posts/the-fox-woman-who-kept-her-vow              质量13.8 停留110s PV49
-    /posts/the-sheep-trader-who-slept-above-a-green-ha 质量12.0 停留109s PV7
+    /posts/the-sheep-trader-who-slept-above-a-green-ha 质量10.3 停留94s PV8
 
   🔻 哑火警告（流量有但质量低，需复盘标题/开篇/选材）：
-    /posts/the-fox-girl-who-laughed-at-everything      质量4.9 停留23s PV18
+    /posts/the-fox-girl-who-laughed-at-everything      质量4.5 停留21s PV19
     /posts/the-two-hundred-year-old-fox-who-refused-to 质量3.2 停留6s PV17
     /posts/the-curly-bearded-stranger                  质量3.1 停留9s PV13
     /posts/the-fox-bride-and-the-stolen-cup            质量2.8 停留1s PV13
