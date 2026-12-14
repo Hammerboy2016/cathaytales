@@ -1,35 +1,28 @@
 # GA4 Daily Report (auto-generated)
-# Generated: 2026-12-07 11:40:17 CST
-# Workflow run: 47743934522
+# Generated: 2026-12-14 18:03:57 CST
+# Workflow run: 49260792417
 # Source: .github/workflows/ga4-daily.yml
 # ---
 ============================================================
   Cathay Tales GA4 数据简报
   Property ID: 540045995
-  日期范围: 2026-11-08 ~ 2026-12-07
+  日期范围: 2026-11-15 ~ 2026-12-14
 ============================================================
 
-📊 概览 (2026-11-08 ~ 2026-12-07)
+📊 概览 (2026-11-15 ~ 2026-12-14)
 ------------------------------------------------------------
-  活跃用户 (Active Users)     : 428
-  新用户 (New Users)          : 427
-  会话数 (Sessions)           : 477
-  页面浏览 (Page Views)       : 542
-  每会话 PV (Pages/Session)   : 1.14
-  人均参与时长                 : 18.3 秒 (0.3 分)
-  参与率 (Engagement Rate)    : 14.9%
-  跳出率 (Bounce Rate)        : 85.1%
+  活跃用户 (Active Users)     : 491
+  新用户 (New Users)          : 490
+  会话数 (Sessions)           : 531
+  页面浏览 (Page Views)       : 596
+  每会话 PV (Pages/Session)   : 1.12
+  人均参与时长                 : 13.4 秒 (0.2 分)
+  参与率 (Engagement Rate)    : 15.1%
+  跳出率 (Bounce Rate)        : 84.9%
 
-📈 每日趋势 (2026-11-08 ~ 2026-12-07)
+📈 每日趋势 (2026-11-15 ~ 2026-12-14)
 ------------------------------------------------------------
   日期                 活跃      新用户       会话       PV
-  2026-11-08         16       16       16       20
-  2026-11-09         23       22       24       24
-  2026-11-10         10       10       12       13
-  2026-11-11         13       13       15       21
-  2026-11-12         12       11       14       14
-  2026-11-13          9        9        9        9
-  2026-11-14          7        7        7        7
   2026-11-15         15       15       16       18
   2026-11-16          8        8        9       12
   2026-11-17         13       13       13       13
@@ -52,206 +45,203 @@
   2026-12-04         22       22       24       24
   2026-12-05         32       32       32       34
   2026-12-06         27       27       27       27
-  2026-12-07         13       13       13       13
+  2026-12-07         36       36       37       37
+  2026-12-08         26       26       27       26
+  2026-12-09         14       14       14       14
+  2026-12-10         23       23       23       33
+  2026-12-11         18       18       18       18
+  2026-12-12         22       22       22       22
+  2026-12-13         21       21       21       21
+  2026-12-14          4        4        4        4
 
-📄 Top 10 页面 (2026-11-08 ~ 2026-12-07)
+📄 Top 10 页面 (2026-11-15 ~ 2026-12-14)
 ------------------------------------------------------------
    1. /
       Cathay Tales — Classical Chinese Tales i
-      PV=116  独立访客=110  人均停留=9s
+      PV=142  独立访客=138  人均停留=8s
    2. /posts/the-fox-woman-who-kept-her-vow
       The Fox Woman Who Kept Her Vow: A Tang D
-      PV=49  独立访客=24  人均停留=29s
-   3. /hubs/fox-spirits
-      Chinese Fox Spirits & Shapeshifters — Cl
-      PV=22  独立访客=16  人均停留=60s
-   4. /posts/the-fox-girl-who-laughed-at-everything
+      PV=52  独立访客=26  人均停留=27s
+   3. /posts/the-fox-girl-who-laughed-at-everything
       The Fox Girl Who Laughed at Everything: 
-      PV=20  独立访客=13  人均停留=8s
-   5. /posts/the-two-hundred-year-old-fox-who-refused-to-seduce
-      The Two-Hundred-Year-Old Fox Who Refused
-      PV=13  独立访客=11  人均停留=8s
-   6. /hubs/love-across-death
+      PV=25  独立访客=19  人均停留=6s
+   4. /hubs/fox-spirits
+      Chinese Fox Spirits & Shapeshifters — Cl
+      PV=20  独立访客=17  人均停留=44s
+   5. /hubs/love-across-death
       Chinese Ghost-Romance Tales: Love Across
-      PV=11  独立访客=8  人均停留=13s
-   7. /posts/the-fox-bride-and-the-stolen-cup
-      The Fox Bride and the Stolen Cup: A Qing
-      PV=10  独立访客=7  人均停留=2s
-   8. /posts/the-painted-skin
-      The Beauty Wearing a Painted Skin: A Qin
-      PV=10  独立访客=10  人均停留=0s
-   9. /posts/the-chrysanthemum-wife-who-sold-flowers-and-kept-her-name
-      The Chrysanthemum Wife Who Grew Rich Fro
-      PV=9  独立访客=6  人均停留=314s
-  10. /posts/the-night-the-foxes-tried-to-saw-down-a-tree
+      PV=11  独立访客=8  人均停留=5s
+   6. /posts/the-night-the-foxes-tried-to-saw-down-a-tree
       The Night the Foxes Tried to Saw Down a 
       PV=9  独立访客=6  人均停留=54s
+   7. /posts/the-scholar-who-died-to-take-the-exam
+      The Scholar Who Died to Take the Exam: A
+      PV=9  独立访客=9  人均停留=2s
+   8. /posts/the-two-hundred-year-old-fox-who-refused-to-seduce
+      The Two-Hundred-Year-Old Fox Who Refused
+      PV=9  独立访客=7  人均停留=13s
+   9. /hubs/afterlife-and-underworld
+      Chinese Afterlife & Underworld Tales — C
+      PV=8  独立访客=8  人均停留=5s
+  10. /posts/the-chrysanthemum-wife-who-sold-flowers-and-kept-her-name
+      The Chrysanthemum Wife Who Grew Rich Fro
+      PV=8  独立访客=6  人均停留=96s
 
 ⭐ Top 20 页面参与度（按总停留时长排）
 ----------------------------------------------------------------------
   路径                                              PV   UV       人均      跳出率      质量分
-  /posts/the-chrysanthemum-wife-who-sold-flowe     9    6  313.8s   37.5% 🔥 32.4
-  /posts/the-fox-woman-who-kept-her-vow           49   24   44.9s   58.0% ✓   7.9
-  /                                              116  110    9.2s   69.3% 🔻  3.8
-  /hubs/fox-spirits                               22   16   59.9s   38.1% 🔥 11.2
-  /posts/the-sheep-trader-who-slept-above-a-gr     5    4  164.5s   60.0% 🔥 17.7
-  /posts/the-fox-wife-who-raised-her-in-laws       3    1  493.0s    0.0% 🔥 51.1
+  /                                              142  138    8.7s   69.3% 🔻  3.8
+  /posts/the-fox-woman-who-kept-her-vow           52   26   41.5s   61.1% ✓   7.3
+  /posts/the-killer-who-walked-into-his-own-ex     1    1  904.0s    0.0% 🔥 85.3
+  /hubs/fox-spirits                               20   17   43.9s   40.0% ✓   9.7
+  /posts/the-chrysanthemum-wife-who-sold-flowe     8    6   96.5s   57.1% 🔥 12.3
+  /posts/the-fox-wife-who-raised-her-in-laws       4    2  246.5s   25.0% 🔥 28.0
   /posts/the-night-the-foxes-tried-to-saw-down     9    6   54.3s   57.1% ✓   8.8
-  /posts/the-fox-scholar-who-passed-the-immort     1    1  308.0s    0.0% 🔥 35.7
-  /posts/the-fox-girl-who-laughed-at-everythin    20   13   17.8s   73.7% 🔻  4.1
+  /posts/the-fox-girl-who-laughed-at-everythin    25   19   12.4s   79.2% 🔻  3.1
+  /posts/the-pedant-whose-ghost-friend-saw-no-     3    3   37.3s   66.7% ✓   6.4
   /hubs/hauntings                                  4    4   26.5s   50.0% ✓   7.2
-  /hubs/love-across-death                         11    8   13.1s   55.6% ✓   5.5
-  /posts/the-two-hundred-year-old-fox-who-refu    13   11    8.3s   75.0% 🔻  3.2
-  /hubs/afterlife-and-underworld                   7    6   11.5s   57.1% ✓   5.2
-  /posts/the-bones-that-turned-black-after-bur     2    2   23.0s   50.0% ✓   6.9
+  /posts/the-two-hundred-year-old-fox-who-refu     9    7   13.0s   62.5% 🔻  4.8
+  /posts/the-boy-who-followed-his-soul             4    4   14.8s   50.0% ✓   6.2
   /posts/the-cat-that-grew-fangs-in-the-moonli     1    1   45.0s    0.0% 🔥 13.8
-  /posts/the-consort-behind-the-curtain            2    2   22.0s   50.0% ✓   6.8
-  /posts/the-boy-who-followed-his-soul             3    3   13.7s   66.7% 🔻  4.5
-  /hubs/taoist-marvels                             8    7    5.7s   62.5% 🔻  4.2
-  /posts/the-scholar-whose-ghost-asked-the-anc     3    3   13.3s   66.7% 🔻  4.4
+  /classics/zizhi-tongjian/themes/                 2    1   44.0s    0.0% 🔥 13.7
+  /hubs/taoist-marvels                             4    4   10.0s   50.0% ✓   5.8
+  /posts/the-scholar-whose-ghost-asked-the-anc     1    1   40.0s    0.0% 🔥 13.3
+  /hubs/afterlife-and-underworld                   8    8    4.9s   75.0% 🔻  2.9
+  /hubs/love-across-death                         11    8    4.6s   66.7% 🔻  3.7
   /posts/the-white-snake-buried-beneath-thunde     6    6    5.3s   83.3% 🔻  2.1
+  /posts/the-governor-of-nanke                     2    2   15.5s   50.0% ✓   6.3
 
 🛬 Top 15 着陆页（用户进站第一页 = SEO/外链入口）
 ----------------------------------------------------------------------
   路径                                                会话     用户      参与率       人均
-  /                                                108    106   27.8%   42.7s
-  /posts/the-fox-woman-who-kept-her-vow             39     23   46.2%   49.0s
-  (not set)                                         14      5    0.0%    2.2s
-  /posts/the-fox-girl-who-laughed-at-everythin      14     11   14.3%   20.4s
-  /hubs/fox-spirits                                 10     10   20.0%    7.8s
-  /posts/the-painted-skin                           10     10    0.0%    0.0s
-  /posts/the-two-hundred-year-old-fox-who-refu      10     10   10.0%    4.2s
-  /posts/the-scholar-who-died-to-take-the-exam       7      7    0.0%    0.0s
-  /hubs/afterlife-and-underworld                     6      6   33.3%    2.8s
-  /hubs/karma-and-retribution                        6      6    0.0%    0.0s
-  /hubs/love-across-death                            6      6   16.7%    0.0s
-  /hubs/taoist-marvels                               6      6   16.7%    1.8s
-  /posts/the-fisherman-who-drank-with-a-ghost        6      3    0.0%    0.3s
-  /posts/the-fox-bride-and-the-stolen-cup            6      6    0.0%    0.0s
+  /                                                133    133   27.8%   22.3s
+  /posts/the-fox-woman-who-kept-her-vow             42     25   42.9%   45.1s
+  /posts/the-fox-girl-who-laughed-at-everythin      19     17   10.5%   13.4s
+  (not set)                                         15      5    0.0%    2.2s
+  /hubs/fox-spirits                                 11     11   27.3%    9.7s
+  /posts/the-scholar-who-died-to-take-the-exam       9      9    0.0%    2.4s
+  /hubs/afterlife-and-underworld                     7      7   14.3%    2.3s
+  /hubs/love-across-death                            7      7   14.3%    0.0s
+  /posts/the-silence-that-was-worth-three-fort       7      7   28.6%    3.1s
   /posts/the-ghost-hunter-who-caught-nothing         6      6    0.0%    0.0s
+  /posts/the-ghost-who-kept-her-lover-alive          6      6    0.0%    0.0s
+  /posts/the-painted-skin                            6      6    0.0%    0.0s
+  /posts/the-two-hundred-year-old-fox-who-refu       6      6   16.7%    7.0s
+  /hubs/karma-and-retribution                        5      5    0.0%    0.0s
+  /posts/the-chrysanthemum-wife-who-sold-flowe       5      5   20.0%   38.0s
 
-🚀 Top 10 流量来源 (2026-11-08 ~ 2026-12-07)
+🚀 Top 10 流量来源 (2026-11-15 ~ 2026-12-14)
 ------------------------------------------------------------
   来源 / 媒介                                   会话       用户       参与会话
-  (direct) / (none)                        383      381         26
-  google / organic                          37       21         16
+  (direct) / (none)                        447      446         40
   online.uwest.edu / referral               31        9         14
-  chatgpt.com / ai-assistant                18       13         14
+  google / organic                          28       18         14
+  chatgpt.com / ai-assistant                14       12         10
+  cn.bing.com / referral                     2        2          1
+  l.meta.ai / referral                       2        1          0
   perplexity.ai / ai-assistant               2        1          0
   (not set) / (not set)                      1        1          0
+  aocr.org / referral                        1        1          0
   bing / organic                             1        1          1
-  cn.bing.com / referral                     1        1          0
-  duckduckgo / organic                       1        1          0
-  gemini.google.com / ai-assistant           1        1          0
 
 🔗 真渠道细分（剔除 direct/google/(not set)）
 ----------------------------------------------------------------------
   来源                 媒介         落地页                              会话   用户       人均
   online.uwest.edu   referral   /posts/the-fox-woman-who-kept    22    9  109.7s
-  chatgpt.com        ai-assist  /                                14   12  308.5s
+  chatgpt.com        ai-assist  /                                10   10  202.0s
   online.uwest.edu   referral   (not set)                         8    3    0.0s
 
-🔍 来源 × 国家交叉 (Top 20, 2026-11-08 ~ 2026-12-07)
+🔍 来源 × 国家交叉 (Top 20, 2026-11-15 ~ 2026-12-14)
 ----------------------------------------------------------------------
   来源                   国家                       会话     用户     参与       人均时长
-  (direct)             Singapore               191    191      0      0.0s
-  (direct)             China                    50     50      1      0.0s
-  (direct)             United States            46     46      7      3.8s
+  (direct)             Singapore               211    212      0      0.0s
+  (direct)             United States            64     63     12      4.9s
+  (direct)             China                    55     55      1      0.2s
   online.uwest.edu     United States            31      9     14    116.4s
-  (direct)             Brazil                   13     13      2      6.8s
-  google               United States            10      6      7    173.0s
-  (direct)             Germany                   7      7      1      4.4s
+  (direct)             Brazil                   15     15      2      6.5s
+  (direct)             Germany                  11     11      3     86.9s
+  (direct)             Taiwan                    7      7      0      0.7s
   (direct)             United Kingdom            6      6      2     10.0s
   google               Indonesia                 6      2      2    112.0s
-  (direct)             South Africa              5      5      1      2.2s
-  (direct)             Taiwan                    5      5      0      1.0s
+  (direct)             Bangladesh                5      5      1      6.4s
+  (direct)             France                    5      5      2      8.2s
+  (direct)             South Africa              5      5      1      2.6s
   (direct)             Vietnam                   5      5      0      3.8s
   chatgpt.com          United States             5      4      3    473.2s
-  google               Singapore                 5      2      1      5.0s
-  (direct)             Bangladesh                4      4      0      2.2s
+  google               United States             5      4      3     46.5s
+  (direct)             Philippines               4      4      0      7.8s
   (direct)             (not set)                 3      3      0      0.0s
-  (direct)             Argentina                 3      3      1      9.3s
-  (direct)             Colombia                  3      3      1      6.3s
-  (direct)             India                     3      3      0      5.0s
-  (direct)             Indonesia                 3      3      0      0.0s
+  (direct)             Argentina                 3      3      1     10.0s
+  (direct)             Ethiopia                  3      3      2      9.3s
+  (direct)             Hong Kong                 3      3      1      1.0s
 
-🌏 Top 10 国家 (2026-11-08 ~ 2026-12-07)
+🌏 Top 10 国家 (2026-11-15 ~ 2026-12-14)
 ------------------------------------------------------------
-   1. Singapore                 用户=   194  会话=   197
-   2. United States             用户=    64  会话=    94
-   3. China                     用户=    52  会话=    52
-   4. Brazil                    用户=    14  会话=    14
-   5. Germany                   用户=     8  会话=     8
-   6. United Kingdom            用户=     7  会话=     7
-   7. India                     用户=     6  会话=     8
+   1. Singapore                 用户=   214  会话=   215
+   2. United States             用户=    81  会话=   110
+   3. China                     用户=    58  会话=    58
+   4. Brazil                    用户=    16  会话=    16
+   5. Germany                   用户=    12  会话=    12
+   6. Taiwan                    用户=     7  会话=     8
+   7. United Kingdom            用户=     6  会话=     6
    8. Vietnam                   用户=     6  会话=     7
-   9. Indonesia                 用户=     5  会话=     9
-  10. South Africa              用户=     5  会话=     5
+   9. Bangladesh                用户=     5  会话=     5
+  10. France                    用户=     5  会话=     5
 
 👥 新 vs 老用户对比（粘性指标）
 ----------------------------------------------------------------------
   类型                  用户     会话    PV       人均时长     人均PV
-  new                428    429   474      8.3s     1.11
-  returning           18     30    57    239.0s     3.17
-  (not set)            0     18    11      0.0s     0.00
+  new                491    490   541      8.5s     1.10
+  returning           13     24    46    185.5s     3.54
+  (not set)            0     17     9      0.0s     0.00
 
-📱 设备分布 (2026-11-08 ~ 2026-12-07)
+📱 设备分布 (2026-11-15 ~ 2026-12-14)
 ------------------------------------------------------------
-  desktop      用户=   380 (88.4%)  会话=   419
-  mobile       用户=    48 (11.2%)  会话=    56
-  tablet       用户=     2 (0.5%)  会话=     4
+  desktop      用户=   434 (88.0%)  会话=   469
+  mobile       用户=    57 (11.6%)  会话=    60
+  tablet       用户=     2 (0.4%)  会话=     4
 
 🕐 24 小时流量分布（UTC，北京时间 +8）
 ----------------------------------------------------------------------
    UTC    北京    用户    会话   PV  柱状(PV)
-     0    8:00    13    14   13  ████████
-     1    9:00    19    19   19  ████████████
-     2   10:00     4     4    4  ██
-     3   11:00    13    13   13  ████████
-     4   12:00    10    11   14  █████████
-     5   13:00    12    12   12  ███████
-     6   14:00    12    13   23  ███████████████
-     7   15:00    21    21   31  ████████████████████
-     8   16:00    12    13   13  ████████
-     9   17:00    11    13   13  ████████
-    10   18:00    17    18   22  ██████████████
-    11   19:00    32    33   46  ██████████████████████████████
-    12   20:00    20    20   24  ███████████████
-    13   21:00    21    24   37  ████████████████████████
-    14   22:00    28    28   28  ██████████████████
-    15   23:00    19    21   22  ██████████████
-    16    0:00    22    24   25  ████████████████
-    17    1:00    25    27   29  ██████████████████
-    18    2:00    28    29   30  ███████████████████
-    19    3:00    25    25   26  ████████████████
-    20    4:00    18    20   20  █████████████
-    21    5:00    26    26   25  ████████████████
-    22    6:00    26    26   26  ████████████████
-    23    7:00    25    25   27  █████████████████
+     0    8:00    17    18   17  ██████████
+     1    9:00    19    19   18  ███████████
+     2   10:00    10    11   10  ██████
+     3   11:00    17    17   25  ███████████████
+     4   12:00    10    11   13  ████████
+     5   13:00    13    13   13  ████████
+     6   14:00    20    20   30  ███████████████████
+     7   15:00    30    30   40  █████████████████████████
+     8   16:00    16    17   17  ██████████
+     9   17:00    16    18   18  ███████████
+    10   18:00    15    16   15  █████████
+    11   19:00    36    37   47  ██████████████████████████████
+    12   20:00    19    19   24  ███████████████
+    13   21:00    25    28   41  ██████████████████████████
+    14   22:00    32    33   33  █████████████████████
+    15   23:00    23    24   25  ███████████████
+    16    0:00    20    22   23  ██████████████
+    17    1:00    31    32   35  ██████████████████████
+    18    2:00    26    27   28  █████████████████
+    19    3:00    26    26   27  █████████████████
+    20    4:00    22    24   24  ███████████████
+    21    5:00    25    25   24  ███████████████
+    22    6:00    28    28   28  █████████████████
+    23    7:00    21    21   21  █████████████
 
 📅 周几流量分布（0=周日, 6=周六）
 ----------------------------------------------------------------------
   星期        用户    会话    PV       人均时长  柱状(PV)
-  周日        93   100   103      5.1s  █████████████████████████
-  周一        74    81    81      4.2s  ███████████████████
-  周二        49    52    55      5.2s  █████████████
-  周三        54    58    65     42.3s  ███████████████
-  周四        49    58    71     33.5s  █████████████████
-  周五        53    58    77     11.2s  ██████████████████
-  周六        66    69    90     34.5s  █████████████████████
+  周日        98   105   104     12.6s  ████████████████████████
+  周一        78    85    85      5.9s  ████████████████████
+  周二        65    67    68      4.2s  ████████████████
+  周三        55    57    58      5.7s  █████████████
+  周四        60    67    90     22.1s  █████████████████████
+  周五        62    67    86     10.6s  ████████████████████
+  周六        81    84   105     28.5s  █████████████████████████
 
-🌐 每日 × 国家（bot 识别，2026-11-08 ~ 2026-12-07）
+🌐 每日 × 国家（bot 识别，2026-11-15 ~ 2026-12-14）
 ------------------------------------------------------------
-  2026-11-08 | Singapore              users=  10 sess=  10 eng=  0
-  2026-11-09 | Singapore              users=  19 sess=  19 eng=  1
-  2026-11-10 | Singapore              users=   5 sess=   5 eng=  0
-  2026-11-10 | United States          users=   3 sess=   3 eng=  0
-  2026-11-11 | Singapore              users=   9 sess=   9 eng=  0
-  2026-11-12 | Singapore              users=   4 sess=   5 eng=  0
-  2026-11-12 | China                  users=   3 sess=   3 eng=  0
-  2026-11-13 | Singapore              users=   4 sess=   4 eng=  0
-  2026-11-13 | China                  users=   3 sess=   3 eng=  0
-  2026-11-14 | Singapore              users=   4 sess=   4 eng=  0
   2026-11-15 | Singapore              users=   4 sess=   5 eng=  0
   2026-11-15 | China                  users=   3 sess=   3 eng=  1
   2026-11-17 | Singapore              users=   5 sess=   5 eng=  0
@@ -288,32 +278,46 @@
   2026-12-05 | China                  users=   3 sess=   3 eng=  0
   2026-12-05 | United States          users=   3 sess=   3 eng=  0
   2026-12-06 | Singapore              users=  18 sess=  18 eng=  0
-  2026-12-07 | Singapore              users=  10 sess=  10 eng=  0
+  2026-12-07 | Singapore              users=  26 sess=  26 eng=  1
+  2026-12-07 | China                  users=   3 sess=   3 eng=  0
+  2026-12-07 | United States          users=   3 sess=   4 eng=  1
+  2026-12-08 | Singapore              users=  12 sess=  12 eng=  0
+  2026-12-08 | United States          users=   5 sess=   6 eng=  0
+  2026-12-09 | Singapore              users=   8 sess=   8 eng=  0
+  2026-12-10 | China                  users=   7 sess=   7 eng=  0
+  2026-12-10 | Singapore              users=   7 sess=   7 eng=  0
+  2026-12-10 | United States          users=   4 sess=   4 eng=  3
+  2026-12-11 | Singapore              users=   7 sess=   7 eng=  0
+  2026-12-11 | United States          users=   5 sess=   5 eng=  0
+  2026-12-11 | China                  users=   3 sess=   3 eng=  0
+  2026-12-12 | Singapore              users=  15 sess=  15 eng=  0
+  2026-12-12 | United States          users=   4 sess=   4 eng=  0
+  2026-12-13 | Singapore              users=   8 sess=   8 eng=  0
+  2026-12-13 | United States          users=   5 sess=   5 eng=  2
 
 🎯 增长信号分析（旺财自动总结）
 ----------------------------------------------------------------------
 
   🔥 应该放大（高质量+有流量，质量分≥10）：
-    /posts/the-fox-wife-who-raised-her-in-laws         质量51.1 停留493s PV3
-    /posts/the-chrysanthemum-wife-who-sold-flowers-and 质量32.4 停留314s PV9
-    /posts/the-sheep-trader-who-slept-above-a-green-ha 质量17.7 停留164s PV5
+    /posts/the-fox-wife-who-raised-her-in-laws         质量28.0 停留246s PV4
+    /posts/the-chrysanthemum-wife-who-sold-flowers-and 质量12.3 停留96s PV8
 
   🔻 哑火警告（流量有但质量低，需复盘标题/开篇/选材）：
-    /posts/the-fox-girl-who-laughed-at-everything      质量4.1 停留18s PV20
-    /posts/the-two-hundred-year-old-fox-who-refused-to 质量3.2 停留8s PV13
-    /posts/the-fox-bride-and-the-stolen-cup            质量2.7 停留2s PV10
-    /posts/the-painted-skin                            质量0.0 停留0s PV10
-    /posts/the-fox-wife-whose-pranks-cured-a-fool      质量4.5 停留2s PV8
+    /posts/the-fox-girl-who-laughed-at-everything      质量3.1 停留12s PV25
+    /posts/the-scholar-who-died-to-take-the-exam       质量0.2 停留2s PV9
+    /posts/the-two-hundred-year-old-fox-who-refused-to 质量4.8 停留13s PV9
+    /posts/the-fox-bride-and-the-stolen-cup            质量4.3 停留4s PV7
+    /posts/the-silence-that-was-worth-three-fortunes   质量3.1 停留3s PV7
 
   💎 潜力股（质量高但流量低，应外推到 Medium/Reddit）：
-    /posts/the-fox-wife-who-raised-her-in-laws         质量51.1 停留493s PV3
+    /posts/the-fox-wife-who-raised-her-in-laws         质量28.0 停留246s PV4
 
   🗂️  Hub 引流健康度：
-    /hubs/fox-spirits                                  PV22 UV16 停留60s
-    /hubs/love-across-death                            PV11 UV8 停留13s
-    /hubs/taoist-marvels                               PV8 UV7 停留6s
-    /hubs/afterlife-and-underworld                     PV7 UV6 停留12s
-    /hubs/karma-and-retribution                        PV6 UV6 停留0s
+    /hubs/fox-spirits                                  PV20 UV17 停留44s
+    /hubs/love-across-death                            PV11 UV8 停留5s
+    /hubs/afterlife-and-underworld                     PV8 UV8 停留5s
+    /hubs/karma-and-retribution                        PV5 UV5 停留0s
     /hubs/hauntings                                    PV4 UV4 停留26s
+    /hubs/taoist-marvels                               PV4 UV4 停留10s
 
 ============================================================
