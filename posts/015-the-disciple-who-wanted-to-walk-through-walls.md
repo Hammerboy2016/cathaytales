@@ -139,10 +139,6 @@ It is, in the end, a very kind story. The priest is not cruel. The wall is not v
 
 ---
 
-*Next tale: **The Pillow That Dreamed a Lifetime in a Bowl of Millet** — a penniless scholar borrows a magic pillow and lives an entire glittering career inside it. The millet is still cooking when he wakes up.* → [Coming soon]
-
----
-
 [^change]: **Cháng'é (嫦娥)** — In Chinese myth Cháng'é stole or accidentally drank the elixir of immortality belonging to her husband Hou Yi, the great archer who shot down nine of the ten suns. She floated up to the moon and has lived there ever since, alone except for a jade rabbit and an osmanthus tree. The "cold lunar palace" (Guǎnghán, 广寒) in the song is her exile. By Pu Songling's time she was already a stock figure for unreachable beauty in classical poetry; calling her down to a wine party is the kind of audacious mythic joke that runs through *Liaozhai*.
 
 <details class="original-text">

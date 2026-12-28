@@ -167,10 +167,6 @@ It is, I think, one of the more dignified ghost stories in the Chinese canon. No
 
 ---
 
-*Next tale: **The Old Man Who Slept in His Own Coffin** — a young scholar takes shelter from a storm in a stranger's house, finds a coffin in his guest room, and watches a corpse climb out of it to light a pipe.* → Coming later today.
-
----
-
 [^fuchai]: **Fuchai** (夫差, r. 495–473 BCE) — the last king of the state of **Wu** (吴), in what is now southern Jiangsu province. He is best known to history for two things: defeating the rival kingdom of **Yue** (越) early in his reign, and then sparing the life of the Yue king **Goujian** (勾践) — who would spend the next twenty years sleeping on firewood and licking gallbladders ("卧薪尝胆") to nurse his hatred, eventually returning at the head of an army to destroy Wu and force Fuchai to commit suicide. The capital of Wu was at modern **Suzhou** (苏州). The Chang Gate (阊门) where Ziyu was buried still exists, in heavily reconstructed form, in the Suzhou old city.
 
 <details class="original-text">
@@ -227,14 +223,6 @@ This is, in a strange way, the same narrative engine as a modern detective story
 In Wu, in this story, they cannot.
 
 </details>
-
-## Translator's Note
-
-This tale from Gan Bao's *In Search of the Supernatural* has always struck me for its tenderness and refusal to sentimentalize. The living-married-to-the-dead motif haunts me — the question of consent across the grave, asked without judgment.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

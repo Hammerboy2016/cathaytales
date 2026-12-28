@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{TITLE}} · Cathay Tales</title>
   <meta name="description" content="{{SEO_DESCRIPTION}}">
-  <meta name="author" content="{{AUTHOR_LINE}}, translated by Cathay Tales">
+  <meta name="author" content="{{AUTHOR_LINE}}">
   <meta name="keywords" content="{{TAGS}}, Chinese literature, classical Chinese, {{SERIES_KEYWORDS}}">
   {{NOINDEX_META}}
 
@@ -21,24 +21,8 @@
   <meta name="twitter:description" content="{{SEO_DESCRIPTION}}">
 
   <!-- JSON-LD Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "{{TITLE}}",
-    "description": "{{SEO_DESCRIPTION}}",
-    "author": {
-      "@type": "Person",
-      "name": "{{AUTHOR_NAME}}"
-    },
-    "datePublished": "{{DATE}}",
-    "inLanguage": "en",
-    "isPartOf": {
-      "@type": "Book",
-      "name": "{{SERIES_LABEL_FULL}}"
-    }
-  }
-  </script>
+  <script type="application/ld+json">{{ARTICLE_JSON}}</script>
+  <meta property="og:url" content="{{POST_URL}}">
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7452174054733876"
@@ -83,29 +67,30 @@
   <main class="container">
     <article class="post">
       <div class="post-meta-top">
-        <span class="series-label">{{SERIES_LABEL}}</span>
+        <a class="series-label" href="{{SERIES_URL}}">{{SERIES_LABEL}}</a>
         <time datetime="{{DATE}}">{{DATE_FORMATTED}}</time>
       </div>
 
-      {{CONTENT}}
+      <div class="story-body">{{CONTENT}}</div>
 
+      <div class="reader-end"><a href="/about#method">How we prepare these stories</a><a href="/contact">Suggest a correction</a></div>
       {{RELATED_TALES}}
 
       <div class="post-footer">
         <hr>
         <div class="tip-jar">
           <p class="tip-jar-lead">
-            <strong>If this tale brightened your day,</strong> consider tossing me a tea — it helps me translate the next one.
+            <strong>Enjoyed this story?</strong> Help bring the next one into English.
           </p>
           <a class="kofi-btn" href="https://ko-fi.com/cathaytales" target="_blank" rel="noopener">
             <span class="kofi-emoji">🍵</span>
-            <span>Buy me a tea on Ko-fi</span>
+            <span>Support Cathay Tales</span>
           </a>
         </div>
 
         <p class="cta">
           <strong>Prefer email?</strong>
-          Subscribe to get annotated stories straight to your inbox — fox spirits, forensic case files, demon hunts, gothic horror.
+          Get a selection of stories and cultural notes in your inbox.
         </p>
         <!-- Beehiiv inline subscribe form -->
         <div class="beehiiv-embed">
@@ -117,9 +102,6 @@
             🍵 Please enable JavaScript to subscribe by email, or <a href="https://ko-fi.com/cathaytales" target="_blank" rel="noopener">follow us on Ko-fi</a>.
           </p>
         </noscript>
-        <p class="kdp-promo">
-          The complete annotated editions will be available on <strong>Amazon Kindle &amp; Paperback</strong> · <em>coming soon</em>.
-        </p>
       </div>
     </article>
   </main>

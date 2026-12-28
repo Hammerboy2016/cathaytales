@@ -82,10 +82,6 @@ I will not speculate on whether the door is still locked. The wing was real. The
 
 ---
 
-*Next tale: To be announced — drawn from one of six classical Chinese collections in rotation.* → Coming next week.
-
----
-
 [^weiqi]: **Wéiqí** (围棋, lit. "the encirclement game") — the strategic board game in which two players, holding black and white stones respectively, alternate placing pieces on a 19×19 grid in an attempt to surround territory. By the Qing dynasty, *weiqi* was one of the *sì yì* (四艺, "four arts") that defined a cultivated literati gentleman, alongside calligraphy, painting, and the *qín* (琴, the seven-stringed zither). Hosting a round-robin tournament at one's house, with a respected teacher and several friends playing through a long summer afternoon, was a standard form of literati hospitality — the equivalent of having close friends over for an all-day chess club meeting. The detail that Master Sun excused himself for a midday nap *between* matches is faintly comic to anyone who has played a long competitive game: the sustained concentration of *weiqi* is mentally exhausting, and a quick rest to clear the mind before the next match was a real and recognized practice.
 
 <details class="original-text">
@@ -131,14 +127,6 @@ This was, for Yuan Mei, the heart of the matter. The orthodox Qing tradition of 
 A locked east wing in a Hangzhou family compound, with a story attached to it about something dead under the floor, is the kind of detail that local oral tradition often preserves long after the family in question has dispersed. The house Yuan Mei is describing in this story may have actually existed in eighteenth-century Hangzhou; the name Min Maojia is recorded in some Qing prefecture-level records as a real local figure of the period. Yuan Mei often anchored the most fantastical of his anecdotes to real names and verifiable places — partly as a literary technique, partly because most of his stories really did come from people he knew, and partly because the line between *what happened* and *what people said happened* in a city like Hangzhou was, by his own cheerful admission, never very firm.
 
 </details>
-
-## Translator's Note
-
-This tale from Yuan Mei's *What the Master Would Not Discuss* has always struck me for its domestic intimacy and structural unease. Yuan Mei writes the grotesque not as horror, but as dark comedy — the laugh catches in your throat.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

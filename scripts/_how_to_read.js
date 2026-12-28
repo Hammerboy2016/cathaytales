@@ -1,26 +1,42 @@
-// Standalone "Where to start" section, injected into the homepage between
-// the hub grid and the tale list. Three reader-type cards point newcomers
-// to the right hub. ~600 words including lead and closing note.
+// Curated routes use stable slugs. Changing a title does not break these links.
+const featured = 'the-fox-woman-who-kept-her-vow';
+const picks = [
+  ['the-hell-judge-who-came-over-for-drinks', 'Judge Lu Comes to Dinner', 'A scholar carries a statue home for a drink. That night, its guest of honor knocks at the door.'],
+  ['the-fox-girl-who-laughed-at-everything', 'The Laughter of Yingning', 'A young woman laughs at everything, until the day she makes a promise.'],
+  ['the-man-who-carried-a-letter-to-the-dragon-king', 'A Letter to the Dragon King', 'A failed scholar meets a shepherdess with a letter for her family beneath the lake.'],
+];
 
-module.exports = `<section id="how-to-read" class="how-to-read">
-      <h2>Where to start</h2>
-      <p class="how-to-read-lead">Cathay Tales collects centuries of Chinese strange-stories, ghost stories, and karma tales — translated with the original on the page and a short reflection from the translator. With six hubs and a growing archive, the question most newcomers ask is the same: <em>where do I begin?</em> Here are three honest paths in, depending on what you came for.</p>
-      <div class="how-to-read-grid">
-        <article class="how-to-read-card">
-          <h3>If you've never read Chinese fiction before</h3>
-          <p>Start with the foxes. They're the most beloved figures in the entire tradition — half spirit, half woman, sometimes scholar's lover, sometimes deadly trickster. Pu Songling's fox stories from <em>Liaozhai Zhiyi</em> read almost like Borges or Kafka written 250 years earlier: short, strange, and quietly devastating.</p>
-          <p>→ Begin at the <a href="hubs/fox-spirits">Fox Spirits hub</a>.</p>
-        </article>
-        <article class="how-to-read-card">
-          <h3>If you came for the strange and the haunted</h3>
-          <p>The Chinese ghost story is older and stranger than its Western cousin. Spirits keep account books, drown bridegrooms in mirrors, and argue with magistrates. Try the haunting tales first, then descend into the bureaucratic underworld where every soul is filed and every karmic debt eventually called in.</p>
-          <p>→ <a href="hubs/hauntings">Hauntings &amp; Apparitions</a> · <a href="hubs/afterlife-and-underworld">Afterlife &amp; Underworld</a>.</p>
-        </article>
-        <article class="how-to-read-card">
-          <h3>If you want philosophical depth</h3>
-          <p>Two hubs read like meditations: karma stories where every cruelty returns and every kindness is repaid across lifetimes; and love-across-death tales where devotion outlasts the grave. These are the tales scholars and monks copied for centuries — moral fiction with no easy moral.</p>
-          <p>→ <a href="hubs/karma-and-retribution">Karma &amp; Retribution</a> · <a href="hubs/love-across-death">Love Across Death</a>.</p>
-        </article>
+module.exports = function readingRoutes(posts, escapeHtml) {
+  const newest = posts[0];
+  function minutes(slug) {
+    const post = posts.find(p => p.slug === slug);
+    if (!post) throw Error('Missing opening selection: ' + slug);
+    return post.difficulty.minutes.replace(/^~/, '');
+  }
+  const tiles = picks.map(([slug, title, hook], i) => {
+    const p = posts.find(p => p.slug === slug);
+    return `<article>
+      <a href="/posts/${slug}" data-entry="selection">
+        <div class="painting scene-${i}" aria-hidden="true"></div>
+        <p class="eyebrow">${p.dynasty_label} <span>·</span> ${minutes(slug)} read</p>
+        <h3>${title}</h3>
+        <p>${hook}</p>
+      </a>
+    </article>`;
+  }).join('');
+  return `<section class="spotlight" aria-labelledby="cover-title">
+      <div class="cover-copy">
+        <p class="eyebrow"><span class="rule"></span> Featured tale <span>·</span> Tang dynasty</p>
+        <h1 id="cover-title">The Fox Woman<br>Who Kept Her Vow</h1>
+        <p class="standfirst">In the streets of Chang’an, a man falls in love with a fox spirit. She knows what the road west will cost her. She takes it anyway.</p>
+        <div class="cover-actions"><a class="primary-link" href="/posts/${featured}" data-entry="featured">Read the tale <span aria-hidden="true">→</span></a>
+        <span class="duration">${minutes(featured)} read</span></div>
+        <a href="/posts/${newest.slug}" class="latest-story" data-entry="latest"><span>Latest</span> ${escapeHtml(newest.title.split(/: | — /)[0])} →</a>
       </div>
-      <p class="how-to-read-foot">Every tale is presented with the original Chinese alongside the English translation and a brief <em>Translator's Reflection</em> — what the story meant in its own time, what it might mean now, and the small choices we made in turning one century's voice into another's. No prior knowledge of Chinese is needed; footnotes appear only where they help, never where they show off.</p>
+      <div class="cover-art"><img src="/assets/og-image.png" fetchpriority="high" width="512" height="512" alt="A black fox on a misty ridge beneath a vermilion sun"></div>
+    </section>
+    <section class="selections" aria-labelledby="selections-title">
+      <div class="shelf-title"><h2 id="selections-title">Where to start</h2><a href="#stories">All ${posts.length} tales <span aria-hidden="true">→</span></a></div>
+      <div class="selections-grid">${tiles}</div>
     </section>`;
+};

@@ -43,8 +43,6 @@ The three main figures:
 
 ---
 
----
-
 ## The Story
 
 ### The Girl in the Temple Garden
@@ -265,14 +263,6 @@ The monks said nothing. They tended the garden.
 ---
 
 *Retelling by Cathay Tales. Source: 《聊斋志异》卷四·香玉 (Pu Songling, c. 1680, edited woodblock edition of 1766). Historical notes on Laoshan temple life, flower-spirit taxonomy, and Qing-dynasty scholar lodging customs drawn from standard commentaries.*
-
-## Translator's Note
-
-This tale from Pu Songling's *Strange Tales from a Chinese Studio* has always struck me for its tenderness and refusal to sentimentalize. Pu Songling gives his foxes and ghosts more humanity than the humans in his stories, and the irony is never lost on him.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

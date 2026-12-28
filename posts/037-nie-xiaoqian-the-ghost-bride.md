@@ -194,10 +194,6 @@ The dried red flower at the end is mine. Pu Songling closes with a one-line list
 
 ---
 
-*Next tale: **The Painted Skin** — A scholar picks up a beautiful runaway on the road and hides her in his study. Then a Daoist warns him to look more carefully.* → [Already published](../posts/the-painted-skin)
-
----
-
 [^yan]: Yan Chixia (燕赤霞) — a traveling Taoist swordsman who lodges in the east wing of the temple. Pu Songling sketches him in just a few lines, but he became one of the most beloved supporting characters in Chinese literature. In the 1987 Hong Kong film *A Chinese Ghost Story*, he was played by Sammo Hung as a half-mad immortal still fighting demons centuries after the original story.
 [^old-demon]: The demon — in the original text, an old yaksha (夜叉) who lives in a tomb near the temple and feeds on the life essence of travelers tricked by ghosts under his control. Yan Chixia kills him on Ning's last night at the temple, off-page; the original story spends almost no time on the fight.
 
@@ -240,14 +236,6 @@ The dried red flower at the end is mine. Pu Songling closes with a one-line list
 **On the name "Lan Ruo Temple"** — the Chinese 兰若 is a transliteration of the Sanskrit *araṇya*, meaning "a forest hermitage" or "a quiet place suitable for meditation." It was a generic Buddhist term for an abandoned or remote temple, not a place name. Pu Songling's "Lan Ruo Temple" is, in effect, "the Quiet Place Temple" — a name that sounds eerie in modern Chinese but was, in classical usage, almost flat.
 
 </details>
-
-## Translator's Note
-
-This tale from Pu Songling's *Strange Tales from a Chinese Studio* has always struck me for its tenderness and refusal to sentimentalize. Pu Songling gives his foxes and ghosts more humanity than the humans in his stories, and the irony is never lost on him.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

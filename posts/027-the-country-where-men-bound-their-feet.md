@@ -187,10 +187,6 @@ He needs the rest. So, I think, do I.
 
 ---
 
-*Next port: **The Country of Black Teeth (Hēi Chǐ Guó, 黑齿国)** — where every citizen blackens her teeth from birth as a sign of refinement, every woman of station is a published scholar, and Tang Ao and Duo Jiugong are publicly humiliated in a literary debate by two fifteen-year-old schoolgirls who quote the *Book of Songs* better than they do.* → [Coming soon]
-
----
-
 [^nuer-guo]: **Nǚ'ér Guó (女儿国):** "The Country of Daughters" or "The Country of Women." Like Junzi Guo, this is a real toponym in the *Shan Hai Jing* (山海经, c. 4th c. BCE), referring to a legendary all-female nation in the Eastern Sea where conception was achieved by bathing in a sacred river. The Tang Buddhist pilgrim narrative *Xī Yóu Jì* (西游记, *Journey to the West*) and its predecessors borrowed and elaborated this version. Li Ruzhen, in deliberate contrast, writes a *different* Country of Women — one that has men, marriage, and reproduction in the ordinary way, with the genders' social roles inverted rather than the genders themselves erased. This distinction matters: Li Ruzhen is not writing a separatist fantasy. He is writing a thought experiment about what it would feel like to be on the receiving end of the role assigned to women in his own society.
 
 [^tang-ao]: **Tang Ao (唐敖):** The protagonist of *Flowers in the Mirror.* See the [annotation in our Junzi Guo translation](../posts/the-country-where-politeness-kills) for full background. By the time the ship reaches Nü'er Guo in Chapter 32, Tang Ao has spent thirty-one chapters traveling, has learned a great deal about himself, and is showing the early signs of the Daoist disillusionment that will, eight chapters later, cause him to leave the company on Lesser Penglai and never return to the Tang capital.
@@ -262,14 +258,6 @@ Modern Chinese feminist criticism (including Wang Lihua, Yang Nianqun, Liu Renfu
 - The most accessible English translation remains **Lin Tai-yi**, *Flowers in the Mirror* (Berkeley: University of California Press, 1965), an abridged translation of the first 50 chapters only. Lin's translation includes the Country of Women sequence in slightly compressed form.
 
 </details>
-
-## Translator's Note
-
-This tale from Li Ruzhen's *Flowers in the Mirror* has always struck me for its wit and philosophical depth. Li Ruzhen builds each impossible country as a mirror for Qing China's own vanity, and the reflection still holds.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

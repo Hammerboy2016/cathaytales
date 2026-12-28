@@ -1,5 +1,5 @@
 ---
-title: "The Fifteen Strings of Cash: A Joke That Killed Four People"
+title: "Fifteen Strings of Cash and the Wrongful Execution of Cui Ning"
 slug: "the-fifteen-strings-of-cash"
 date: "2026-06-14"
 series: "sanyan"
@@ -9,162 +9,191 @@ title_zh: "十五贯戏言成巧祸"
 hub: "Karma & Retribution"
 dynasty: "Song"
 tags: ["Song dynasty", "Feng Menglong", "Sanyan", "Xing Shi Heng Yan", "vernacular fiction", "wrongful execution", "miscarriage of justice", "huaben", "Chinese legal history"]
-excerpt: "A small businessman in Lin'an comes home drunk one evening, finds his teenaged second wife waiting up for him, and tells her — as a joke — that he has just sold her to another man for fifteen strings of cash. He falls asleep. Before morning, four people are dead, and a young woman and a stranger she met on the road are walking to the execution ground for a murder neither of them committed."
-seo_description: "A Ming dynasty huaben by Feng Menglong, translated: a husband's drunken joke about selling his wife sends two innocents to the execution ground."
+excerpt: "A husband jokes that he has pawned his concubine for fifteen strings of cash. On the road next morning she meets a stranger carrying precisely that sum."
+seo_description: "Read the Ming tale of Cui Ning and Chen Erjie from Stories to Awaken the World, with the Chinese text and a guide to the different ending in Kunqu opera."
 ---
 
-# The Fifteen Strings of Cash / 十五贯戏言成巧祸
+# Fifteen Strings of Cash / 十五贯戏言成巧祸
 
-### *A Southern Song Miscarriage of Justice from the Sanyan Collection*
+*An abridged retelling of the main story in [Stories to Awaken the World, chapter 33](https://zh.wikisource.org/wiki/醒世恆言/第33卷), collected by Feng Menglong (冯梦龙). The Chinese text below also includes the storyteller’s opening anecdote.*
 
-*From **Sanyan** — Stories to Awaken the World (醒世恒言), Volume 33 · Originally a Southern Song *huaben* titled* The Wrongful Execution of Cui Ning *(错斩崔宁), retold by Feng Menglong (冯梦龙, 1574–1646)*
+The court had the right amount of money, down to the last coin. How could it have the wrong man?
 
----
+In the best-known stage version of *Fifteen Strings of Cash*, an official has time to ask that question. In the Ming story, the storyteller puts it to the audience once the prisoners have gone to their deaths.
 
-> **Lin'an, the Southern Song capital, sometime in the late twelfth century.** A small textile dealer named Liu Gui (刘贵) borrows fifteen strings of copper coin from his father-in-law to set up a new shop. Coming home drunk that night, he finds his teenaged second wife Chen Erjie (陈二姐) waiting up for him. He decides to tease her. He tells her, with a straight face, that the fifteen strings of cash on the table are not seed money for a shop — they are the price he just received for selling her to another man. He laughs himself to sleep. Before sunrise, he is dead, the cash is gone, his wife is on the road, and the joke has begun the worst chain of mistakes in the history of Southern Song urban fiction.
+## A loan and a joke
 
----
+Liu Gui had tried his hand at scholarship and then at trade. What was left of his family’s fortune went into the business. The business went too. In Lin’an, capital of the Southern Song, he rented two or three rooms near Arrow Bridge. Three people lived there, Liu, his wife Madam Wang, and Chen Erjie, the daughter of a cake seller. Liu had taken Erjie as a concubine when the couple had no children and could still afford a third mouth to feed.[^erjie]
 
-## The Joke
+His neighbours liked him. “It’s a run of bad luck, Master Liu,” they would say. “You’re bound to do well one of these days.”
 
-Liu Gui[^liu-gui] had been a moderately prosperous shopkeeper before his luck turned. By the year of this story he was technically bankrupt — the textile shop on Qiantang Lane was closed, the inventory was gone, and he was living on small loans from his father-in-law, the wealthy old merchant Wang. His first wife, the daughter of old Wang, had given him no son. He had taken a second wife, Chen Erjie[^chen-erjie] — a girl from a poor family, perhaps seventeen, perhaps eighteen — without ever managing to give *her* a child either. The household was three adults and no children: Liu Gui, the senior wife (always called *the great madam* in the original), and the junior wife Chen Erjie. The senior wife had been away for two days at her father's house when this story begins.
+It took a birthday invitation to get him out of the house. Old Wang, a servant nearly seventy, came to fetch the couple for the birthday of Madam Wang’s father.[^wang] They left Erjie in charge and went out of town for the feast. There were too many guests that evening to speak of money.
 
-That morning, old Wang had given his son-in-law one more loan — fifteen strings of copper cash[^fifteen-strings] — with the understanding that this was the last. *Open a small business with it. A pawnshop, a grain stall, anything. Stop coming to me. Stop disgracing my daughter.* Liu Gui had thanked him, taken the cash, and on his way home had stopped at every wineshop between his father-in-law's house and his own. By dusk he was thoroughly drunk. He arrived at his front door already weaving on his feet, the heavy strings of copper cash slung over his shoulder, and pushed inside calling for Chen Erjie to bring water.
+Next morning his father-in-law took him aside. What would become of them if Liu went on eating his way through the household?
 
-Chen Erjie had waited dinner for him. She came out, helped him take off his outer robe, and pointed at the strings of cash piled on the table.
+“It’s easier to go up a mountain and catch a tiger than to open your mouth and ask for help,” Liu said.
 
-"Where did this come from?" she asked.
+His father-in-law offered him enough to open a shop selling firewood and rice. After lunch he gave Liu fifteen strings of cash.[^cash] On opening day he would bring his daughter home and put in another ten.
 
-Liu Gui sat down. He looked at her. He looked at the cash. And he made the decision — fatal as it turns out, but at the time merely the stupid impulse of a drunk man trying to tease a young wife who had been more dutiful all evening than his hangover deserved — to play a small joke.
+Back in the city Liu called on a friend to discuss the business. His friend offered to help and set out wine. It took only a few small cups to make Liu unsteady on his feet.
 
-"This?" he said. "This is your sale price."
+By the time he got home the lamps were lit. Erjie, alone all day, had nodded off. He knocked a long time before she answered. She helped him put the money on the table.
 
-Chen Erjie froze.
+“Where did you get all this? What’s it for?”
 
-"My what?"
+Liu had the wine in him and a small grievance about the wait at the door. He thought he would give her a fright.
 
-"Your sale price," Liu Gui said, warming to the joke. "Listen. Things are not going well for me. The shop is gone. Your father-in-law has cut me off. The senior madam complains that I cannot give her a son. So I have made arrangements. There is a man — a fairly decent man, as these things go — who has been wanting a junior wife. He paid me fifteen strings of cash for you. He is coming tomorrow morning. He will be here at dawn. Pack tonight."
+“You’ll be angry if I tell you. Still, you have to know. I was at the end of my rope, so I’ve pawned you to a man for fifteen strings. If things pick up, I’ll pay him back with interest and redeem you. If they go on as they are, well, that’s that.”[^pawn]
 
-He laughed. He laughed for some time. He thought it was funny. Chen Erjie did not laugh. She stood at the side of the table looking at the heap of copper cash and at the husband who, by the only law she knew anything about, had every right to do exactly what he was claiming to have done. The Song legal code permitted a husband to *re-marry out* a junior wife who had failed to produce a child. The transaction was technically a *resale* and required only the husband's seal. There was no need for the wife's consent. There was no court hearing. There was, in many cases, no announcement to the wife at all until the new husband arrived to collect her.
+She could hardly believe him. Yet there was the money.
 
-Liu Gui, still laughing, lay down on the bed and was asleep within five minutes.
+“Surely you have to tell my parents.”
 
-Chen Erjie stood in the kitchen for a long time, alone, with the jokes of a drunk man hardening into facts in her head.
+“If I told them, how could I ever get it done? Once you’re there tomorrow I’ll send somebody to talk them round.”
 
----
+“Where did you have your wine today?”
 
-## The Flight, the Burglar, and the Stranger on the Road
+“With the man. We signed the papers and he gave me a drink.”
 
-What Chen Erjie did, by perhaps the second hour of the night, was the worst thing she could possibly have done from the standpoint of her own safety, and the most reasonable thing she could possibly have done from the standpoint of a frightened seventeen-year-old whose husband had just told her she was being sold at dawn.
+“Why hasn’t my elder sister come home?”
 
-She did not wake him. She did not argue with him. She did not wait for the senior madam to come back. She put on a travelling cloak, slipped out of the house, walked next door to a neighbor named **Old Zhu** (朱三老儿)[^old-zhu], and asked to spend the rest of the night there. To Old Zhu she said only: *The master has sold me. I am going to my parents' house at dawn to clear up the matter. Please tell him in the morning that I am at my father's.* Old Zhu, half-asleep, agreed.
+“She couldn’t bear to see you go. She’ll be back tomorrow once you’ve left.”
 
-She did not sleep. She left Old Zhu's house at first light and started walking down the road toward her parents' village, alone, with no companion and no money.
+He hid a laugh, lay down fully dressed and fell asleep.
 
-What happened in Liu Gui's house that night, after she left, was not what she imagined.
+## Two bundles of copper
 
-A petty burglar — a broke gambler named **Jingyi** (静一) in the original, though most readers know him simply as *the burglar* — had been watching the house all evening. He had seen Liu Gui come home with the strings of cash. He waited until the lamps went out. He climbed the back wall, picked the latch, and slipped into the bedroom in the dark. He felt his way to the bed, located the heap of cash on the table beside it, and was carefully transferring the strings into a sack when Liu Gui woke up.
+Erjie wanted her parents to have a say in the matter. She piled the coins at Liu’s feet, gathered a few clothes and pulled the door to behind her. Next door she spent the night with Mother Zhu. In the morning, she asked, would they tell Liu that he and the buyer could come to her parents’ house to settle things?
 
-What happened next is described in the original with the precision of a court deposition. Liu Gui, still half-drunk, accused the burglar — *You owe me money, you have come to steal it, this is no way to pay a debt* — apparently confusing the intruder with one of his own creditors. The burglar punched him. Liu Gui dodged, jumped out of bed, and chased the burglar into the kitchen. There, in the kitchen, the burglar's hand fell on the firewood axe propped against the wall.
+In the third watch Liu woke and called for tea. The lamp was still burning. He thought Erjie must be tidying up in the kitchen. Sleep took him again.
 
-The original phrase is *yě shì rén jí jì shēng* (也是人极计生) — *also: when a man is desperate, the plan comes.* The burglar struck Liu Gui once in the face with the axe. Liu Gui fell. The burglar struck him again to make sure. Liu Gui did not get up.
+A man who had lost his money gambling was out looking for something to steal. He gave Liu’s door a push. It swung open.
 
-The burglar then said aloud, to no one — and the line is preserved exactly in the original — *yī bù zuò, èr bù xiū* (一不做, 二不休), *the deed once begun, why stop halfway* — and went back into the bedroom, took every one of the fifteen strings of copper cash, wrapped them in the bedcover, and walked out the front door, pulling it shut behind him. By the time the eastern sky was light he was gone, and the case had begun.
+He was lifting a few strings from the bed when Liu woke.
 
-While the burglar was wrapping cash in Liu Gui's bedcover, Chen Erjie was perhaps three li down the road, walking toward her father's village in the dawn. The road was empty except for one other traveller — a young silk vendor named **Cui Ning** (崔宁)[^cui-ning], from out of town, who had been to the capital to settle some accounts and was walking home with the proceeds of his trip in a string-tied bundle slung over his shoulder. The bundle, as Cui Ning later confirmed under torture, contained exactly fifteen strings of copper cash.
+“That’s money I borrowed from my father-in-law to keep us alive! How are we to manage if you take it?”
 
-He had earned it honestly, over six months, selling silk on commission. He had no idea that a man had been killed three li behind him, in the dawn, by a burglar with the same amount of money in a sack.
+The man threw a punch. Liu dodged and chased him into the kitchen. Just as Liu was about to call the neighbours, the thief spotted the axe for splitting firewood. He struck twice.
 
-Chen Erjie and Cui Ning fell in step together on the road, as country travellers will. They were the only two people on the road. They started talking. They were going in the same direction — Cui Ning's village was past Chen Erjie's — and after a while they were walking together as casually as any two strangers who had decided to share the road for safety.
+“You came after me,” he told the dead man. “I never came after you.”
 
-It was at this point that Old Zhu, back in town, was knocking on Liu Gui's front door, finding it open, walking inside, finding the body in the kitchen, finding the cash gone, and running into the street shouting.
+He went back to the bed for all fifteen strings, wrapped them in a coverlet and walked out.
 
----
+At daybreak Erjie set out from the Zhus’ house. She had gone barely a *li* or two when her feet hurt so much that she had to sit down by the road. A young man in silk shoes and clean socks stopped and bowed. He was on his way home from selling silk bed curtains in town.
 
-## The Arrest, the Confession, and the Execution
+Where was he bound? Chujia Tang. Why, her parents lived close by. Would he mind if she walked with him?
 
-The constables who came to the murder scene were given, within twenty minutes of arrival, what looked to them like a complete case. Old Zhu told them that the junior wife had said, the night before, that *the master has sold me.* The senior madam, summoned from her father's house, confirmed that her husband had, indeed, been planning *something* with the fifteen strings of cash. The body in the kitchen was real. The cash was gone. The junior wife was gone. The fifteen strings of cash were gone with her.
+They had gone only a little way together when two men came running up behind them, their jackets open, shouting for her to stop. One was Old Zhu, her host of the night before.
 
-The conclusion the constables drew was the one anyone in the neighborhood would have drawn. The junior wife had murdered her husband to prevent the sale, taken the cash, and run.
+“There’s been a killing at your house. You’ll have to come back.”
 
-A pursuit was organized within the hour. Constables on horseback overtook Chen Erjie and Cui Ning on the road by mid-morning. The two travellers were stopped, searched, and immediately marked as guilty by every piece of physical evidence: Cui Ning was carrying exactly fifteen strings of copper cash in a bundle. Chen Erjie was the absconding wife. They had been walking together on the road from the murder scene. The constables tied them up and brought them back to the magistrate.
+The young man was about to take his leave.
 
-The magistrate's interrogation followed the standard Southern Song procedure for a capital case in which the suspects refuse to confess: he had them tortured. The original is restrained but specific about this — *yán xíng bī gòng* (严刑逼供), *severe punishment to force confession.* Chen Erjie, after some hours, signed a confession to the murder of her husband. Cui Ning, after some hours, signed a confession to being her accomplice — the lover she had run away to meet, who had helped her swing the axe and split the proceeds.
+“You can’t go either,” the neighbours said.
 
-Neither confession bore any resemblance to what had actually happened. The two suspects had only met, in fact, on the road that morning. Cui Ning had never seen Chen Erjie before in his life. He certainly had not killed her husband. The fifteen strings of cash in his bundle were the result of six months of silk-trading and could be vouched for by any of three named brokers in the capital.
+By now a crowd was gathering. A man with a clear conscience, the onlookers told him, would have nothing to fear from going along.
 
-The magistrate did not call the brokers. The case was complete on paper. The suspects had confessed. The evidence — fifteen strings of cash, two suspects walking together, a corpse, a fleeing wife — was overwhelming. The magistrate signed the verdict and sent the file up to the prefectural court for review. The prefectural court, reading the same dossier, signed the death warrant the same week.
+## What the court counted
 
-Chen Erjie and Cui Ning were beheaded together at the public execution ground, having known each other for approximately three hours of road-walking and approximately three days of shared interrogation, for a murder neither of them had committed and for an affair that had never existed.
+It was only when they reached the house that Erjie saw Liu dead and the money gone. Madam Wang and her father arrived as she was trying to explain.
 
----
+“My father gave him those fifteen strings to start a business,” Madam Wang said. “Why would he tell you he’d pawned you? You took up with a man while we were away. You saw the cash, killed my husband and spent the night next door to make it look innocent. And here you are with the man!”
 
-## The Senior Madam, the Bandit, and the Truth
+The neighbours agreed. The young man finally got to give his name. Cui Ning. He had met this woman for the first time that morning.
 
-The story does not end at the execution ground.
+They searched his bundle. Fifteen strings, exactly. The crowd let out a shout.
 
-Some months later, the senior madam — Liu Gui's first wife, the daughter of old Wang — was traveling by herself through the mountains south of the capital on a journey home from a temple, having decided to take the Buddhist vows of widowhood, when her boat was attacked by river bandits. She was taken upriver and presented to the bandit chief, a man known only by his title **Jingshan Daiwang** (静山大王) — *the Lord of Mount Quiet* — as a prospective new wife.
+At the prefect’s court in Lin’an, Erjie told her story again. The prefect knew where Liu had got the money. He took that as proof that Liu could never have told her anything else.
 
-The bandit chief was, as bandit chiefs in Southern Song urban fiction tend to be, a man of complicated antecedents. He had been, before turning to banditry, a small-time gambler and burglar working the streets of Lin'an. The senior madam, who was beautiful and well-spoken and had no good options, agreed to the marriage in exchange for her life. They lived together for some months in the bandit village. He treated her well. He talked to her in the evenings. He was, by his own account, a reformed man.
+Cui Ning explained that he had sold silk.
 
-One night, drunk on rice wine, he started telling her about the worst thing he had ever done.
+“Who ever heard of such a coincidence?” the prefect demanded. “They lose fifteen strings, and you sell silk for exactly fifteen strings?”
 
-*There was this house in Lin'an. Years ago. I climbed the wall meaning only to take a sack of cash. The owner woke up. We fought in the kitchen. There was an axe. I struck him twice. I took fifteen strings of cash and I left. I have never told anyone.*
+The neighbours pressed their case. The prefect wanted it settled. Under repeated beatings both prisoners finally confessed to being lovers who had killed Liu for his money. The neighbours put their crosses to the record. The cash was returned to the family, where it scarcely covered what the court staff expected to be paid.
 
-The senior madam recognized the house. She recognized the night. She recognized the fifteen strings of cash. She kept her face still through the rest of the conversation, served her husband more wine, waited for him to fall asleep, and at first light went to the nearest county yamen and turned him in.
+The sentences came back from the imperial court. Cui Ning was beheaded. Chen Erjie suffered *lingchi*, execution by cutting. Both sentences were carried out in the marketplace.
 
-The bandit was arrested, brought to court, and confessed to the murder of Liu Gui in full. The wrongful execution of Chen Erjie and Cui Ning was now a matter of record. The Southern Song judicial system, to its limited credit, did what it could: the bandit was executed for the original murder, the magistrate who had signed the death warrant was demoted three grades, the prefectural reviewer was fined, and the families of Chen Erjie and Cui Ning each received a small posthumous indemnity from the imperial treasury. The senior madam took the Buddhist vows she had originally been planning to take, entered a nunnery near Hangzhou, and was never heard from again.
+Here the storyteller turns on us. If the two had planned to run away together, why spend the night with neighbours and leave a message saying exactly where to find her? And under a beating, what confession could a judge fail to get?
 
-The narrator's final comment, in the original, is one of the bleakest sentences in Sanyan: *kě lián jī gè rén mìng, dōu yīn xì yán zhī gù.* (可怜几个人命, 都因戏言之故.) — *Pity these several human lives, all lost because of one piece of teasing.*
+## The widow’s second husband
 
----
+Nearly a year later Madam Wang’s father sent Old Wang to bring her home. An autumn storm drove the pair off the road into a wood. Out stepped a man with a long blade, calling himself the King of Mount Jing.[^king]
 
-## Translator's Notebook
+Old Wang charged at him, missed and fell. The bandit stabbed him to death.
 
-I was prepared, when I first started reading this story, for it to be a moralistic anti-joke fable. *Don't lie even in jest.* That is how the title — *Xì Yán Chéng Qiǎo Huò* (戏言成巧祸), *A Joke That Becomes a Strange Calamity* — gets quoted in modern Chinese textbooks. *See what happens when you do not take your wife seriously, students.*
+Madam Wang clapped her hands.
 
-The actual story is much darker and much more interesting than that.
+“Well killed!”
 
-Chen Erjie does nothing wrong. She does not deserve to die. She does not even deserve to be inconvenienced. She is a teenaged girl who has been told, by the only adult man who has any legal authority over her, that she has just been sold to a stranger and will be collected at dawn. Her response — go to the neighbor's house, leave for her parents at first light — is the most rational response any rational person could possibly have. The system she lives in actively *legalizes* the thing her husband joked about. Her flight is not panic. It is procedure.
+The bandit stopped. Who was that old man to her?
 
-Cui Ning does nothing wrong. He is a small-time silk trader who happens to be carrying the wrong amount of money on the wrong morning down the wrong road. The fifteen strings of cash in his bundle are the entirely legitimate proceeds of six months of work. The fact that they match, to the *coin*, the amount stolen from Liu Gui's bedroom is one of the great cruel coincidences in Chinese vernacular fiction.
+A matchmaker, she told him, had tricked her into marrying the old good-for-nothing after she lost her first husband. All he did was eat. What a favour the bandit had done her.
 
-The magistrate does almost nothing wrong, by the standards of his own job. He has a corpse, an absconding wife, an unrelated traveler with the right amount of money, two confessions extracted by methods that were considered routine in the Southern Song judicial system, and a tight chain of circumstantial evidence. He signs the warrant. He goes home. He probably does not lose any sleep.
+Would she be mistress of his stronghold?
 
-What Feng Menglong is doing, when he picks up the older Southern Song *huaben Cui Ning Wrongfully Beheaded* and rewrites it for his Ming-dynasty readers as *The Fifteen Strings of Cash: A Joke That Becomes a Strange Calamity,* is something that I think no English-language summary I have ever read of this story has gotten right. He is not writing a fable about jokes. He is writing a procedural about the **collapse of evidentiary judgment** — about what happens when a criminal-justice system that was supposed to *xǐ yuān* (洗冤, "wash away the wronged" — the same phrase Song Ci uses in the title of his forensic manual) instead manufactures the wrong from scratch, in fifteen pages, with everyone playing the part assigned to them by their station.
+She could see no other way out. That night there was mutton and wine for the wedding.
 
-The husband plays the drunk. The wife plays the runaway. The stranger plays the lover. The neighbor plays the witness. The magistrate plays the magistrate. None of them is malicious. All of them are wrong. Two innocents die.
+Within half a year a few profitable robberies had given them enough to live on. Morning and evening she urged him to give up the road. At last they rented a house in town and opened a small general store. Sometimes he went to a temple to pray.
 
-The senior madam — who is, in fact, the only character in the entire story to do anything that actually changes the outcome — does not get her sister-wife back. She does not get her husband back. The man who killed her husband is dead, but so are two people who did not kill her husband. The compensation paid to their families by the imperial treasury, the original tells us with no editorial comment, was about a hundred strings of cash apiece. Less than seven times the price of the joke that started the whole thing.
+One day as they sat together he told her he wanted to pay for rites for the dead. Two people he had killed himself. Two more had died through his fault.
 
-I had to put the story down for a while when I got to the line about the cash.
+“Who were the two you killed?”
 
-The other thing that has stayed with me is the bandit's confession. He tells the senior madam — his new wife, who he has no particular reason to suspect — about the worst thing he has ever done, while drunk, late at night, the way men who have done bad things sometimes tell women in the dark about the bad things they have done. He is not asking forgiveness. He is not bragging. He is just unloading. And the woman he has chosen as his confessor turns out to be the only person in the entire province who has both the standing and the motive to put a noose around his neck.
+One, he said, was her husband. The old man in the wood. First he had taken the man’s life, then his wife. How could the dead man rest?
 
-That is the sort of detail you cannot make up. Feng Menglong did not make it up. The story, in some form, was almost certainly a real Southern Song case — the *huaben* genre was based on professional storytellers retelling actual court records to crowds in the marketplaces of Lin'an, and *Cui Ning Wrongfully Beheaded* shows up in a thirteenth-century manuscript with the editorial note *jīn àn* (今案) — *current case.* Somewhere in the records of the Lin'an prefectural court, in some month of some year in the late twelfth century, two innocent people were beheaded for a crime committed by a man who confessed it years later in bed to the dead man's first wife.
+“How else could we have come to be together?” she said. “Let that go. Who was the other?”
 
-The seventeen-year-old who walked out of her husband's house at midnight and the small-time silk trader she met in the dawn were, on the day they died, the two most unlucky people in the entire Southern Song empire.
+He had lost at gambling about a year ago. A door stood unlatched. Inside, a drunk lay asleep with a pile of coins at his feet. The man had woken up and said the money came from his father-in-law. There had been a chase, an axe, two blows. Fifteen strings. Later he heard that the man’s concubine and a fellow named Cui Ning had paid for it with their lives.
 
-Five hundred years before *Twelve Angry Men*, six hundred years before *In Cold Blood*, Feng Menglong and his anonymous Southern Song predecessor wrote the case down because they thought somebody ought to.
+Madam Wang thought of how hard she herself had pressed for those two deaths. She kept up a cheerful face until she could get away the next day.
 
----
+## The second judgment
 
-*Next tale: **The Oil-Seller and the Courtesan** — how a poor oil vendor saved up for a single evening with the most expensive woman in the capital, and what happened when she came home drunk to his rented room.* → [Coming soon]
+A new prefect had been in office barely a fortnight. Madam Wang went straight to his court. She named her husband Liu Gui, the servant Old Wang and the two people who had died under the first judgment. The bandit was arrested. Under torture he repeated what he had told her in private.
 
----
+Sixty days later the imperial order came. The bandit was to be beheaded without waiting for the usual season. The first judge lost his office and was reduced to commoner status. Officials were to find the families of Chen Erjie and Cui Ning and provide relief. The state took half the bandit’s property. The other half went to Madam Wang, whom he had forced into marriage.
 
-[^liu-gui]: **Liu Gui (刘贵):** A small-merchant character in Southern Song urban fiction. The original *huaben* gives him the typical portrait of the over-extended Lin'an shopkeeper of the late twelfth century — three failed businesses, two wives, one demanding father-in-law, and a chronic alcohol problem. Modern Chinese-literature scholarship reads him as a representative of the new commercial class created by the explosion of Lin'an's urban economy after the Jin invasion of 1127 forced the Song court to relocate to the south. These men were often the first generation in their families to live by trade rather than agriculture, and their stories are full of the financial and domestic anxieties of recent commercialization.
+She watched his execution. She took his head as an offering to Liu Gui, Chen Erjie and Cui Ning, and wept. She gave her share of the property to a Buddhist convent and spent the rest of her long life reciting scripture for the dead.
 
-[^chen-erjie]: **Chen Erjie (陈二姐):** "Chen the Second Daughter." In Southern Song naming convention, junior wives and daughters of poor families were often known publicly only by their family name and birth order, never by a personal name. The fact that the original story never gives her a personal name — even when she is on trial for her life — is one of its quietly devastating details. The senior wife is *the great madam.* Chen Erjie is *the second one.*
+## The fourth life
 
-[^fifteen-strings]: **Fifteen strings of cash (十五贯):** A *guàn* (贯) was a string of one thousand standard copper coins. Fifteen *guàn* — fifteen thousand copper coins — was, in late twelfth-century Lin'an, roughly the cost of: (a) a year's living expenses for a modest household, (b) a small commercial loan for a stall vendor, or (c) the bride-price for a junior wife from a poor family. The fact that the joke price Liu Gui assigns to Chen Erjie is exactly the same as a plausible loan amount, and exactly the same as a plausible bride-price, is what makes the joke immediately credible to Chen Erjie. The number was chosen by the original storyteller to be ambiguous on purpose.
+The bandit’s count of four is exact. He killed Liu Gui and Old Wang. His theft led to the executions of Chen Erjie and Cui Ning. He never learns, during that conversation, that the man he thinks was his wife’s husband was her servant, and the stranger in the house was her husband. She has heard him account for all four lives before she tells the court who any of them were to her.
 
-[^old-zhu]: **Old Zhu (朱三老儿):** "Old Zhu the Third." A neighbor figure who appears in many Sanyan stories — the half-asleep middle-aged shopkeeper next door whose half-remembered testimony, given to the constables in the morning, becomes the prosecution's key witness. In the *Cui Ning* tradition Old Zhu is a sympathetic character; he has done nothing wrong, and his evidence is given honestly. He is just one more piece in the chain of small honest acts that send two innocent people to the execution ground.
+The verdict orders aid for two families. The widow brings an offering to three people. The one missing from that last list is Old Wang, who twice set out to carry her bags.
 
-[^cui-ning]: **Cui Ning (崔宁):** The eponymous figure of the original Southern Song *huaben*, *Cui Ning Wrongfully Beheaded* (错斩崔宁). A silk-trading commissioner from Jianyang in northern Fujian — by trade, by the way, exactly the same county and exactly the same period as the great forensic theorist Song Ci. Modern critics have noted the irony that the *Xi Yuan Ji Lu* and the *Cui Ning* story were written within the same generation in the same county, the one teaching magistrates how to wash away wrongful verdicts, the other recording the wrongful verdict that nobody washed away. There is no evidence Song Ci and the storyteller of *Cui Ning* knew of each other, but the parallel is too close to ignore.
+<details class="historical-context">
+<summary>How the ending changed on stage · 从话本到昆曲</summary>
+
+### The Ming collection
+
+The heading of [chapter 33](https://zh.wikisource.org/wiki/醒世恆言/第33卷) gives *Cui Ning Wrongfully Beheaded* (错斩崔宁) as an alternative title associated with a Song version. The narrative is set in Southern Song Lin’an. The edition read here is Feng Menglong’s Ming collection. The chapter supplies no dated court record for this case.
+
+### Zhu Suchen’s play
+
+The early Qing playwright Zhu Suchen (朱素臣) developed a double plot in *The Dream of Two Bears* (双熊梦). The surname Xiong (熊) means “bear.” Two brothers, Xiong Youlan and Xiong Youhui, each face a miscarriage of justice. The official who intervenes is Kuang Zhong, a prefect of Suzhou in the Ming dynasty. [An account of Kuang Zhong and the stage story](https://www.nydi.gov.cn/sitesources/nysjwjw/page_pc/xcjd/s/article69a7d890ac3d4727b91cf54ad63b323b.html) traces the change.
+
+### The 1956 Kunqu production
+
+The [Zhejiang production that opened in Hangzhou in January 1956](https://www.zjzzgz.gov.cn/art/2011/4/22/art_1413013_14828120.html) concentrated on Xiong Youlan’s case. The victim is now a butcher and the young woman is his foster daughter. Kuang Zhong stops the execution and tracks down Lou Ashu, the killer. The theatrical question is whether the official can save the pair in time. In the prose tale Madam Wang is left to ask what she can do for the dead. [Notes on the adaptation](https://www.marxists.org/chinese/zhouenlai/157.htm) describe the removal of the second brother’s plot and the dream.
+
+</details>
+
+## A note on the translation
+
+Liu says 典, “pawn.” Erjie soon uses 卖, “sell.” He can imagine the bargain being reversed if his business goes well. She has to imagine a stranger arriving in the morning to take her away.
+
+[^erjie]: 二姐, literally “Second Sister,” is what the household calls the daughter of the cake seller surnamed Chen. The narrator gives no exact age.
+
+[^wang]: 王员外, rendered here as Madam Wang’s father, is the head of the household. 老王, Old Wang, is the servant he twice sends to fetch his daughter.
+
+[^cash]: A *guan* (贯) is a string of cash, a unit for counting copper coins. Nothing in the tale identifies individual coins or ties Cui Ning’s bundle to Liu’s bed.
+
+[^pawn]: Liu’s promise to pay interest makes the financial sense of 典 explicit. The story tells us what he claims to have arranged. It gives no contract or ruling on whether such a bargain would stand.
+
+[^king]: 静山大王 is the bandit’s grand title for himself. The thief in the bedroom goes unnamed until the widow hears his story.
 
 <details class="original-text">
-<summary>📜 Original Text in Classical Chinese · 文言原文（《醒世恒言·卷三十三 十五贯戏言成巧祸》全文 · 宋本作《错斩崔宁》）</summary>
+<summary>Read the Chinese text · 《醒世恒言》卷三十三《十五贯戏言成巧祸》</summary>
 
 > 聪明伶俐自天生，懵懂痴呆未必真。
 > 嫉妒每因眉睫浅，戈矛时起笑谈深。
@@ -253,61 +282,11 @@ Five hundred years before *Twelve Angry Men*, six hundred years before *In Cold 
 > 善恶无分总丧躯，只因戏语酿殃危。
 > 劝君出话须诚实，口舌从来是祸基。
 
-*Source: 冯梦龙《醒世恒言·卷三十三 十五贯戏言成巧祸》（宋本作《错斩崔宁》），明天启七年（1627）金阊叶敬池刻本. Public domain. 全文 via [古诗文网 / 古文岛 m.gushiwen.cn](https://m.gushiwen.cn/guwen/bookv_6f52b6a2f166.aspx).*
+*Chinese text from the site’s existing transcription of [《醒世恒言》卷三十三](https://m.gushiwen.cn/guwen/bookv_6f52b6a2f166.aspx). Compare the [Wikisource text](https://zh.wikisource.org/wiki/醒世恆言/第33卷). Punctuation and some characters vary.*
 
 </details>
-
-<details class="historical-context">
-<summary>🏛️ Historical Context · 历史背景</summary>
-
-### From Court Record to Marketplace Tale to Ming Anthology
-
-The story we now read as *The Fifteen Strings of Cash* in Feng Menglong's *Stories to Awaken the World* (1627) had at least four lives before it reached the Ming dynasty.
-
-**Life One: Court record.** The original case appears to have been a real Southern Song wrongful-execution scandal in the Lin'an (modern Hangzhou) prefecture, dated by internal evidence to the late twelfth century. The names of the three principals (Liu Gui, Chen Erjie, Cui Ning) are typical Southern Song commoner-class names; the legal procedures described in the story match the actual Southern Song judicial code; and the indemnity-and-demotion outcome at the end is consistent with documented Song-dynasty post-mortem corrections of wrongful verdicts.
-
-**Life Two: Marketplace storytelling.** Lin'an in the thirteenth century supported a population of perhaps a million people — at the time, the largest city in the world — and a vast network of professional storytellers (*shuō huà rén*, 说话人) who told serialized fiction in tea houses, marketplaces, and pleasure quarters. The *Cui Ning* case, with its lurid mix of marital suspicion, wrongful execution, and bandit confession, was an obvious storytelling property and almost certainly entered the *huaben* (话本, "story-text") repertoire within a generation of the original event.
-
-**Life Three: Manuscript circulation.** The *huaben* version, titled *Cuò Zhǎn Cuī Níng* (错斩崔宁, *Cui Ning Wrongfully Beheaded*), survived in manuscript through the Yuan dynasty (1271–1368) and was eventually included in the early-Ming anthology *Jīng Běn Tōng Sú Xiǎo Shuō* (京本通俗小说, "Capital Edition Vernacular Stories"), a collection that preserved many Southern Song *huaben* in something close to their original spoken form.
-
-**Life Four: Feng Menglong's Sanyan.** In 1627 the great Ming editor and folklorist Feng Menglong (冯梦龙, 1574–1646) included the story in the third and final volume of his *Sanyan* trilogy, *Xing Shi Heng Yan* (醒世恒言, *Stories to Awaken the World*), as Volume 33. He retitled it *Shí Wǔ Guàn Xì Yán Chéng Qiǎo Huò* (十五贯戏言成巧祸) — "*Fifteen Strings of Cash: A Joke Become a Strange Calamity*" — and added the famous "*dé shèng tóu huí*" (得胜头回) framing prologue about the young scholar Wei Pengju (魏鹏举) whose drunken letter to his wife about a fake concubine destroys his career. The Wei Pengju prologue is a classic Sanyan device: a shorter parallel story that prefigures the moral structure of the main tale.
-
-### Sanyan as a Project
-
-Feng Menglong's *Sanyan* (三言, "Three Words") trilogy comprises *Yu Shi Ming Yan* (喻世明言, *Stories to Instruct the World*, 1620), *Jing Shi Tong Yan* (警世通言, *Stories to Caution the World*, 1624), and *Xing Shi Heng Yan* (醒世恒言, *Stories to Awaken the World*, 1627). Each volume contains forty stories drawn from earlier *huaben* manuscripts, court cases, and oral traditions, edited and rewritten by Feng Menglong into the literary vernacular of the late Ming. Together with Ling Mengchu's *Two Slappers of the Table* (二拍, 1628 and 1632) — *Pāi Àn Jīng Qí* (拍案惊奇, "Slapping the Table in Astonishment") — the five volumes are collectively known as *Sānyán Èrpāi* (三言二拍), the canonical corpus of Ming-dynasty short vernacular fiction.
-
-The *Sanyan* stories are not the courtly classical-Chinese tales (*chuanqi*) of the Tang dynasty or the supernatural anecdotes (*zhiguai*) of the Six Dynasties. They are urban, demotic, and concerned almost exclusively with the lives of merchants, courtesans, monks, judges, and travelers in the cities of late-imperial China. They are the first major body of Chinese fiction to take seriously the lives of people who were not aristocrats — and *The Fifteen Strings of Cash*, with its teenaged junior wife, its broke shopkeeper, its hungover small-time burglar, and its road-walking silk vendor, is a textbook example.
-
-### The Yuan-Dynasty Play and the 1956 Kunqu Adaptation
-
-The *Cui Ning* story was first dramatized in the Ming dynasty by **Zhu Suchen** (朱素臣) under the title *Shuāng Xióng Mèng* (双熊梦, *The Dream of Two Bears*) — a *chuanqi* (传奇) play in which Liu Gui's case is doubled with a structurally parallel case involving two other young men named Xiong (熊, "bear"), all four wrongful executions being eventually rectified by an upright Qing-dynasty censor. *Shuang Xiong Meng* held the stage for two centuries.
-
-The story re-entered popular consciousness in 1956, when the **Zhejiang Provincial Kunqu Troupe** (浙江省昆苏剧团, ancestor of the modern Zhejiang Kunqu Opera) staged a radically condensed adaptation under the simple title *Shí Wǔ Guàn* (十五贯, *Fifteen Strings of Cash*). The 1956 adaptation cut the *Cui Ning* plot to a single concentrated act focusing on the upright magistrate **Kuang Zhong** (况钟) — a real fifteenth-century official — who, faced with a confession-based wrongful-execution case modeled on Cui Ning, refuses to sign the death warrant and personally re-investigates the case. The play was performed in Beijing in May 1956 and was personally praised by Premier Zhou Enlai as a model for *yī chū xì jiù huó le yī gè jù zhǒng* (一出戏救活了一个剧种) — "one play single-handedly saving an entire operatic genre" (Kunqu was at that point in serious decline). The 1956 *Fifteen Strings of Cash* is widely credited with the post-1949 revival of Kunqu opera in mainland China.
-
-The 1956 adaptation has, however, almost nothing in common with the original Feng Menglong story except the title and the McGuffin. Modern Chinese audiences who know *Shi Wu Guan* often do not realize that the original Sanyan tale ends with two innocent people dead, no upright magistrate, and a confession extracted only because the killer happened to marry his victim's first wife.
-
-### Editions
-
-- The standard modern Chinese edition is **Renmin Wenxue Chubanshe (人民文学出版社), *Xing Shi Heng Yan*** (1956, repeatedly reprinted), edited by Gu Xuejie (顾学颉).
-- The full text is in the public domain at [古诗文网 / 古文岛](https://m.gushiwen.cn/guwen/book_a8024a02f72e.aspx) and at [Project Gutenberg #25325](https://www.gutenberg.org/ebooks/25325).
-- The standard English translation of selected Sanyan stories remains **Yang Hsien-yi and Gladys Yang, *The Courtesan's Jewel Box: Chinese Stories of the Xth–XVIIth Centuries*** (Beijing: Foreign Languages Press, 1957), which includes a translation of *Cui Ning* under the title *The Fifteen Strings of Cash.* A more recent annotated translation by **Shuhui Yang and Yunqin Yang, *Stories to Awaken the World: A Ming Dynasty Collection, Volume 3*** (Seattle: University of Washington Press, 2009), provides the complete text of *Xing Shi Heng Yan* in modern scholarly English.
-
-</details>
-
-## Translator's Note
-
-This tale from Feng Menglong's vernacular story collection has always struck me for its moral clarity and narrative restraint. Feng Menglong's genius is how ordinary greed becomes mythic — a merchant's mistake elevated to cosmic consequence.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Bandit Whose Father Came Back From the Dead to Warn Him: A Qing Tale of Stolen Money, a Widow's Curse, and the Only Kind of Robbery That Never Fails](/posts/the-bandit-whose-father-came-back-to-warn-him) — a story of karmic debt that refuses simple justice
-- [The Mother Whose Body Had Never Given Birth: A 13th-Century Chinese Postpartum Forensic Test](/posts/the-mother-whose-body-had-never-given-birth) — a tale where retribution arrives from an unexpected quarter
-- [The Pedant Whose Ghost Friend Saw No Light: A Qing Dynasty Ghost Story](/posts/the-pedant-whose-ghost-friend-saw-no-light) — proof that karma in these texts is never mechanical
-- [The Courtesan Who Drowned a Fortune to Punish a Coward: A Ming Dynasty Tragedy](/posts/the-courtesan-who-threw-treasures-into-the-river) — a love story in which the grave is a threshold, not a wall
-- [The Ghost Who Forgot to Vanish: A Qing Dynasty Murder Mystery](/posts/the-ghost-who-forgot-to-vanish) — an encounter that blurs the line between haunting and hospitality
+- [The Oil Peddler Who Won the Famous Courtesan](/posts/the-oil-peddler-who-won-the-famous-courtesan) follows another man in Hangzhou who has saved up a very particular sum.
+- [The Courtesan Who Threw Her Treasures into the River](/posts/the-courtesan-who-threw-treasures-into-the-river) turns on what a man thinks a woman is worth.

@@ -67,7 +67,7 @@ First she went to the local magistrate's office and made two requests. She wante
 
 She got both.
 
-Then she went to a baker and ordered rice balls. Several **shí** of them — meaning many pounds, enough to feed a household for weeks. She had them soaked in malt and honey, until they were dense and sticky and sweet.
+Then she went to a baker and ordered rice balls. Several **shí**[^shi] of them — meaning many pounds, enough to feed a household for weeks. She had them soaked in malt and honey, until they were dense and sticky and sweet.
 
 On the first day of the eighth month, she carried the rice balls, the sword, and the dog up the mountain. She arrived at the temple at the mouth of the cave. She sat down. She placed the rice balls in a heap right at the cave entrance.
 
@@ -103,7 +103,7 @@ Then she walked home. The original is very specific about this: *缓步而归* �
 
 ---
 
-When the **King of Yue** (越王 — *Yuèwáng*, the local sovereign of the southeastern kingdoms before full Chinese unification) heard what had happened, he made her his queen.
+When the **King of Yue**[^yueking] (越王 — *Yuèwáng*, the local sovereign of the southeastern kingdoms before full Chinese unification) heard what had happened, he made her his queen.
 
 He appointed her father as magistrate of Jiangle. He gave her mother and her sisters land and gold.
 
@@ -135,13 +135,9 @@ Reading it in 2026, the weight is still there.
 
 ---
 
-*Next tale: **The Magistrate Who Went to Hell to Cut Taxes** — a Qing dynasty county official refuses to keep paying tribute to the underworld, and goes down a well to argue his case with Lord Bao.* → [Coming soon]
-
----
-
 [^tiying]: **Tiying** (缇萦) — a famous Han dynasty story (c. 167 BCE) in which a young girl petitioned Emperor Wen of Han to spare her father from a punishment of bodily mutilation, offering herself as a slave instead. The emperor was so moved that he abolished mutilation as a legal penalty. Li Ji invokes Tiying as the ideal of a daughter who saves her parents through extraordinary action — and uses it to argue that since she cannot match Tiying's achievement, her life is worth less.
 
-[^shi]: **Shí** (石) — a Han-dynasty unit of dry measure, roughly equivalent to 50–60 kilograms of grain. "Several **shí** of rice cakes" meant a quantity large enough to feed a serpent the size of a small house.
+[^shi]: **Shí** (石) is a measure of capacity for grain. Its value varied. The quantity makes the rice a substantial lure.
 
 [^yueking]: **King of Yue** (越王) — at the time the story is set, the **Yue** (越) refers to the loosely organized non-Han kingdoms of what is now Fujian, Zhejiang, and northern Guangdong. The "King of Yue" here is a local sovereign, not a successor to the famous Spring and Autumn period Yue kingdom of Goujian.
 
@@ -184,14 +180,6 @@ The story is striking for its time in three ways:
 A folk song commemorating Li Ji is said to have survived in the Fujian highlands at least into the Tang dynasty, though no recording of it remains.
 
 </details>
-
-## Translator's Note
-
-This tale from Gan Bao's *In Search of the Supernatural* has always struck me for its domestic intimacy and structural unease. The living-married-to-the-dead motif haunts me — the question of consent across the grave, asked without judgment.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

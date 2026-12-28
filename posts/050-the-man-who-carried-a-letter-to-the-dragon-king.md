@@ -17,7 +17,7 @@ seo_description: "A classical Chinese ghost story by Li Chaowei, translated: a s
 
 ### *The woman by the marsh, the letter she sealed with tears, and the uncle who drowned a city to bring her home*
 
-*From **Tang Chuanqi · Liuzhi Zhuan** (柳毅传) — Tang Dynasty, by Li Chaowei (李朝威)*
+*From **Tang Chuanqi · Liu Yi Zhuan**[^chuanqi] (柳毅传) — Tang Dynasty, by Li Chaowei (李朝威)*
 
 *By Li Chaowei (李朝威, Tang Dynasty) · Translated with annotations*
 
@@ -31,7 +31,7 @@ seo_description: "A classical Chinese ghost story by Li Chaowei, translated: a s
 
 ### The Road
 
-In the year *Yifeng* (仪凤, 679 CE), during the reign of Emperor Gaozong, there was a scholar named Liu Yi (柳毅, a young man from Xiangnan — the region south of Dongting Lake) who had failed the imperial civil-service examinations. He was riding home. On the way he stopped at a friend's house in Jingyang, said goodbye, and set out on the last leg of his journey.
+During the *Yifeng* era (仪凤)[^yifeng], during the reign of Emperor Gaozong, there was a scholar[^ru-sheng] named Liu Yi (柳毅, a young man from Xiangnan — the region south of Dongting Lake[^dongting]) who had failed the imperial civil-service examinations. He was riding home. On the way he stopped at a friend's house in Jingyang, said goodbye, and set out on the last leg of his journey.
 
 Six or seven *li* out of Jingyang, his horse startled. Something flew up from the roadside — the horse bolted sideways, threw him off the main road, and didn't stop until it had carried him another six or seven *li* in a blind panic. Liu Yi remounted, walked on. Then he saw the woman.
 
@@ -81,7 +81,7 @@ The Dragon King opened it. He read it. Then he put his face in his hands and wep
 
 The court fell silent. Then a eunuch came forward and took the letter to the Inner Palace. Within an hour, the whole palace was in mourning.
 
-The Dragon King raised his hand and said to his attendants: *"Quiet. Say nothing. My brother Qian Tang must not hear of this."*
+The Dragon King raised his hand and said to his attendants: *"Quiet. Say nothing. My brother Qian Tang[^qian-tang] must not hear of this."*
 
 Liu Yi asked: *"Who is Qian Tang?"*
 
@@ -167,11 +167,7 @@ Li Chaowei writes the Dragon World with such material precision — the palace o
 
 ---
 
-*Next tale: an old farmer in Shandong finds his dead son's grave disturbed — and realizes the pig in the next yard has been waiting for this.* → [Coming soon]
-
----
-
-[^yifeng]: The reign year *Yifeng* (仪凤, "Auspicious Phoenix") corresponds to 679 CE, during the reign of Emperor Gaozong (r. 649–683) of the Tang Dynasty. This anchors the story in a specific historical moment — late seventh-century China, when the Tang empire was at its cultural height.
+[^yifeng]: **Yifeng** (仪凤) is an era name in the reign of Tang emperor Gaozong. The opening gives the era without specifying a single year.
 
 [^ru-sheng]: A *ru sheng* (儒生, "Confucian scholar") is a classical learning candidate — someone studying for the civil-service examinations. The Tang examination system was complex, with several different tracks. Classical scholarship was the most prestigious path to government office.
 
@@ -179,7 +175,7 @@ Li Chaowei writes the Dragon World with such material precision — the palace o
 
 [^qian-tang]: The Qian Tang River (钱塘江) runs through Zhejiang province and empties into Hangzhou Bay. It is famous for one of the world's largest tidal bores — a wall of water that surges upriver twice a day, reaching heights of up to nine meters. Li Chaowei is using the Qian Tang bore as a mythological template: Qian Tang's power is tidal — enormous, periodic, and irresistible.
 
-[^chuanqi]: *Chuanqi* (传奇, literally "transmitting the extraordinary") is a Tang dynasty literary genre — short narrative fiction in classical Chinese. The *Chuanqi* tradition gave rise to the later * zhiguai* and eventually the vernacular short story. Famous *chuanqi* include "The Tale of Yingying" (莺莺传) by Yuan Zhen, "The Tale of Li Wa" (李娃传), and "The Tale of the Curly-Bearded Stranger" (虬髯客传). Li Chaowei's *Liuzhi Zhuan* is among the most famous.
+[^chuanqi]: **Chuánqí** (传奇), tales of the marvelous, is the name often given to the literary narratives of the Tang that include Liu Yi’s journey to the dragon palace.
 
 <details class="original-text">
 <summary>📜 Original Text in Classical Chinese · 文言原文</summary>
@@ -220,14 +216,6 @@ Li Chaowei writes the Dragon World with such material precision — the palace o
 **Li Chaowei's closing note** — the final paragraph, where Li Chaowei signs his name and comments on the story, is itself a *chuanqi* convention. He says the five types of creatures (the *wuchong* — scaled, shelled, hairy, feathered, bare) each have their own form of wisdom; Liu Yi represents the highest human virtue applied to the dragon world. *"I felt this was right,"* he writes, *"so I wrote it down."* It's a modest end to one of the strangest and most beautiful love stories in classical Chinese literature.
 
 </details>
-
-## Translator's Note
-
-This tale from the Tang dynasty *chuanqi* tradition has always struck me for its tenderness and refusal to sentimentalize. Tang dynasty prose has a cinematic economy that modern short fiction still envies — every clause carries weight.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

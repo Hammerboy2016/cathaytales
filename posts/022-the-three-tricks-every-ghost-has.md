@@ -96,8 +96,6 @@ What Yuan Mei is up to here, I think, is sneaking a piece of moral argument into
 
 I keep coming back to her last gesture. She doesn't argue with him. She doesn't try one more trick. She bows twice and runs into the dark — and because she runs, the road is safe afterwards.
 
-*Next tale: **The Soul That Walked Out the Door** — a Tang dynasty love story where a girl's soul leaves her sickbed to follow her cousin a thousand miles, and her body waits.* → [Coming soon]
-
 ---
 
 [^xiaolian]: A *xiàolián* (孝廉) was, by the Qing dynasty, a successful candidate at the provincial-level examination — equivalent to a *jǔrén* (举人) — eligible for low-to-middle official appointments. The term comes from the much older Han dynasty recommendation system for "filial and incorrupt" candidates.
@@ -133,14 +131,6 @@ I keep coming back to her last gesture. She doesn't argue with him. She doesn't 
 **Mao Lake and the Songjiang setting.** Mao Lake (泖湖, also written 泖湾) was a wetlands area west of the city of Songjiang, in what is now the Qingpu district of greater Shanghai. In the Qing it was a sparsely populated area of paddies, fish ponds, and willow groves — exactly the kind of liminal, foggy landscape that produced ghost stories. Yuan Mei's cousin Lü was a *lǐnshēng* (廪生), a stipended government student at the prefectural school in Songjiang, which would have placed him on real, walkable ground for this story.
 
 </details>
-
-## Translator's Note
-
-This tale from Yuan Mei's *What the Master Would Not Discuss* has always struck me for its domestic intimacy and structural unease. Yuan Mei writes the grotesque not as horror, but as dark comedy — the laugh catches in your throat.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

@@ -29,10 +29,8 @@ This story sits at the heart of *Liaozhai*. It is one of the few tales in the co
 
 The two main characters:
 
-- **Sun Zichu** (孙子楚): a young scholar from Guangxi province. He was born with an extra finger ("枝指" — a sixth finger branching from one of the others, a real congenital condition). He is shy, slow of speech, and so credulous that anything you tell him he believes. His friends have nicknamed him *Sun Chī* — "Sun the Fool."
+- **Sun Zichu** (孙子楚): a young scholar from Guangxi province. He was born with an extra finger[^zhi-zhi] ("枝指" — a sixth finger branching from one of the others, a real congenital condition). He is shy, slow of speech, and so credulous that anything you tell him he believes. His friends have nicknamed him *Sun Chī* — "Sun the Fool."
 - **A Bao** (阿宝): the only daughter of a fabulously wealthy local merchant whose in-laws are nobility. She is described as 绝色 — "of unmatched beauty." She is also, when we first meet her, a teenager bored with the rich boys her father keeps trying to marry her off to.
-
----
 
 ---
 
@@ -44,7 +42,7 @@ In Guangxi province there lived a young scholar named Sun Zichu. He had a reputa
 
 If singing girls were brought to a gathering, he would see them in the distance and turn the other way. Once or twice, friends figured out that this was a game worth playing on him — they sent the singing girls toward him, made the girls flirt and corner him, and watched his face go scarlet to the collarbone and the sweat bead off his chin in fat slow drops. They laughed about it for weeks. They went home and described his frozen, stricken expression to people who had not been there. Pretty soon the description outran him: there was a stock phrase for the way Sun Zichu's face looked when a woman spoke to him, and a stock joke about him, and a nickname.
 
-They called him *Sun Chī* — *Sun the Fool*. *Chī* is the same word Pu Songling will redeem at the end of this story. For now, it is only an insult.
+They called him *Sun Chī* — *Sun the Fool*[^chi]. *Chī* is the same word Pu Songling will redeem at the end of this story. For now, it is only an insult.
 
 His wife had died young. He lived alone.
 
@@ -130,7 +128,7 @@ They sent word to Sun Zichu. He was instantly, fully well. Her father suggested 
 
 A Bao's dowry, modest by her father's standards, was a windfall in Sun's poor household. They grew comfortable. Sun was a bookish man, useless at managing money or land, but A Bao turned out to have a quiet talent for it. She handled the accounts, the estate, the servants. She did not bother her husband with any of it. In three years they were rich.
 
-Then Sun Zichu fell sick with what the text calls 消渴 — *xiāo kě*, the wasting-thirst illness, what we would now identify as diabetes. He died.
+Then Sun Zichu fell sick with what the text calls 消渴 — *xiāo kě*, a wasting illness marked by thirst[^xiao-ke]. He died.
 
 A Bao wept until her eyes would not dry. She stopped sleeping. She stopped eating. People tried to console her; she would not be consoled. One night she got up quietly and hanged herself. A maid found her and cut her down in time; she was revived. After that she still would not eat. Three days passed. The family began to assemble for the funeral.
 
@@ -146,7 +144,7 @@ That year, the examiners had been worrying that the standard examination topics 
 
 All seven of Sun's essays matched.
 
-He placed first in the province. The next year he passed the imperial examination and was appointed to the Hanlin Academy. The Emperor, hearing the strange history of the man, summoned him for an audience and asked him to tell his story. Sun told it, beginning with the finger and ending with the coffin. The Emperor was delighted. Later he sent for A Bao herself and gave her rich gifts.
+He placed first in the province. The next year he passed the imperial examination and was appointed to the Hanlin Academy[^hanlin]. The Emperor, hearing the strange history of the man, summoned him for an audience and asked him to tell his story. Sun told it, beginning with the finger and ending with the coffin. The Emperor was delighted. Later he sent for A Bao herself and gave her rich gifts.
 
 ---
 
@@ -168,13 +166,13 @@ Read this as a fairy tale and it is comforting. Read it as a parable and it is u
 
 There is also something quietly radical about A Bao in this story. She begins as a daughter of wealth being paraded through suitors; she ends as the only person in the story who matches Sun Zichu's *chī*. When he dies, she does not mourn elegantly; she stops eating, and then she hangs herself. When her parents propose a humiliating son-in-law-in-residence arrangement, she rejects it on his behalf and chooses voluntary poverty. She handles the estate so he can read books. The girl who teased a stranger about his sixth finger turns out to be the one woman in the county capable of the same recklessness as the man she teased. Pu Songling's structural argument is that *chī* recognizes *chī*. The joke that started it all — *if he cuts off his finger, I'll marry him* — turns out, in the long arc, to have been the truest sentence A Bao said in the entire story. Because in the end, that is exactly what she did.
 
-[^chi]: 痴 (*chī*) is one of the most freighted single characters in *Liaozhai*. Pu Songling uses it about a third of his protagonists. It carries the dictionary senses of "foolish, stupid," but in Pu's vocabulary it also means *single-minded to the point of self-loss*, *unable to dissemble*, *unable to perform competence socially*. The opposite, in the *Historian of the Strange* coda, is 慧黠 (*huì xiá*) — "clever, sharp, cunning" — which Pu Songling treats as the worse condition. The argument of the coda is that conventional cleverness is the *real* foolishness.
+[^chi]: **Chī** (痴) can suggest both foolishness and devotion. The people who call Sun a fool and the narrator who praises him at the end use the same word.
 
-[^zhi-zhi]: 枝指 (*zhī zhǐ*) — literally "branching finger" — is a real congenital condition, polydactyly. Premodern Chinese medical texts describe it neutrally, but in social contexts it was a minor disfigurement that excluded men from certain occupations (notably ritual ones). The detail is not symbolic in Pu Songling's tale so much as it is documentary: he is telling us that Sun Zichu has a visible flaw that has always set him apart from the rich boys he is competing with.
+[^zhi-zhi]: **Zhīzhǐ** (枝指) literally means a branching finger. A Bao can point to a visible extra digit. Her second demand asks Sun to cut away a part of his character.
 
 [^historian-of-the-strange]: 异史氏 (*Yìshǐshì* — "the Historian of the Strange") is Pu Songling's pen-name for the editorial codas at the end of many *Liaozhai* tales. He is parodying Sima Qian, who closed each chapter of the *Records of the Grand Historian* with *"the Grand Historian remarks…"*. Pu Songling was a failed civil-service candidate writing ghost stories from a small studio in Shandong; the irony of calling himself a *historian* was deliberate.
 
-[^xiao-ke]: 消渴 (*xiāo kě*) — literally "wasting-thirst" — is the classical Chinese medical name for what we now call diabetes mellitus. Late imperial physicians recognized the characteristic symptoms (unquenchable thirst, weight loss, sweet-smelling urine) and considered it a disease of yin depletion and internal heat. In Pu Songling's day it was often, though not always, fatal.
+[^xiao-ke]: **Xiāokě** (消渴) names a cluster of symptoms in traditional medical writing. “Wasting thirst” keeps the vocabulary of the story without assigning a modern diagnosis.
 
 [^hanlin]: 词林 (*cílín* — "Forest of Words") is a poetic name for the Hanlin Academy (翰林院), the elite imperial body of scholar-officials that drafted court documents, tutored princes, and produced official histories. Appointment to the Hanlin was the highest civilian honor a successful examination candidate could receive — and one Pu Songling himself, despite forty years of trying, never came close to.
 
@@ -215,14 +213,6 @@ There is also something quietly radical about A Bao in this story. She begins as
 **On the Hanlin ending:** The story's last act — fake exam questions becoming the real ones, the imperial summons, A Bao's rewards from the throne — is Pu Songling reaching toward a happy ending he himself never lived. He died without ever being summoned by an emperor, without ever entering the Hanlin Academy, and without ever passing the provincial examination. In some readings, *A Bao* is the story Pu Songling told himself about what the world would have looked like if it had been fair to the *chī*.
 
 </details>
-
-## Translator's Note
-
-This tale from Pu Songling's *Strange Tales from a Chinese Studio* has always struck me for its tenderness and refusal to sentimentalize. Pu Songling gives his foxes and ghosts more humanity than the humans in his stories, and the irony is never lost on him.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

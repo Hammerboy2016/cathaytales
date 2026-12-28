@@ -10,7 +10,7 @@ hub: "Taoist Marvels"
 dynasty: "Tang"
 tags: ["Tang dynasty", "chuanqi", "Du Zichun", "Daoism", "immortal", "alchemy", "Hua Shan", "the seven emotions", "love", "classical Chinese tale"]
 excerpt: "A Tang spendthrift wasted two enormous fortunes given to him by the same old man on the same street corner. The third time, given thirty million strings of cash, he finally settled his debts of gratitude. Then the old man brought him to a mountain altar and asked one thing in return — stay silent through whatever you see. Demons could not break him. Hell could not break him. His own infant son, dashed against a stone, broke him with a single sound."
-seo_description: "A classical Chinese tale by Li Fuyan, translated: a Tang spendthrift takes an immortal's silence test — and his own infant son breaks him."
+seo_description: "In the Tang tale of Du Zichun, a spendthrift takes an immortal’s test of silence. Read the story in English alongside the Chinese text."
 ---
 
 # The Silence That Was Worth Three Fortunes / 杜子春
@@ -19,7 +19,7 @@ seo_description: "A classical Chinese tale by Li Fuyan, translated: a Tang spend
 
 *From the **Tang Tales of the Marvelous** (唐传奇) — *Du Zichun*, included in *Xu Xuanguai Lu* (续玄怪录, "Continued Records of the Mysterious and Strange")*
 
-*By Li Fuyan (李复言, fl. early 9th century) · Translated with annotations*
+*English version and notes by Cathay Tales. The source attribution follows [Taiping Guangji, volume 16](https://zh.wikisource.org/wiki/太平廣記/卷第016).*
 
 ---
 
@@ -264,13 +264,9 @@ The seven emotions[^seven-emotions], in classical Chinese inner-cultivation theo
 
 Read as a Daoist allegory, the moral is austere: love disqualifies you for immortality. To ascend, you have to kill the part of yourself that watches a baby die and screams. Read that way, the story is bleak.
 
-But I don't think Li Fuyan agrees with his priest. The narrator gives the priest his sigh — *alas, talent for immortality is the rarest thing on earth* — and then quietly hands the closing line back to Du Zichun: *he could not bear his shame. He vowed to redeem himself somehow. He went back up the mountain searching, and never found it.* Du Zichun is left on Mount Hua looking for a teacher who has decided he is unteachable. The reader is left alone with the question of whether the test was worth passing.
+But I don't think the storyteller agrees with his priest. The narrator gives the priest his sigh — *alas, talent for immortality is the rarest thing on earth* — and then quietly hands the closing line back to Du Zichun: *he could not bear his shame. He vowed to redeem himself somehow. He went back up the mountain searching, and never found it.* Du Zichun is left on Mount Hua looking for a teacher who has decided he is unteachable. The reader is left alone with the question of whether the test was worth passing.
 
 I don't think it was. I think the cry over the baby is the only line in the whole story I trust.
-
----
-
-*Next tale: A plain-faced scholar invited the temple's clay statue of the Hell Judge home for drinks — and the statue showed up.* → [Coming soon]
 
 ---
 
@@ -321,14 +317,14 @@ I don't think it was. I think the cry over the baby is the only line in the whol
 
 > 噫声未息，身坐故处，道士者亦在其前。初五更矣，见其紫焰穿屋上，大火起四合，屋室俱焚。道士叹曰：「错大错矣！」因提其发，投水瓮中。未顷火灭。道士前曰：「吾子之心，喜怒哀惧恶欲皆能忘，所未臻者，爱而已。向使子无噫声，吾之药成，子亦上仙矣。嗟乎！仙才之难得也！吾药可重炼，而子之身犹为世界所容矣。勉之哉！」遥指路使归。子春强登基观焉，其炉已坏，中有铁柱大如臂，长数尺。道士脱衣，以刀子削之。子春既归，愧其忘誓，复自勉以雪前耻。复至云台峰，访其遗迹，杳不可见，叹恨而归。
 
-*Source: 《续玄怪录·杜子春》— 唐·李复言. Public domain. [中国哲学书电子化计划 ctext.org](https://ctext.org/wiki.pl?if=gb&res=586091).*
+*Source: 杜子春, in [太平廣記, volume 16](https://zh.wikisource.org/wiki/太平廣記/卷第016). The entry cites 續玄怪錄.*
 
 </details>
 
 <details class="historical-context">
 <summary>🏛️ Historical Context · 历史背景</summary>
 
-**Author and date.** *Du Zichun* survives as a self-contained tale in *Xu Xuanguai Lu* (续玄怪录, "Continued Records of the Mysterious and Strange"), a collection compiled in the early 9th century by Li Fuyan (李复言), a mid-Tang official and storyteller best known for the *chuanqi* form. Some Song-era catalogues attribute the collection to Niu Sengru (牛僧孺), who compiled the original *Xuanguai Lu* — the question of authorship has been debated for a thousand years and is unlikely ever to be settled. What is clear is that the story was already canonical by the late Tang and was being retold in *biànwén* (变文, popular illustrated narrative) form by the time of the Dunhuang manuscripts.
+**Author and date.** This Tang tale survives in the tenth-century anthology *Taiping Guangji*. Its editors name the collection *Xu Xuanguai Lu* (續玄怪錄, “Continued Records of the Mysterious and Strange”). The credit identifies a book, leaving the authorship of the individual tale open.
 
 **Buddhist–Daoist fusion.** *Du Zichun* is one of the cleanest examples of a tale built on the seam between two religious worlds. The structure of the test — silence under demonic visions, decapitation, hell punishments, rebirth into a new gendered body — is recognizably Buddhist; the seven-emotions framework, the alchemical furnace, the elixir, the cloud-platform peak of Mount Hua, and the priest in his yellow cap are all Daoist. The story does not try to reconcile the two. It uses Buddhist cosmology as the *content* of the test and Daoist alchemy as the *purpose*. The implicit theology is that the world's suffering is real and must be passed *through*, but only as a stage on the way to immortality.
 
@@ -337,14 +333,6 @@ I don't think it was. I think the cry over the baby is the only line in the whol
 **Afterlife in modern literature.** The Japanese writer Akutagawa Ryūnosuke (芥川龍之介) rewrote the story in 1920 as *Toshishun* (杜子春), giving it a distinctly humanist ending: in Akutagawa's version Du Zichun cries out not for his child but for his beaten mother, and the priest forgives him on the grounds that any seeker who could have stayed silent through *that* would have been a monster. The change is small and the moral is opposite: Akutagawa's priest treats the failure of silence as the proof of humanity. Read alongside the Tang original it is a useful mirror — a thousand years and a sea apart, the same test produces opposite conclusions about what a good man should do.
 
 </details>
-
-## Translator's Note
-
-This tale from the Tang dynasty *chuanqi* tradition has always struck me for its wit and philosophical depth. Tang dynasty prose has a cinematic economy that modern short fiction still envies — every clause carries weight.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

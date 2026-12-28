@@ -27,7 +27,7 @@ seo_description: "A classical Chinese ghost story by Pu Songling, translated: a 
 
 ## The Story
 
-One autumn day, Song Tao (宋焘, a county-level *shengyuan* — a government-sponsored student) fell ill and lay resting on his bed. Around midday, he heard voices outside and looked up to see an official in ceremonial robes, holding a summons, leading a horse with a white blaze on its forehead.
+One autumn day, Song Tao (宋焘, a county-level *shengyuan* — a government-sponsored student)[^linshi] fell ill and lay resting on his bed. Around midday, he heard voices outside and looked up to see an official in ceremonial robes, holding a summons, leading a horse with a white blaze on its forehead.
 
 "Your presence is requested at the examination," the official announced.
 
@@ -49,7 +49,7 @@ Both men wrote their essays in silence. When Song Tao submitted his, one passage
 
 The officials passed the essay among themselves, praising it. Song Tao was called forward.
 
-"The position of **City God** (城隍, a guardian spirit of a specific city in the bureaucratic underworld) for Henan Province has opened," they told him. "You are qualified for the role."
+"The position of **City God** (城隍, a guardian spirit of a specific city in the bureaucratic underworld)[^yinshi] for Henan Province has opened," they told him. "You are qualified for the role."
 
 Only then did Song Tao understand. He had died. He dropped to his knees and wept.
 
@@ -88,7 +88,7 @@ The family was bewildered — was he alive? A god? They sent someone to Song Tao
 
 ## Translator's Reflection
 
-This is the opening tale of *Liaozhai Zhiyi* — the collection that would eventually grow to nearly five hundred stories and define the Chinese ghost genre for three centuries. Pu Songling began writing it at nineteen, spent decades accumulating stories told by travelers and villagers, and died before it was finished.
+This is the opening tale of *Liaozhai Zhiyi*[^chuanqi] — the collection that would eventually grow to nearly five hundred stories and define the Chinese ghost genre for three centuries. Pu Songling began writing it at nineteen, spent decades accumulating stories told by travelers and villagers, and died before it was finished.
 
 What gets me about this story isn't the ghost examination — that premise is strange enough on its own. It's the test question. "One person or two. With intention or without." Eight characters. And Song Tao's answer isn't a philosophical treatise — it's a single, devastating sentence about whether the universe grades on intent or outcome.
 
@@ -104,15 +104,13 @@ What I also can't stop thinking about: Guan Yu is there. The actual historical g
 
 Zhang's two-line parting poem stuck with me too: *"Where there are flowers and wine, spring lasts forever; without candles or lamps, night shines of itself."* A scholar who died young, sent to serve as a City God, and his farewell is about finding light in darkness. That hit me harder than I expected.
 
-*Next tale: **The Haughty Young Man and the Two-Hundred-Year-Old Fox** — one of the world's oldest fox spirits has some hard truths about desire.* → [Coming soon]
-
 ---
 
 [^guan]: **Guan Yu** (关羽, 160–220 CE) was a Three Kingdoms general who served Liu Bei. After his death he was deified, accumulating titles over centuries until he became one of the most revered gods in the Chinese pantheon — a guardian of justice, wealth, and the scholarly examination system. In the underworld bureaucracy of folk religion, he serves as a divine judge.
 
 [^yinshi]: **Yīnshì** (阴司) — the bureaucratic underworld in Chinese folk religion, modeled on the imperial court. City Gods (城隍) are its local magistrates, governing the spirits of the dead within a specific territory, much as their human counterparts govern the living.
 
-[^chuanqi]: **Chuǎnqí** (传奇, "tales of the marvelous") — a Tang dynasty prose genre (literally "transmitting the strange") that *Liaozhai* revitalizes. *Liaozhai* is often called a Qing dynasty *chuanqi* collection, though it far exceeds its Tang models in length and ambition.
+[^chuanqi]: **Chuánqí** (传奇) means tales of the marvelous. The opening story of *Liaozhai* borrows a device familiar from tales of the strange. Names, local offices and a survivor’s testimony make an impossible encounter read like a case that could be checked.
 
 [^linshi]: **Shēngyuán** (生员, literally "living students") — students who passed the county-level civil examination and earned government recognition. They were the lowest tier of the formal examination hierarchy, entitled to a small stipend and certain legal privileges. Song Tao was a *lǐn shēng* (廪生), a senior rank within this tier.
 
@@ -141,14 +139,6 @@ Pu Songling took the imperial civil examination thirty-one times without passing
 The idea of the dead taking civil service examinations reflects Song dynasty and Ming dynasty folk religion's systematization of the afterlife. Underworld bureaucracy became a mirror of the living bureaucracy — with the same ranks, the same procedures, and the same examination culture that defined the lives of ambitious men like Pu Songling. For a man who failed thirty-one examinations, writing a story where his protagonist passes the death-version test might have been its own small consolation.
 
 </details>
-
-## Translator's Note
-
-This tale from Pu Songling's *Strange Tales from a Chinese Studio* has always struck me for its bureaucratic absurdity and genuine dread. Pu Songling gives his foxes and ghosts more humanity than the humans in his stories, and the irony is never lost on him.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

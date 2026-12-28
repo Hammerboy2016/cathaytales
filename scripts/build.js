@@ -32,9 +32,11 @@ const DIST_ASSETS_DIR = path.join(DIST_DIR, 'assets');
 // Marked v12+ does not include footnotes by default. We implement a minimal version.
 const footnoteRefs = new Map();   // id -> number (per-render)
 const footnoteDefs = new Map();   // id -> { number, text }
+const refCounts = new Map();
 let footnoteCounter = 0;
 
 function resetFootnotes() {
+  refCounts.clear();
   footnoteRefs.clear();
   footnoteDefs.clear();
   footnoteCounter = 0;
@@ -59,8 +61,11 @@ const footnoteExtension = {
           footnoteRefs.set(token.id, footnoteCounter);
         }
         const num = footnoteRefs.get(token.id);
+        const count = (refCounts.get(token.id) || 0) + 1;
+        refCounts.set(token.id, count);
+        const anchor = count === 1 ? token.id : `${token.id}-at-${count}`;
         // tooltip span is filled later in post-process (after defs are collected)
-        return `<sup class="footnote-ref" id="fnref-${token.id}"><a href="#fn-${token.id}" data-fn-id="${token.id}">[${num}]</a><span class="footnote-tooltip" data-fn-id="${token.id}"></span></sup>`;
+        return `<sup class="footnote-ref" id="fnref-${anchor}"><a href="#fn-${token.id}" data-fn-id="${token.id}">[${num}]</a><span class="footnote-tooltip" data-fn-id="${token.id}"></span></sup>`;
       }
     },
     {
@@ -187,7 +192,7 @@ function getSeries(slug) {
 // hub frontmatter 字段必填且严格匹配 6 选 1；缺/拼错 → buildPost 抛错
 // long_intro：每个 hub 的编辑性原创导读（HTML 多段，不 escape），见 ./_hub_long_intros.js
 const HUB_LONG_INTROS = require('./_hub_long_intros');
-const HOW_TO_READ_HTML = require('./_how_to_read');
+const readingRoutes = require('./_how_to_read');
 const HUBS = [
   {
     key: 'Fox Spirits & Shapeshifters',
@@ -285,15 +290,18 @@ function normalizeDynasty(raw) {
 function computeDifficulty(bodyMarkdown) {
   // 简单去 frontmatter 残留+标题计数，按空白分词
   const text = bodyMarkdown
+    .replace(/<details\b(?![^>]*content-warning)[^>]*>[\s\S]*?<\/details>/gi, ' ')
+    .replace(/^\[\^[^\]]+\]:.*$/gm, ' ')
+    .replace(/^## Related Tales[\s\S]*/m, '')
     .replace(/```[\s\S]*?```/g, ' ')       // 代码块剔除
     .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')  // 图片
     .replace(/\[\^[^\]]+\]/g, ' ')          // 脚注引用
     .replace(/[#*_>`~\-]+/g, ' ');          // markdown 符号
   const words = text.split(/\s+/).filter(w => /[A-Za-z]/.test(w));
   const n = words.length;
-  if (n <= 1500) return { word_count: n, emoji: '🟢', label: 'short read', minutes: '~5 min' };
-  if (n <= 3500) return { word_count: n, emoji: '🟡', label: 'medium read', minutes: '~10 min' };
-  return { word_count: n, emoji: '🔴', label: 'long read', minutes: '~20 min+' };
+  const minutes = Math.max(1, Math.round(n / 210));
+  const label = minutes <= 5 ? 'short read' : minutes <= 12 ? 'medium read' : 'long read';
+  return { word_count: n, label, minutes: minutes + ' min', duration: minutes };
 }
 
 // HTML 转义（用于 attr/text content）
@@ -307,48 +315,66 @@ function escapeHtml(s) {
     .replace(/'/g, '&#39;');
 }
 
-// 丛书跳锚点（暂未做独立 series 页，先跳 index 的 About 段；后续可扩 /series/{slug}.html）
-function seriesAnchor(seriesSlug) {
-  return `../index.html#series-list`;
+function seriesAnchor(series) {
+  return `/#series-${series}`;
 }
 
-// 渲染主导航：第一行两大板块（故事/古书），第二行 6 个故事主题，第三行 utility
-// rootPrefix: 到站点根的相对前缀（""/"../"/"../../"）
-// activeSection: "" = 故事区（默认），"classics" = 古书区（隐藏英文故事主题行）
-function renderHubNav(rootPrefix = '', activeSection = '') {
-  const p = rootPrefix;
-  const talesCurrent = activeSection === '' ? ' aria-current="page"' : '';
-  const classicsCurrent = activeSection === 'classics' ? ' aria-current="page"' : '';
-  const hubLinks = HUBS.map(h =>
-    `        <a href="${p}hubs/${h.slug}">${escapeHtml(h.nav_label)}</a>`
-  ).join('\n');
-  const hubRow = activeSection === 'classics' ? '' : `      <div class="nav-hubs" aria-label="Tale themes">
-${hubLinks}
-      </div>
-`;
-  return `<nav class="site-nav" aria-label="Main navigation">
-      <div class="nav-sections" aria-label="Site sections">
-        <a href="${p}"${talesCurrent}>Tales<span class="nav-zh">故事</span></a>
-        <a href="${p}classics/"${classicsCurrent}>Classics<span class="nav-zh">古书</span></a>
-      </div>
-${hubRow}      <div class="nav-utility" aria-label="Site pages">
-        <a href="${p}essays/">Essays</a>
-        <a href="${p}about">About</a>
-        <a href="${p}#subscribe">Subscribe</a>
-        <a href="${p}contact">Contact</a>
-      </div>
-    </nav>`;
+function renderHubNav() {
+  const links = `<a href="/#stories">All tales</a><a href="/#themes">Themes</a>
+      <a href="/essays/">Essays</a><a href="/classics/">Classics</a><a href="/about">About</a>`;
+  return `<nav class="reader-nav" aria-label="Main navigation">
+    <div class="desktop-links">${links}</div>
+    <div class="reader-actions">
+      <a href="/#find-tale" class="search-icon" aria-label="Search tales"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></a>
+      <a class="subscribe-link" href="/#subscribe">Subscribe</a>
+      <details class="mobile-nav"><summary aria-label="Menu"><span></span></summary><div>${links}<a href="/contact">Contact</a></div></details>
+    </div>
+  </nav>`;
+}
+
+function articleJson(meta, series) {
+  const writer = meta.author || series.author;
+  const data = {
+    '@context': 'https://schema.org', '@type': 'Article',
+    headline: meta.title, description: meta.seo_description || meta.excerpt || '',
+    author: { '@type': writer === 'Cathay Tales' ? 'Organization' : 'Person', name: writer },
+    publisher: { '@type': 'Organization', name: 'Cathay Tales' },
+    datePublished: isoDate(meta.date), inLanguage: 'en',
+    mainEntityOfPage: `${SITE_URL}/posts/${meta.slug}`,
+    isPartOf: { '@type': 'CreativeWork', name: meta.source_book || series.full },
+  };
+  return JSON.stringify(data).replace(/</g, '\\u003c');
+}
+
+// Apply common head elements to full pages only. Verification and ads.txt stay byte-identical.
+function writePage(file, html) {
+  const route = path.relative(DIST_DIR, file).split(path.sep).join('/').replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '');
+  const url = SITE_URL + '/' + route;
+  const canonical = html.includes('rel="canonical"') ? '' : `<link rel="canonical" href="${url}">`;
+  html = html.replace('</head>', `  ${canonical}
+  <link rel="stylesheet" href="/assets/reading.css">
+  <script defer src="/assets/reading.js"></script>
+</head>`);
+  // Normalize internal pages, including Markdown links. Do not touch external or verification URLs.
+  html = html.replace(/(<a\b[^>]*?\bhref=")([^"]+)"/gi, (match, pre, value) => {
+    if (value.startsWith('#') || !/\.html(?:[?#]|$)/.test(value)) return match;
+    const next = new URL(value, url);
+    if (next.origin !== SITE_URL || /^\/google[a-z0-9]+\.html$/.test(next.pathname)) return match;
+    const clean = next.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
+    return pre + clean + next.search + next.hash + '"';
+  });
+  fs.writeFileSync(file, html);
 }
 
 function formatDate(iso) {
   const d = new Date(iso);
-  return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+  return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 }
 
 function applyTemplate(template, vars) {
   let out = template;
   for (const [k, v] of Object.entries(vars)) {
-    out = out.replaceAll(`{{${k}}}`, v ?? '');
+    out = out.replaceAll(`{{${k}}}`, () => v ?? '');
   }
   return out;
 }
@@ -367,8 +393,12 @@ function buildPost(filePath, template, allPosts) {
     return null;
   }
 
+  if (!/^[a-z0-9-]+$/.test(meta.slug || '')) throw Error('Invalid slug in ' + filePath);
   // Render body
   const bodyHtml = marked.parse(content);
+  const missing = [...footnoteRefs.keys()].filter(k => !footnoteDefs.has(k));
+  const unused = [...footnoteDefs.keys()].filter(k => !footnoteRefs.has(k));
+  if (missing.length || unused.length) throw Error(`Footnotes in ${meta.slug}: missing ${missing}, unused ${unused}`);
   const footnotesHtml = renderFootnoteSection();
 
   // ---- Inject hover tooltips into footnote refs ----
@@ -413,7 +443,7 @@ function buildPost(filePath, template, allPosts) {
 
   const outName = `${meta.slug}.html`;
   const tags = (meta.tags || []).join(', ');
-  const titleBilingual = meta.title_zh ? `${meta.title} / ${meta.title_zh}` : meta.title;
+  const titleBilingual = meta.title_zh && !meta.title.includes(meta.title_zh) ? `${meta.title} / ${meta.title_zh}` : meta.title;
   const series = getSeries(meta.series);
 
   // ---- v2.5 hub/dynasty/difficulty 校验+派生 ----
@@ -434,9 +464,9 @@ function buildPost(filePath, template, allPosts) {
   // chip 一行：Hub · 朝代 · 难度 · 丛书
   const chipHtml = `
     <nav class="post-chips" aria-label="Tale categories">
-      <a class="chip chip-hub" href="../hubs/${hub.slug}.html">${escapeHtml(hub.nav_label)}</a>
+      <a class="chip chip-hub" href="../hubs/${hub.slug}">${escapeHtml(hub.nav_label)}</a>
       <span class="chip chip-dynasty">${escapeHtml(dynastyLabel)}</span>
-      <span class="chip chip-difficulty">${diff.emoji} ${diff.label} (${diff.minutes})</span>
+      <span class="chip chip-difficulty">${diff.minutes} read</span>
       <a class="chip chip-series" href="${seriesAnchor(meta.series)}">${escapeHtml(series.label)}</a>
     </nav>`;
 
@@ -454,7 +484,7 @@ function buildPost(filePath, template, allPosts) {
   let relatedHtml = '';
   if (Array.isArray(allPosts) && allPosts.length) {
     const sameHub = allPosts
-      .filter(p => p.hub_obj && p.hub_obj.key === hub.key && p.slug !== meta.slug)
+      .filter(p => p.hub_obj && p.hub_obj.key === hub.key && p.slug !== meta.slug && !p.noindex)
       .sort((a, b) => new Date(b.date) - new Date(a.date))
       .slice(0, 3);
     if (sameHub.length) {
@@ -464,10 +494,10 @@ function buildPost(filePath, template, allPosts) {
           : escapeHtml(p.title);
         const chipLine = `
           <span class="hub-card-chip chip-dynasty">${escapeHtml(p.dynasty_label)}</span>
-          <span class="hub-card-chip chip-difficulty">${p.difficulty.emoji} ${p.difficulty.label}</span>`;
+          <span class="hub-card-chip chip-difficulty">${p.difficulty.minutes} read</span>`;
         return `
       <article class="tale-card hub-tale-card related-tale-card">
-        <a href="../${p.outPath}">
+        <a href="../${p.outPath.replace(/\.html$/, '')}">
           <div class="meta">${formatDate(p.date)}</div>
           <h3>${titleHtml}</h3>
           <div class="hub-card-chips">${chipLine}
@@ -479,37 +509,40 @@ function buildPost(filePath, template, allPosts) {
       relatedHtml = `
       <section class="related-tales">
         <hr>
-        <h2 class="related-tales-heading">More from <a href="../hubs/${hub.slug}.html">${escapeHtml(hub.h1)}</a></h2>
+        <h2 class="related-tales-heading">More from <a href="../hubs/${hub.slug}">${escapeHtml(hub.h1)}</a></h2>
         <div class="related-tales-grid">${cards}
         </div>
-        <p class="related-tales-more"><a href="../hubs/${hub.slug}.html">→ Browse all ${escapeHtml(hub.nav_label)} tales</a></p>
+        <p class="related-tales-more"><a href="../hubs/${hub.slug}">→ Browse all ${escapeHtml(hub.nav_label)} tales</a></p>
       </section>`;
     }
   }
 
   const html = applyTemplate(template, {
-    TITLE: titleBilingual,
-    SEO_DESCRIPTION: meta.seo_description || meta.excerpt || '',
-    TAGS: tags,
-    DATE: meta.date,
+    TITLE: escapeHtml(titleBilingual),
+    ARTICLE_JSON: articleJson(meta, series),
+    POST_URL: SITE_URL + '/posts/' + meta.slug,
+    SEO_DESCRIPTION: escapeHtml(meta.seo_description || meta.excerpt || ''),
+    TAGS: escapeHtml(tags),
+    DATE: isoDate(meta.date),
     DATE_FORMATTED: formatDate(meta.date),
     TALE_NUMBER: meta.tale_number || '?',
     CONTENT: contentWithChips,
     RELATED_TALES: relatedHtml,
     POST_CHIPS: chipHtml,
-    HUB_NAV: renderHubNav('../'),
-    SERIES_LABEL: series.label,
+    HUB_NAV: renderHubNav(),
+    SERIES_URL: seriesAnchor(meta.series || 'yuewei'),
+    SERIES_LABEL: escapeHtml(series.label),
     SERIES_LABEL_FULL: series.full,
     SERIES_KEYWORDS: series.keywords,
-    AUTHOR_NAME: series.author,
-    AUTHOR_LINE: series.author_line,
+    AUTHOR_NAME: meta.author || series.author,
+    AUTHOR_LINE: escapeHtml(meta.author || series.author_line),
     NOINDEX_META: meta.noindex ? '<meta name="robots" content="noindex, follow">' : '',
     CSS_PATH: '../assets/style.css',
     HOME_PATH: '../',
     ASSETS_BASE: '../assets/',
   });
 
-  fs.writeFileSync(path.join(DIST_POSTS_DIR, outName), html);
+  writePage(path.join(DIST_POSTS_DIR, outName), html);
   return {
     ...meta,
     outPath: `posts/${outName}`,
@@ -527,20 +560,24 @@ function buildIndex(posts, template) {
     return d !== 0 ? d : (b.outPath || '').localeCompare(a.outPath || '');
   });
   const cards = sorted.map(p => {
-    const titleHtml = p.title_zh
-      ? `${p.title} <span class="title-zh">/ ${p.title_zh}</span>`
-      : p.title;
-    return `
-    <article class="tale-card">
-      <a href="${p.outPath}">
-        <div class="meta">${formatDate(p.date)}</div>
-        <h3>${titleHtml}</h3>
-        <p class="excerpt">${p.excerpt || ''}</p>
+    const headline = p.title.split(/: | — /)[0];
+    const extra = [p.title, p.title_zh, p.slug.replaceAll('-', ' '), p.volume,
+      getSeries(p.series).full, p.reading_name, ...(p.tags || [])].filter(Boolean).join(' ');
+    return `<article class="tale-card" data-series="${p.series}" data-duration="${p.difficulty.duration}" data-terms="${escapeHtml(extra)}">
+      <a href="/posts/${p.slug}" data-entry="archive">
+        <span class="meta">${escapeHtml(p.hub_obj.nav_label)} · ${p.difficulty.minutes}</span>
+        <h3>${escapeHtml(headline)} <span lang="zh" class="title-zh">${escapeHtml(p.title_zh?.split('：')[0] || '')}</span></h3>
+        <span class="date-line">${formatDate(p.date)}</span>
       </a>
-    </article>
-  `;
+    </article>`;
   }).join('');
-
+  const sources = Object.entries(SERIES).filter(([key]) => posts.some(p => p.series === key));
+  const options = sources.map(([key, s]) => `<option value="${key}">${escapeHtml(s.label)}</option>`).join('');
+  const seriesList = sources.map(([key,s]) => {
+    const entries = sorted.filter(p => p.series === key);
+    const list = entries.map(p => `<li><a href="/posts/${p.slug}">${escapeHtml(p.title.split(/: | — /)[0])}</a></li>`).join('');
+    return `<details id="series-${key}"><summary>${escapeHtml(s.full)} <small>${entries.length}</small></summary><ul>${list}</ul></details>`;
+  }).join('');
   // hub 入口区：6 张大卡片
   const hubEntries = HUBS.map(h => {
     const count = posts.filter(p => p.hub_obj && p.hub_obj.key === h.key).length;
@@ -548,7 +585,7 @@ function buildIndex(posts, template) {
       ? '<span class="hub-count hub-count-empty">coming soon</span>'
       : `<span class="hub-count">${count} tale${count === 1 ? '' : 's'}</span>`;
     return `
-    <a class="hub-card" href="hubs/${h.slug}.html">
+    <a class="hub-card" href="hubs/${h.slug}">
       <div class="hub-card-head">
         <span class="hub-card-label">${escapeHtml(h.nav_label)}</span>
         ${countLabel}
@@ -559,7 +596,7 @@ function buildIndex(posts, template) {
   }).join('');
 
   const hubEntriesHtml = `
-    <section class="hubs-section">
+    <section id="themes" class="hubs-section">
       <h2>Browse by theme</h2>
       <p class="hubs-section-lead">Six themed hubs gather tales across centuries — pick one to follow a single thread of Chinese folklore.</p>
       <div class="hub-grid">${hubEntries}
@@ -569,8 +606,9 @@ function buildIndex(posts, template) {
   let html = template.replace('{{TALE_LIST}}', cards);
   html = html.replace('{{HUB_NAV}}', renderHubNav(''));
   html = html.replace('{{HUB_ENTRIES}}', hubEntriesHtml);
-  html = html.replace('{{HOW_TO_READ}}', HOW_TO_READ_HTML);
-  fs.writeFileSync(path.join(DIST_DIR, 'index.html'), html);
+  html = html.replace('{{HOW_TO_READ}}', () => readingRoutes(sorted, escapeHtml));
+  html = html.replace('{{SOURCE_OPTIONS}}', () => options).replace('{{SOURCES}}', () => seriesList);
+  writePage(path.join(DIST_DIR, 'index.html'), html);
 }
 
 function buildHubs(posts, template) {
@@ -595,10 +633,10 @@ function buildHubs(posts, template) {
           : escapeHtml(p.title);
         const chipLine = `
           <span class="hub-card-chip chip-dynasty">${escapeHtml(p.dynasty_label)}</span>
-          <span class="hub-card-chip chip-difficulty">${p.difficulty.emoji} ${p.difficulty.label}</span>`;
+          <span class="hub-card-chip chip-difficulty">${p.difficulty.minutes} read</span>`;
         return `
       <article class="tale-card hub-tale-card">
-        <a href="../${p.outPath}">
+        <a href="../${p.outPath.replace(/\.html$/, '')}">
           <div class="meta">${formatDate(p.date)}</div>
           <h3>${titleHtml}</h3>
           <div class="hub-card-chips">${chipLine}
@@ -621,12 +659,12 @@ function buildHubs(posts, template) {
       HUB_SLUG: hub.slug,
       HUB_CARDS: cards,
       HUB_COUNT: inHub.length,
-      HUB_NAV: renderHubNav('../'),
+      HUB_NAV: renderHubNav(),
       CSS_PATH: '../assets/style.css',
       HOME_PATH: '../',
       ASSETS_BASE: '../assets/',
     });
-    fs.writeFileSync(path.join(DIST_HUBS_DIR, `${hub.slug}.html`), html);
+    writePage(path.join(DIST_HUBS_DIR, `${hub.slug}.html`), html);
   }
 }
 
@@ -654,16 +692,16 @@ function buildEssay(filePath, template) {
     DECK: escapeHtml(meta.deck),
     SEO_DESCRIPTION: escapeHtml(meta.seo_description),
     TAGS: escapeHtml(tags),
-    DATE: meta.date,
+    DATE: isoDate(meta.date),
     DATE_FORMATTED: formatDate(meta.date),
     READING_TIME: String(readingTime),
     CONTENT: bodyHtml,
-    HUB_NAV: renderHubNav('../'),
+    HUB_NAV: renderHubNav(),
   });
 
   ensureDir(DIST_ESSAYS_DIR);
   const outPath = `essays/${meta.slug}.html`;
-  fs.writeFileSync(path.join(DIST_DIR, outPath), html);
+  writePage(path.join(DIST_DIR, outPath), html);
   return {
     slug: meta.slug,
     title: meta.title,
@@ -753,7 +791,7 @@ ${list}
 </html>
 `;
   ensureDir(DIST_ESSAYS_DIR);
-  fs.writeFileSync(path.join(DIST_ESSAYS_DIR, 'index.html'), html);
+  writePage(path.join(DIST_ESSAYS_DIR, 'index.html'), html);
 }
 
 // ---------- Classics （古书 · 中文精读） ----------
@@ -764,6 +802,8 @@ function isoDate(d) {
 
 // 古书中文页的共享 HTML 外壳（列表页用；文章页用 templates/classic.html）
 function classicsPageHtml({ rootPrefix, title, description, mainHtml }) {
+  title = escapeHtml(title);
+  description = escapeHtml(description);
   return `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -864,7 +904,7 @@ function buildClassicPage(filePath, template, book, pageCtx) {
     SOURCE: escapeHtml(meta.source),
     BOOK_TITLE: escapeHtml(book.book_title),
     BOOK_SLUG: escapeHtml(book.book_slug),
-    DATE: String(meta.date),
+    DATE: isoDate(meta.date),
     READING_TIME: String(readingTime),
     CONTENT: bodyHtml,
     HUB_NAV: renderHubNav(pageCtx.rootPrefix, 'classics'),
@@ -875,7 +915,7 @@ function buildClassicPage(filePath, template, book, pageCtx) {
   });
 
   ensureDir(path.dirname(pageCtx.outPath));
-  fs.writeFileSync(pageCtx.outPath, html);
+  writePage(pageCtx.outPath, html);
 }
 
 function buildExcerptPager(book, excerpts, i) {
@@ -958,7 +998,7 @@ ${excerptList}
     mainHtml,
   });
   ensureDir(path.join(DIST_CLASSICS_DIR, book.book_slug));
-  fs.writeFileSync(path.join(DIST_CLASSICS_DIR, book.book_slug, 'index.html'), html);
+  writePage(path.join(DIST_CLASSICS_DIR, book.book_slug, 'index.html'), html);
 }
 
 function buildClassicsIndex(books) {
@@ -982,7 +1022,7 @@ ${cards}
     mainHtml,
   });
   ensureDir(DIST_CLASSICS_DIR);
-  fs.writeFileSync(path.join(DIST_CLASSICS_DIR, 'index.html'), html);
+  writePage(path.join(DIST_CLASSICS_DIR, 'index.html'), html);
 }
 
 function buildClassics(template) {
@@ -1073,7 +1113,10 @@ function copyStatic() {
   for (const file of fs.readdirSync(STATIC_DIR)) {
     const src = path.join(STATIC_DIR, file);
     if (fs.statSync(src).isFile()) {
-      fs.copyFileSync(src, path.join(DIST_DIR, file));
+      const destination = path.join(DIST_DIR, file);
+      if (['about.html', 'contact.html', 'privacy.html'].includes(file)) {
+        writePage(destination, fs.readFileSync(src, 'utf8').replace('{{HUB_NAV}}', renderHubNav()));
+      } else fs.copyFileSync(src, destination);
     }
   }
 }
@@ -1161,7 +1204,7 @@ function buildRSS(posts) {
       <link>${url}</link>
       <guid isPermaLink="true">${url}</guid>
       <pubDate>${pubDate}</pubDate>
-      <dc:creator>${escapeXml(series.author)}</dc:creator>
+      <dc:creator>${escapeXml(p.author || series.author)}</dc:creator>
 ${categories}
       <description>${escapeXml(p.excerpt || '')}</description>
       <content:encoded><![CDATA[${p.bodyHtml || ''}]]></content:encoded>
@@ -1208,14 +1251,10 @@ function main() {
   const posts = postFiles
     .map(f => buildPost(path.join(POSTS_DIR, f), postTemplate))
     .filter(Boolean);
-  // Pass 2: rebuild posts with Related Tales injected (overwrites Pass 1 output)
-  postFiles.forEach(f => {
-    try {
-      buildPost(path.join(POSTS_DIR, f), postTemplate, posts);
-    } catch (err) {
-      console.error(`  ✗ SKIP pass2 ${f}: ${err.message.split('\n')[0]}`);
-    }
-  });
+  if (posts.length !== postFiles.length || new Set(posts.map(p => p.slug)).size !== posts.length) {
+    throw Error('Build incomplete: duplicate slug or unreadable story.');
+  }
+  for (const f of postFiles) buildPost(path.join(POSTS_DIR, f), postTemplate, posts);
 
   // Essays (long-form editorial)
   const essays = fs.existsSync(ESSAYS_DIR)

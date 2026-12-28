@@ -1,24 +1,24 @@
 ---
-title: "The White Snake Buried Beneath Thunder Peak Pagoda: The Ming Original of the White Snake Legend"
+title: "The White Snake and Thunder Peak Pagoda"
 slug: "the-white-snake-buried-beneath-thunder-peak-pagoda"
 date: "2026-11-30"
 series: "sanyan"
-volume: "Jingshi Tongyan (警世通言) — Stories to Warn the World, Volume 2, Chapter 28"
+volume: "Jingshi Tongyan (警世通言) — Stories to Warn the World, Chapter 28"
 tale_number: 94
 title_zh: "白娘子永镇雷峰塔"
 hub: "Fox Spirits & Shapeshifters"
 dynasty: "Ming"
 tags: ["Feng Menglong", "Sanyan", "Jingshi Tongyan", "huaben", "Ming dynasty", "vernacular fiction", "White Snake", "Lady White", "Baishe Zhuan", "Leifeng Pagoda", "West Lake", "Hangzhou", "snake spirit", "shapeshifter", "Fahai", "Xu Xuan", "Xu Xian", "Southern Song", "Shaoxing", "exile", "karma", "classical Chinese tale", "translated"]
-excerpt: "Everyone knows the White Snake: the loving wife, the poisoned wine, the flooded monastery, the child who frees her. Almost nobody has read the story Feng Menglong printed in 1624 — the one where she is a thief, her husband is a coward, the monk is simply doing his job, and there is no rescue, no son, no reunion. This is that story, in full, with the Chinese text beside it."
-seo_description: "The original 1624 White Snake story, translated: Feng Menglong's Jingshi Tongyan chapter 28, in which Lady White robs the imperial treasury twice, her husband Xu Xuan is exiled twice, and the monk Fahai seals her under Thunder Peak Pagoda with no rescue, no child and no happy ending. With footnotes and the vernacular Chinese original."
+excerpt: "Xu Xuan lends a stranger an umbrella on West Lake. Her gifts in return send him into exile twice. In this Ming telling of the White Snake legend, no son comes to free her."
+seo_description: "Read the White Snake story from Feng Menglong’s 1624 collection, retold in English with notes on Lady White, Xu Xuan and the ending at Leifeng Pagoda."
 ---
 
 # The White Snake Buried Beneath Thunder Peak Pagoda / 白娘子永镇雷峰塔
 
-### *The 1624 story that started the legend — and the version with no poisoned wine, no flooded monastery, no rescued mother, and no ending anyone remembers*
+### *A borrowed umbrella, two thefts and a marriage that ends under the pagoda*
 
 *From **Jingshi Tongyan** (警世通言 · Stories to Warn the World), Chapter 28《白娘子永镇雷峰塔》*
-*By Feng Menglong (冯梦龙, 1574–1646) · Translated and annotated by Cathay Tales*
+*Collected by Feng Menglong (冯梦龙, 1574–1646) · Retold and annotated by Cathay Tales*
 
 ---
 
@@ -36,7 +36,7 @@ There is a Chinese story about a snake who loves a man, and it is one of the fou
 
 Feng Menglong printed the story that all of this grew out of in 1624, in the second of his three collections of vernacular tales[^fengmenglong]. And it is not a love story. It is a story about a clerk in a medicine shop who is unlucky in a very specific way, and about a woman — a snake, a wife, a thief, an operator — who is the only competent person in it. In Feng's version there is no realgar wine. There is no magic herb, no mountain, no drowned city, no duel, no child, no rescue. Her husband does not love her enough to fight for her; he is afraid of her, and he is right to be. The monk does not hate her; he has been waiting for her to make a mistake. And when it ends, the man shaves his head and dies a monk, and the woman is under the bricks, and the last word on the whole affair belongs to a poem that congratulates the reader on not being him.
 
-That is a stranger, colder, better story than the one that replaced it. This is a translation of it — the whole thing, in sequence, with the Chinese beside it at the end — and a short account of how the gentle Lady White of the teahouses was carved out of the frightening one on the page.
+This retelling follows [chapter 28 of *Jingshi Tongyan*](https://zh.wikisource.org/wiki/警世通言/第28卷). It condenses the opening tour of West Lake and interweaves the story with commentary. Selected passages in the original Chinese appear below.
 
 ---
 
@@ -100,7 +100,7 @@ It is the funniest and most frightening scene in the story, and it does somethin
 
 On the eighth of the fourth month, the Buddha's birthday, the streets are full of decorated pavilions and the temple fairs are crowded. She dresses him for the outing herself — a black lacquer cap, jade rings behind the ear, a blue silk Taoist robe, black boots, and a fine pleated fan with a coral pendant — and tells him, in a voice like a warbler, to come home early.
 
-He is arrested before he gets out of the temple gate. Overnight, four or five thousand strings' worth of gold, pearls and soft goods have gone from the Zhou family's pawnshop, and the description on the wanted list matches what he is wearing, down to the fan pendant. The pawnbroker's manager, questioned, is honest: the goods are back in the empty chest in his own storeroom, all except the cap, the jade rings, the fan and its pendant. Someone has been returning the loot as fast as it was taken, and keeping the small items a man would want for his husband.
+He is arrested before he gets out of the temple gate. Overnight, four or five thousand strings' worth of gold, pearls and soft goods have gone from the Zhou family's pawnshop, and the description on the wanted list matches what he is wearing, down to the fan pendant. The pawnbroker's manager, questioned, is honest: the goods are back in the empty chest in his own storeroom, all except the cap, the jade rings, the fan and its pendant. Someone has been returning the loot as fast as it was taken, and keeping the small items she wanted for her husband.
 
 Xu Xuan tells the truth, which is the worst thing he could do: everything he wears came from his wife. The constables go to the inn. His wife and the maid went out hours ago to look for him and have not come back. The innkeeper is arrested instead, and released on bail. And Xu Xuan is sentenced again — a hundred strokes of the rod and three hundred and sixty li of exile, this time to the prison camp at Zhenjiang — with the magistrate kindly arranging that the whole matter be recorded as his failure to report a monster rather than as theft.
 
@@ -206,25 +206,21 @@ What is the Ming text interested in? Four things, at least.
 
 ## Translator's Note
 
-The hardest decision in this translation was what to call her. The later legend calls her 白娘子 or 白素贞; the Ming text calls her 白娘子 and never gives her a personal name at all. I have kept "Lady White" for the narrative and left 白娘子 standing in the quotations, because the anonymity is part of the design — she is the White Lady, a category, the way a fox is a fox. Her husband is 许宣, not 许仙: the change from Xuan to Xian is a later, gentler edit, and I have kept the harder name.
+Lady White is 白娘子 throughout this chapter. Giving her the familiar personal name Bai Suzhen would bring a later heroine into the boat with Xu Xuan (许宣), whose own name changes to Xu Xian (许仙) in later tellings.
 
-The second decision was not to smooth her. Modern retellings give her motives; Feng gives her appetites and a purse. When she says her heart stirred and she could not hold it back, that is the whole of her interior life as the text reports it, and I have not padded it out with longing. She is not a woman trapped in a snake; she is a snake doing a very good impression of a woman, and the impression slips exactly three times — the empty house, the bucket-thick body on the bed, and the courtyard where the snake-catcher's nerve fails.
+The verse over the pagoda leaves the release suspended on a row of impossible conditions. In English the words “when” and “then” carry that weight. The last four characters, 白蛇出世, promise that the snake will come out. Read them on their own and you would miss the force of the spell.
 
-The third was to leave the poems in. Feng's narrator cannot stop producing verse, and the verse is where the moralising lives — the eight lines warning against beauty, the four that Xu Xuan leaves behind on his deathbed. They are not good poetry and they are not meant to be; they are the sound of a storyteller closing his book. Cutting them would make the tale more modern and less true.
-
-One last note, for readers who come to this from the legend. Everything you are expecting is missing, and the absence is the argument. The Dragon Boat Festival realgar wine, the theft of the magic herb, the flooding of Jinshan, the parting at Broken Bridge, the son who wins first place in the examinations and frees his mother — none of it is in the 1624 text. It was added over the following two centuries, mostly by playwrights, and it turned a cautionary tale about a con into the great Chinese love story. Both versions are worth having. Only one of them ends with a woman's head lifted out of a bowl to ask her husband for a moment's mercy, and that is the one on this page.
-
-— *Wang Cai*
+The two poems that follow give the monk and Xu Xuan a turn each. Fahai warns the audience about the dangers of beauty. Xu, now a monk himself, speaks in the language of form and emptiness. Lady White has already made her last plea.
 
 ## Related Tales
 
 If you enjoyed this story, you might also like:
 
-- [The Courtesan Who Threw Her Treasures into the River](../posts/the-courtesan-who-threw-her-treasures-into-the-river) — Feng Menglong again: a woman with capital, a man without, and what the river is for
-- [The Merchant Who Found His Wife's Pearl Shirt on Another Man's Back](../posts/the-merchant-who-found-his-wifes-pearl-shirt-on-another-man) — the same collection's coldest story about marriage as an accounting problem
+- [The Courtesan Who Threw Her Treasures into the River](../posts/the-courtesan-who-threw-treasures-into-the-river) — Feng Menglong again: a woman with capital, a man without, and what the river is for
+- [The Merchant Who Found His Wife's Pearl Shirt on Another Man's Back](../posts/the-merchant-who-found-his-wifes-pearl-shirt-on-another-man) — another marriage in the *Sanyan* collections comes apart over an object that changes hands
 - [The Oil Peddler Who Won the Famous Courtesan](../posts/the-oil-peddler-who-won-the-famous-courtesan) — the mirror image: a poor man who spends everything he has on one woman, and is not punished for it
 - [The Fox Woman Who Kept Her Vow](../posts/the-fox-woman-who-kept-her-vow) — a shapeshifter who keeps her word, in a collection where that is rarer than magic
-- [The Country With a Hole Through Its Chest](../posts/the-country-with-a-hole-through-its-chest) — Li Ruzhen's satirical take on what people will believe about a beautiful stranger
+- [The Country With a Hole Through Its Chest](../posts/the-country-with-a-hole-through-its-chest) — Li Ruzhen gives a crooked heart a physical address
 
 ---
 
@@ -323,6 +319,6 @@ If you enjoyed this story, you might also like:
 
 **The pagoda itself.** Thunder Peak Pagoda was built in 977 by the king of Wuyue as a Buddhist reliquary, was burned by pirates in the sixteenth century, and spent its last four hundred years being dismantled brick by brick by pilgrims who believed its mortar contained human bone and that a brick from it would make silkworms thrive. It fell on 25 September 1924. Lu Xun wrote within weeks that the snake's release was overdue, and that the business of building pagodas over people was a habit the country would have to break. The new pagoda, raised over the excavated foundations in 2002, is a museum with an escalator. The old one is the one in the story.
 
-**Connection to other Cathay Tales.** This is the **eleventh** tale on this site from the Sanyan collections and the first to touch the White Snake cycle. Its closest relatives here are the other Feng Menglong stories of women with money and men without: [The Courtesan Who Threw Her Treasures into the River](../posts/the-courtesan-who-threw-her-treasures-into-the-river) (Tale 009), where the woman's capital is legitimate and the man's weakness is not, and [The Merchant Who Found His Wife's Pearl Shirt on Another Man's Back](../posts/the-merchant-who-found-his-wifes-pearl-shirt-on-another-man) (Tale 072), where a single garment carried across a city destroys a marriage. For the shapeshifter who keeps her promises instead of breaking them, see [The Fox Woman Who Kept Her Vow](../posts/the-fox-woman-who-kept-her-vow) (Tale 084); for the same author in his blackest mood, [The Thrush That Took Seven Lives](../posts/the-thrush-that-took-seven-lives) (Tale 089), in which the state's machinery grinds up seven people over one bird. And for a Ming storyteller who lets a monster go free because it never lied, [The Teacher Whose Entire Wedding Party Was Dead](../posts/the-teacher-whose-entire-wedding-party-was-dead) (Tale 055) is the mirror image of this one.
+**Connection to other Cathay Tales.** This is the **eleventh** tale on this site from the Sanyan collections and the first to touch the White Snake cycle. Its closest relatives here are the other Feng Menglong stories of women with money and men without: [The Courtesan Who Threw Her Treasures into the River](../posts/the-courtesan-who-threw-treasures-into-the-river) (Tale 009), where the woman's capital is legitimate and the man's weakness is not, and [The Merchant Who Found His Wife's Pearl Shirt on Another Man's Back](../posts/the-merchant-who-found-his-wifes-pearl-shirt-on-another-man) (Tale 072), where a single garment carried across a city destroys a marriage. For the shapeshifter who keeps her promises instead of breaking them, see [The Fox Woman Who Kept Her Vow](../posts/the-fox-woman-who-kept-her-vow) (Tale 084); for the same author in his blackest mood, [The Thrush That Took Seven Lives](../posts/the-thrush-that-took-seven-lives) (Tale 089), in which the state's machinery grinds up seven people over one bird. And for a Ming storyteller who lets a monster go free because it never lied, [The Teacher Whose Entire Wedding Party Was Dead](../posts/the-teacher-whose-entire-wedding-party-was-dead) (Tale 055) is the mirror image of this one.
 
 </details>

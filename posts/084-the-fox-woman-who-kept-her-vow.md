@@ -1,62 +1,49 @@
 ---
-title: "The Fox Woman Who Kept Her Vow: A Tang Dynasty Translation of Shen Jiji's Ren Shi Zhuan"
+title: "Ren Shi Zhuan (任氏传) — The Fox Woman Who Kept Her Vow"
 slug: "the-fox-woman-who-kept-her-vow"
 date: "2026-09-21"
 series: "chuanqi"
-volume: "Collected in Taiping Guangji (太平广记) juan 452 and Tang Song Chuangqi Ji (唐宋传奇集)"
+author: "Shen Jiji (沈既济)"
+volume: "Taiping Guangji (太平广记) — Volume 452"
 tale_number: 84
 title_zh: "任氏传"
 hub: "Fox Spirits & Shapeshifters"
 dynasty: "Tang"
 tags: ["Chinese fox spirit", "Tang dynasty", "chuanqi", "Shen Jiji", "Ren Shi", "fox woman", "Wei Yin", "Zheng Liu", "huli jing", "Chang'an", "Tianbao", "fidelity", "shapeshifter", "Mawei", "classical Chinese tale", "translated", "anthropomorphic tale"]
-excerpt: "On a summer evening in the Tianbao era, a young man called Zheng Liu met three women walking in a lane south of Xuanping. One of them, dressed in white, was astonishingly beautiful, and she was walking. He offered her his donkey and talked her into laughter, and followed her home to a mansion with earthen walls and a cart gate. At dawn the pastry-seller beside the ward gate told him the truth: that land was abandoned, and a fox lived there who lured men to sleep with her. He met her again ten days later in the cloth market, and he did the thing no man in the older stories ever does. He asked her to stay. She did — for the rest of her life."
-seo_description: "A new annotated English translation of Ren Shi Zhuan by Shen Jiji (c. 781), the Tang dynasty tale that created the faithful fox woman: a shapeshifter who keeps her vow, refuses a powerful suitor, and dies on the road at Mawei. With footnotes and the classical Chinese original."
+excerpt: "At dawn a baker tells Zheng that the house where he spent the night has long stood empty. The next time Zheng sees the woman in white, it is she who tries to hide."
+seo_description: "Read Shen Jiji’s Ren Shi Zhuan, a Tang story of a fox woman in Chang’an, with an English translation, notes and the classical Chinese text."
 scheduled: "10:50"
 ---
 
-# The Fox Woman Who Kept Her Vow / 任氏传
+# Ren Shi Zhuan (任氏传) — The Fox Woman Who Kept Her Vow
 
-### *A translation of Shen Jiji's story of a fox who lived as a woman, loved one man, refused another, and died keeping her word*
+*An annotated English translation of Shen Jiji’s Tang tale · Taiping Guangji, volume 452*
 
-*From the literary tradition of the Tang chuanqi (唐传奇) · By Shen Jiji (沈既济, c. 750 – c. 800)*
+At dawn a baker tells Zheng that the house where he spent the night has long stood empty. The next time Zheng sees the woman in white, it is she who tries to hide.
 
-*Translated and annotated by Cathay Tales*
+The first line gives away Ren’s supernatural nature. The harder question comes much later, when her lover asks her to do the one thing she believes will cost her life.
 
----
-
-## Before You Begin
-
-In the catalogue of Chinese supernatural beings, the fox woman usually arrives with a warning attached. She is beautiful because she is hunting. She loves in order to feed. In the tales collected long before this one, a man who beds a fox wakes thinner, sicker, sometimes dead; the fox has been drawing his life out under cover of the marriage bed.
-
-*Ren Shi Zhuan* (任氏传 — "The Story of Lady Ren," or "The Account of Ren") changes the job description. It was written by Shen Jiji (沈既济), a Tang official, historian, and fiction writer who also authored *Zhenzhong Ji* (枕中记 — "The World Inside a Pillow," the source of the phrase "the yellow-millet dream"). The text is dated quite precisely by its own closing paragraph: it was composed in the **second year of the Jianzhong era (781)**, after Shen Jiji and a company of officials travelled together southeast from the capital and passed the nights trading strange stories. The assembled gentlemen heard the tale of Ren Shi and asked Shen Jiji, who had known one of the men involved, to write it down.
-
-The woman at the centre of it is, from the very first line, openly a *yao* (妖) — a supernatural being, a fox in woman's form. Shen Jiji does not conceal this from the reader for a later reveal; he states it as the premise. The story is not about *discovering* that she is a fox. It is about what she *does* with the knowledge that everyone around her, sooner or later, will discover it too.
-
-She is the first fully developed "righteous fox" (义狐) in Chinese fiction — the ancestor of a lineage of faithful, eloquent, morally serious fox women that would run through the *Liaozhai* tales nine centuries later. She supports her lover, defends herself with an argument that stops a stronger man mid-assault, procures for the friend she cannot marry, predicts profit in the market, foresees her own death — and then walks toward it anyway because she has given her word. The praise at the end, unusually for Tang fiction, is written not by a later editor but by the author himself, and it is almost chivalric: *"The feelings of a being not of our kind yet held something human in them."*
-
-This is a translation, not a retelling. I have followed the text in the order Shen Jiji wrote it, keeping its embedded poems of praise and dispute, and I have added notes on the Tang capital, its offices, and its folklore. The passages in quotation marks are translated from the original Chinese; where a sentence is given twice, in plain English and then in romanized Chinese, the second is there for readers who want the sound of the line.
-
----
+*This story includes an attempted sexual assault and the exploitation of a young musician.*
 
 ## I. The Three Women in the Lane
 
 Ren Shi was a female supernatural being — a *yao* (女妖也).[^yaonote]
 
-There was a certain Director Wei (韦使君), whose given name was **Yin** (崟), the ninth child of his branch, a grandson by a daughter of Li Hui, the Prince of Xin'an (信安王祎).[^weiyin] In his youth he was reckless and fond of wine. His cousin's husband — the husband of his father's brother's daughter — was called **Zheng Liu** (郑六, "Zheng the Sixth"), whose given name the story does not record.[^liuyin] Zheng had trained early in the military arts and was also fond of wine and women; he was poor and had no household of his own, and he lodged with his wife's clan. He and Wei Yin got on well and went about together inseparably.
+An official named Wei Yin (韦崟), ninth in his family, was a grandson of the Prince of Xin’an on his mother’s side.[^weiyin] In his youth he was a headstrong man, fond of wine. His cousin, the daughter of his father’s brother, had married a man known as Zheng Liu (郑六), “Zheng the Sixth.” His given name has been forgotten.[^liuyin] Trained from childhood in the military arts, Zheng too had a taste for wine and women. He was poor and lived with his in-laws. He and Wei Yin were inseparable.
 
-In the sixth month of summer in the **ninth year of the Tianbao era (750)**, Wei Yin and Zheng Liu were walking together through the streets of Chang'an, meaning to meet for a drinking party in Xinchang ward (新昌里). When they reached the southern end of Xuanping ward (宣平), Zheng made an excuse and asked leave to go off on his own, saying he would join them afterwards at the drinking place. Wei Yin rode his white horse eastward. Zheng rode his donkey southward and entered through the northern gate of Shengping ward (升平).
+In the sixth lunar month of the **ninth year of the Tianbao era (750)**, Wei Yin and Zheng Liu were walking together through the streets of Chang'an, meaning to meet for a drinking party in Xinchang ward (新昌里). When they reached the southern end of Xuanping ward (宣平), Zheng made an excuse and asked leave to go off on his own, saying he would join them afterwards at the drinking place. Wei Yin rode his white horse eastward. Zheng rode his donkey southward and entered through the northern gate of Shengping ward (升平).
 
-There he happened to meet three women walking along the road. Among them was one in white, whose face and colour were surpassingly beautiful. At the sight of her Zheng was startled and delighted. He whipped his donkey on, now suddenly ahead of her, now suddenly behind, wanting to make some advance but not daring. The woman in white kept glancing at him from the corner of her eyes, as though receptive.
+Three women happened to be walking down the road. The one in white was so beautiful that Zheng sat up on his donkey in delight. He urged the animal on, now overtaking her, now dropping back. He wanted to flirt but couldn’t quite bring himself to begin. Every so often the woman in white glanced his way. She seemed willing enough.
 
 Zheng ventured a jest:
 
-"So beautiful as this — and walking on foot. Why is that?"
+“How is it that a beauty like you has to go on foot?”
 
 The woman in white laughed:
 
-"You have a mount and don't understand enough to lend it. What else am I to do but walk?"
+“You have a mount and it hasn’t occurred to you to lend it to me. What else can I do but walk?”
 
-"My poor beast is not fit to replace a beautiful woman's walking," Zheng said. "I offer it to you now. For me, to follow on foot would be enough."
+“My poor beast is hardly fit to carry you,” Zheng said. “But he’s yours. I’ll be happy just to walk behind.”
 
 They looked at each other and laughed aloud. The women with her joined in the banter and the teasing, and little by little they grew familiar. Zheng followed them eastward until they reached the **Leyou Plain** (乐游园), when it had already grown dark. There stood a residence with earthen walls and a cart gate (土垣车门), its halls and chambers quite orderly and imposing. The woman in white was about to go in; she turned back and said:
 
@@ -64,7 +51,7 @@ They looked at each other and laughed aloud. The women with her joined in the ba
 
 And she entered. One woman slave, her attendant, stayed behind in the space between the gate and the screen and asked Zheng his name and rank. After he had answered, he asked hers in return.
 
-"Her surname is Ren; she is the twentieth child (姓任氏，第二十)."
+"Her surname is Ren; she is twentieth in the family order (姓任氏，第二十)."
 
 After a little while Zheng was invited in. He tied his donkey at the gate and set his cap on the saddle. He now met for the first time a woman of over thirty who came to welcome him — this was Ren Shi's elder sister. Candles were set out in rows and food laid before them, and the wine cups were raised again and again. Ren Shi came out having changed her dress. They drank deep and were extremely merry. Late at night they went to bed. Her lovely form and fine substance, the way she sang and laughed, her every gesture — all were dazzling, almost nothing the human world contains.
 
@@ -74,9 +61,9 @@ As dawn was coming on, Ren Shi said:
 
 So they appointed a day to meet again, and he left.
 
-## II. The Pastry-Seller's Map
+## II. The Baker at the Gate
 
-When he had walked on and reached the ward gate, the gate bars had not yet been opened. Beside the gate was an old acquaintance's shop selling sesame cakes; the lamp had just been lit and the fire blown up. Zheng rested beneath its awning and sat waiting for the morning drum, and fell into talk with the shop's master.
+By the time Zheng reached the ward gate it was still barred. Beside it a Hu baker had just lit his lamp and stoked his oven. Zheng sat under the awning to wait for the morning drum and fell into conversation with him.
 
 He pointed toward where he had spent the night and asked:
 
@@ -98,7 +85,7 @@ Once back home, he met Wei Yin, who scolded him for missing the appointment. Zhe
 
 ## III. The Meeting in the Cloth Market
 
-About ten days passed. Zheng was out walking and entered a clothing shop in the **Western Market** (西市), when he caught a sudden glimpse of her, with the same woman slave as before in attendance. He called out to her at once. Ren Shi turned sideways and moved this way and that through the thick crowd to avoid him. Zheng kept calling and pressing forward until at last she stood with her back to him, holding a fan over her rear:
+About ten days passed. Zheng was out walking and entered a clothing shop in the **Western Market** (西市), when he caught a sudden glimpse of her, with the same maid as before in attendance. He called out to her at once. Ren Shi turned sideways and moved this way and that through the thick crowd to avoid him. Zheng kept calling and pressing forward until at last she stood with her back to him, holding up her fan to hide her face from him:
 
 "You already know what I am. Why come near me?"
 
@@ -120,7 +107,7 @@ Zheng asked her to come and renew their pleasure. She answered:
 
 Zheng promised to arrange a place for them to live. Ren Shi said:
 
-"East from here, where a great tree rises above the roof beams, there is a quiet lane and a gate one can rent to dwell in. Some time ago, south of Xuanping — the man on the white horse who went east — was he not your wife's brother? His household has many furnishings and utensils; they can be borrowed."
+“Go east from here and look for a large tree rising above the roof beams. There’s a house to rent in a quiet lane. Do you remember the man on the white horse who rode east from Xuanping? Isn’t he a relative of your wife’s? His family has plenty of furnishings you could borrow.”
 
 At that time Wei Yin's uncles and cousins were away on service in the provinces, and the furnishings of all three of their courtyards had been stored away. Zheng sought out the house as she described, then went to Wei Yin to borrow utensils. Wei Yin asked what they were for.
 
@@ -132,17 +119,21 @@ Wei Yin laughed:
 
 Wei Yin nevertheless lent him all the equipment of curtains and couches and mats, and sent the cleverest and sharpest of his household boys to follow along and spy. In a little while the boy came running back with his report, gasping for breath and streaming with sweat. Wei Yin went to meet him:
 
-"Is there such a woman?" And then: "What does she look like?"
+“Is there really a woman there?”
+
+“Yes.”
+
+“What does she look like?”
 
 "How strange! Under heaven her like has never been seen."
 
 Wei Yin's family by marriage was large and flourishing, and he had long gone about in idle pleasure and knew many beauties. He asked:
 
-"Who is more beautiful — she, or a certain one?"
+“How does she compare with so-and-so?”
 
-"She is not in that one's class!"
+“The other woman can’t compare!”
 
-Wei Yin ran through four or five of his finest women in comparison, and to each the boy said, "Not in her class." At that time the sixth daughter of the Prince of Wu (吴王) was Wei Yin's inner-cousin, radiant as an immortal, and among the cousins she had always been ranked first. Wei Yin asked:
+Wei Yin ran through four or five of his finest women in comparison, and to each the boy said, "Not in her class." At that time the sixth daughter of the Prince of Wu (吴王) was a cousin of Wei Yin’s, radiant as an immortal, and among the cousins she had always been ranked first. Wei Yin asked:
 
 "How does she compare with the sixth daughter of the Prince of Wu's house?"
 
@@ -154,7 +145,7 @@ At once he ordered water drawn to wash his neck, bound up his head, and put balm
 
 ## IV. The Argument Beneath the Red Skirt
 
-When Wei Yin arrived, Zheng happened to have just gone out. Wei Yin entered the gate and saw the young boy with a broom in his arms just sweeping, and a woman slave at the gate, and nothing else. He pressed the boy for answers. The boy laughed: "There is no one." Wei Yin looked all around the room and caught sight of a red skirt (红裳) showing beneath a door. He went close to examine it and found Ren Shi pressed into concealment behind the folding panels (扇间).[^shan]
+When Wei Yin arrived, Zheng happened to have just gone out. Wei Yin entered the gate and saw the young boy with a broom in his arms just sweeping, and a woman slave at the gate, and nothing else. He pressed the boy for answers. The boy laughed: "There is no one." Wei Yin looked all around the room and caught sight of a red skirt (红裳) showing beneath a door. He went close to examine it and found Ren Shi pressed into concealment behind a door panel (扇间).[^shan]
 
 He drew her out into the light to look at her. She exceeded even what he had been told. Wei Yin loved her to the point of madness; he then seized her and forced himself upon her, but she would not submit. Wei Yin used his strength to overpower her, and when it grew desperate, she said:
 
@@ -170,17 +161,17 @@ Ren Shi gave a long sigh:
 
 "What do you mean?"
 
-"Zheng has a body six feet tall and cannot protect one woman," she said. "Is that what a man is? And you, sir — you have grown up in luxury and splendour and have obtained many beauties; you have met many women my equal. But Zheng is poor and lowly. The one thing in all the world in which he found satisfaction was me alone. Could you bear, with your surplus of heart's desire, to take from another man his only sufficiency? I grieve that he is starving and poor and cannot stand on his own — that he wears your clothes and eats your food and is therefore in your power. If even chaff and husks could be supplied him, it would not have come to this."[^kangqiu]
+“Here’s a full-grown man who can’t protect one woman,” she said. “What kind of man does that make him? You’ve lived in luxury since you were young and known any number of women as beautiful as I am. Zheng is poor and has no standing. I’m the one pleasure he has. With so much of your own, can you bear to take away what little he has? I pity him. He can’t support himself. He wears your clothes and eats your food, and that puts him in your power. If he could scrape together even the coarsest food, it would never have come to this.”[^kangqiu]
 
 Wei Yin was bold and outstanding, a man of righteous fire. Hearing her words, he released her at once. He straightened his robe and apologised:
 
-"I did not dare."
+“I wouldn’t presume.”
 
 A moment later Zheng arrived, and he and Wei Yin looked at each other and made merry.
 
 From this time on, all of Ren Shi's firewood, grain, meat, and provisions were supplied by Wei Yin. Ren Shi now and then paid visits, going out sometimes by carriage or horse, sometimes on foot, never fixed in one place. Wei Yin passed the days in amusement with her and was very happy. Whenever they grew playful and intimate there was nothing to which they did not go — only they never reached the disorder of the bed. Therefore Wei Yin loved her and valued her, grudging nothing; not one meal, not one cup, did he ever forget her.
 
-## V. The Brothel Matchmaker
+## V. A Favour for Wei Yin
 
 Ren Shi knew that he loved her, and so she spoke to thank him:
 
@@ -234,23 +225,23 @@ Zheng then offered it. Someone bid twenty thousand; Zheng would not sell. The wh
 
 "Unless it is thirty thousand I will not sell it."
 
-His wife's brothers gathered and scolded him. Zheng, unable to help himself, finally sold it — though in the end it did not quite reach thirty thousand. Afterwards he secretly watched the buyer and enquired into the reason. It turned out that an imperial post-horse of Zhaoying county (昭应县) with a flawed thigh had died three years before, and the clerk in charge had not at the proper time removed it from the register. The government was now assessing its value, which came to sixty thousand coins. Had he bought it at half price, his profit would still have been large; and with a horse on hand to make up the number, the price of three years' fodder and grain all went to the clerk. What he paid for the horse was small, and that was why he bought it.[^mashi]
+Zheng’s in-laws gathered round to scold him. In the end he gave in and sold the horse for a little under thirty thousand. He quietly followed the buyer and made inquiries. An imperial horse in Zhaoying county with a blemish on its thigh had died three years earlier. The clerk had failed to strike it off the register, and the government was claiming its value, sixty thousand coins. Even at half that price a replacement was a bargain. With a horse to make up the count, the clerk could keep the value of three years’ fodder and grain and pay very little in compensation. That was why he wanted the horse.[^mashi]
 
 ## VII. The Dress She Would Not Have Cut
 
-Ren Shi, again, because her clothes had grown old, asked Wei Yin for clothing. Wei Yin was going to buy a whole bolt of coloured silk for her, but Ren Shi did not want that.
+When her clothes grew threadbare, Ren Shi asked Wei Yin for new ones. He offered to buy her a whole bolt of coloured silk. She declined.
 
 "I would rather have a garment already made up."
 
-Wei Yin called a market tailor called Zhang Da to buy it for him, and had him go to see Ren Shi and ask what she wanted. At the sight of her Zhang Da was alarmed and said to Wei Yin:
+Wei Yin summoned a merchant named Zhang Da and sent him to ask Ren Shi what she wanted. One look at her sent him back to Wei Yin in alarm.
 
 "This must surely be a being from heaven, of noble kindred, whom you, sir, have stolen away. She is not a fit thing for the human world. I beg you send her back quickly and not wait until misfortune reaches you."[^tianren]
 
-Such was the power of her face and colour to move people. In the end he bought clothing already made rather than sewing it himself; Wei Yin did not understand why.
+Such was the effect her beauty had on people. In the end Ren Shi got her clothes ready-made. Why she would never sew them herself remained a mystery.
 
 ## VIII. The Road West
 
-More than a year later Zheng, through a military posting, was appointed **Guoyi Captain** (果毅尉) of the Huali garrison (槐里府), in Jincheng county (金城县).[^guoyi] At this time Zheng had a proper wife; though he roamed abroad by day, he slept within at night, and he often chafed that he could not have the evenings to himself. About to take up his post, he invited Ren Shi to go away with him. Ren Shi did not wish to go:
+More than a year later Zheng, through a military posting, was appointed **Guoyi Captain** (果毅尉) of the Huaili garrison (槐里府), in Jincheng county (金城县).[^guoyi] At this time Zheng had a proper wife; though he roamed abroad by day, he slept within at night, and he often chafed that he could not have the evenings to himself. About to take up his post, he invited Ren Shi to go away with him. Ren Shi did not wish to go:
 
 "To travel together for a month or so is not enough to count as happiness. I ask you to reckon out my provisions; I will sit quietly and await your return."
 
@@ -260,7 +251,7 @@ Zheng begged her earnestly, and Ren Shi refused all the more. Zheng then sought 
 
 Zheng was quite bewildered; thinking of nothing else, he and Wei Yin laughed aloud:
 
-"Wise as she is in every other thing — and yet to be deluded by a *yao*! How can it be!"
+“How can someone so clever be taken in by such nonsense?”
 
 They insisted on asking her. Ren Shi said:
 
@@ -268,11 +259,11 @@ They insisted on asking her. Ren Shi said:
 
 "How could there be such reasoning as that?" the two men said, and begged as before. Ren Shi had no way out and so set off. Wei Yin lent her a horse and saw her off at the farewell sacrifice at Lingao (临皋), waving his sleeve in parting.
 
-After two nights' travel they reached **Mawei** (马嵬).[^mawei] Ren Shi rode her horse in front; Zheng rode his donkey behind; the woman slave, mounted separately, was behind him again. At that time the keeper of the western imperial stable had been training hunting hounds at Luochuan for ten days already. They met them on the road; the dark hounds came leaping out from among the grass.
+After two nights on the road they reached **Mawei** (马嵬).[^mawei] Ren Shi rode ahead on horseback. Zheng followed on his donkey and the maid rode behind him. A groom from the western stables had been training hunting dogs at Luochuan for ten days. As the two parties crossed paths, a dark hound sprang from the grass.
 
-Zheng saw Ren Shi fall suddenly to the ground, resume her true form (复本形), and race southward. The dark hounds chased her. Zheng ran after them shouting and could not stop them. After a *li* or more she was caught by the hounds.[^li]
+Zheng saw Ren Shi fall suddenly to the ground, resume her true form (复本形), and race southward. The dark hound chased her. Zheng ran after them shouting and could not stop them. After a *li* or more she was caught by the hound.[^li]
 
-Zheng held back his tears, took the money from his purse, ransomed her body, and buried her; he cut a piece of wood to mark the place. Looking back at her horse, he saw it grazing at the corner of the road. Her clothes were all laid across the saddle, her shoes and stockings still hung caught at the stirrups, like a cicada's sloughed shell (若蝉蜕然). Only her hair ornaments had fallen to the ground; nothing else was to be seen. The woman slave too had vanished.
+Zheng held back his tears, took the money from his purse, ransomed her body, and buried her; he cut a piece of wood to mark the place. Looking back at her horse, he saw it grazing at the corner of the road. Her clothes were all laid across the saddle, her shoes and stockings still hung caught at the stirrups, like a cicada's sloughed shell (若蝉蜕然). Only her hair ornaments had fallen to the ground; nothing else was to be seen. The maid too had vanished.
 
 ## IX. The Return
 
@@ -284,9 +275,9 @@ Zheng answered with tears: "She is dead."
 
 At the news Wei Yin too was overcome with grief. They clasped each other in the room and exhausted their sorrow. Little by little he asked the manner of it.
 
-"She was killed by hounds."
+"She was killed by a hound."
 
-"Hounds, fierce as they are — how could they kill a person?"
+"A hound, however fierce — how could it kill a person?"
 
 "She was not a person."
 
@@ -294,7 +285,7 @@ Wei Yin was horrified: "Not a person — then what?"
 
 Zheng now told the whole story from start to finish. Wei Yin was so astonished that he could not stop sighing. The next day he had a carriage made ready and went with Zheng to Mawei; they opened the grave and looked upon her, and after a long lament returned. Thinking back over what had gone before, he found only the matter of the clothing she would not have made herself — that alone had been unlike other people.
 
-After this Zheng became Director-General of the Granaries (总监使); his household grew very rich, and he had more than ten horses in his stable. At sixty-five he died.
+Zheng later became a *zongjianshi* (总监使). He grew very rich and had more than ten horses in his stable. He died at sixty-five.
 
 During the **Dali era (766–779)** Shen Jiji was living at Zhongling and had often gone about with Wei Yin, who spoke of these events again and again; that is why the account is so full and exact. Later Wei Yin became Palace Censor (殿中侍御史) and concurrently Prefect of Longzhou (陇州刺史), and there he died without returning.
 
@@ -304,49 +295,45 @@ Alas — in the feelings of a being not of our kind there was yet something huma
 
 It is a pity that Zheng was no man of discernment; he merely delighted in her face and never enquired into her nature and feeling. Had he been a scholar of deep understanding, he could surely have worked upon the principles of transformation (变化之理), examined the border between gods and men, set down the beauty of letters, and transmitted the subtle and marvellous of feeling — not stopped at the enjoyment of her manner and beauty alone. What a pity!
 
-In the second year of Jianzhong (781), Shen Jiji, then moving from Left Reminder (左拾遗), travelled with the Jinwu General Pei Ji (裴冀), the Deputy Governor of the Capital Sun Cheng (孙成), the Director in the Ministry of Revenue Cui Xu (崔需), and the Right Reminder Lu Chun (陆淳) — all journeying to dwell in the southeast, from Qin to Wu, by water and land on the same road. The former Reminder Zhu Fang (朱放) followed them as a travelling guest. They floated down the Ying and crossed the Huai, their boats moving side by side; by day they feasted and by night they talked, each bringing forth his strange tales. The assembled gentlemen, hearing the story of Ren Shi, were all deeply moved and astonished; they therefore asked Shen Jiji to write the account, to record the marvel (以志异云). Composed by Shen Jiji.
+In the second year of Jianzhong (781), Shen Jiji, until then a Left Reminder at court, was banished to the southeast along with General Pei Ji of the Jinwu Guards, Deputy Governor of the Capital Sun Cheng, Revenue Ministry Director Cui Xu and Right Reminder Lu Chun. They travelled together by land and water from Qin to Wu. Zhu Fang, a former Reminder, happened to be travelling and joined them. They floated down the Ying and crossed the Huai, boats side by side. They feasted by day and talked by night, each contributing strange stories. The gentlemen were so moved and astonished by what they heard of Ren that they asked Shen Jiji to write her story down as a record of the extraordinary.
+
+Written by Shen Jiji.
 
 ---
 
-## Translator's Note
+## What did Ren promise?
 
-The first line of *Ren Shi Zhuan* does the work of an entire older school of fiction in six characters: *Rèn shì, nǚ yāo yě* — "Ren Shi was a female supernatural being." Everything the Western reader expects from a fox story — the delayed reveal, the husband's dawning horror, the exorcist's arrival — is foreclosed before the story begins. Shen Jiji is not interested in whether she is a fox. He is interested in whether she is *good*.
+In the market Ren promises a lifetime of service. Much later, when Zheng wants her to travel west, her first answer is no. She offers to stay home, asks for provisions and finally says what she fears. Only when both men keep pressing does she leave. The phrase *bùdéyǐ* (不得已), “had no way out,” puts pressure on the praise of her devotion at the end. How far does a promise made in the market bind her on the road to Mawei?
 
-That question is answered in the scene that gives this tale its lasting strangeness: a wealthy aristocrat attempts to rape the kept woman of his poor friend, and she stops him not with magic — a fox of older legend had teeth enough, or illusions enough, to destroy him — but with an argument. Her appeal is legal and economic in character. Zheng lives in a state of dependency; he "wears your clothes and eats your food." To take his one possession is to convert patronage into a kind of double taxation by a stronger party on a weaker one. Wei Yin, a "man of righteous fire," is shamed into decency, and the story then performs an even more surprising manoeuvre: it makes the would-be rapist into Ren Shi's lifelong, unconsummated friend and provider. No one is punished into goodness here. He is *reasoned* into it.
+The baker matters too. The [Taiping Guangji text](https://zh.wikisource.org/wiki/太平廣記/卷第452#任氏) identifies him as a *Hu* (胡人), a broad historical term for people of foreign, often Central Asian, origin. The same reading appears in [Lu Xun’s collection](https://www.diancangwang.cn/leishuwenji/0d02407a27ec/5ffc776f1a3d.html). Nothing here suggests he knows Zheng. He recognises the story because he has seen other men spend the night there.
 
-The fox's famous powers are meanwhile distributed across the ordinary surfaces of Tang urban life. She reads the housing market and the used-horse market alike. Her horse scheme is worth pausing over, because it is not magic at all but an arbitrage on clerical fraud: a dead post-horse left on the books lets an official collect its keep; a live animal with a matching flaw stands in for the ghost asset at the audit. Modern readers may recognise the structure. Ren Shi does not conjure value; she finds the seam between two ledgers.
+[^yaonote]: Shen calls her a *nǚ yāo* (女妖), a female supernatural being. The more specific identification as a fox comes from the baker.
 
-Her one failure to move events is the one that matters. She names her death plainly — west is inauspicious — and the two men laugh at her for being superstitious about a *yao*, which is a fine, bitter joke: they are willing to credit fox-women as lovers, hostesses, and business advisors, but not as prophets. She goes because she has consented, and consent, once given in front of the company, is a bond she will not break. The ending on the Mawei road deliberately reverses the imagery of the marriage night: the clothes that once proved the woman now remain empty, "like a cicada's slough," and the horse grazes untroubled. The hounds of the imperial stable — the same Mawei station where, seventy-five years later in history, the imperial guard would force the execution of Yang Guozhong and Yang Guifei during the An Lushan rebellion — do what hounds are trained to do to a fox. The supernatural body cannot survive inside the machinery of the state hunt.
-
-Shen Jiji's closing praise contains an admission that should not be missed. He does not say Zheng Liu deserved her; he says the opposite, that Zheng "delighted in her face and never enquired into her nature," and he imagines the "scholar of deep understanding" who might have studied rather than merely enjoyed her. The story therefore asks to be read in exactly that spirit — as an account not of a curious animal but of a moral person who happened to be an animal. Nine hundred years before Pu Songling filled his studio with fox daughters and fox wives who argue, joke, keep house, and outjudge their husbands, Ren Shi walked the lanes of Shengping ward and established the type. Every one of those later fox women owes her the courtesy of an introduction.
-
-[^yaonote]: A **yāo** (妖) in early Chinese usage is not the Christian "demon." It is an anomalous being — usually an animal, plant, or old object — that has acquired the power of transformation and speech, often by long cultivation. To call Ren Shi a *nǚ yāo* is to identify her species and power, not necessarily her moral character; Shen Jiji's whole story is devoted to proving that a *yao* may act with human virtue.
-
-[^weiyin]: **Wéi Yín** (韦崟) is the story's other principal, a real-enough Tang aristocrat type: grandson of Li Hui (李祎, d. 743), the Prince of Xin'an, a successful imperial general. "The ninth" (第九) denotes his birth order within the wider clan; Tang elites were commonly addressed by such a number. A **shǐjūn** (使君) was a respectful title for a man who held office.
+[^weiyin]: *Shǐjūn* (使君) is a respectful title for an official. The opening gives Wei’s ancestry and his position in the family order, as well as his personal name.
 
 [^liuyin]: **Zhèng Liù** ("Zheng the Sixth") similarly takes his name from birth order. The narrator's note that his given name was not recorded lends the piece its documentary air: Shen Jiji presents the tale as heard from Wei Yin himself, with only the humble outsider's name lost.
 
-[^jiaofang]: The **Jiàofáng** (教坊) was the imperial Music Office, established to train entertainers, dancers, and musicians outside the older ritual music bureaucracy; under Emperor Xuanzong (r. 712–756) it was vastly expanded. The "Southern Command" (南衙) refers to the government offices and imperial guards posted in the southern part of the capital. Ren Shi's claim ties her "brothers" to the entertainer class — a cover consistent with her later admission that her family were musicians.
+[^jiaofang]: The *Jiàofáng* (教坊) trained court entertainers. Ren’s explanation for sending Zheng away before dawn anticipates her later description of growing up among musicians.
 
-[^jinyi]: "Holding your towel and comb" (奉巾栉) is a classical formula for becoming a wife or concubine and performing personal service; the comb and washbasin imply the intimacy of the inner chamber. Ren Shi's offer is therefore a proposal of lifelong, wifely fidelity — the moral pivot of the tale.
+[^jinyi]: “Holding your towel and comb” (奉巾栉) is a conventional way of offering the intimate services of a wife or concubine. Ren pledges herself for life.
 
-[^shan]: The **shàn** (扇) here is a fixed folding screen or door-leaf, not a hand fan; she has compressed herself behind the panel. The red skirt glimpsed beneath it is one of Shen Jiji's recurring colour signals: Ren Shi in the street wears white; in hiding, the eye catches red.
+[^shan]: The same character 扇 does two jobs in this story. In the market it is the fan in Ren’s hand. Here the door and the hem of her skirt suggest that she has squeezed in behind a door panel.
 
-[^kangqiu]: Her phrase about **chaff and husks** (糠秕) argues that Zheng's dependence on Wei Yin exists only because the wealthy man has not supplied him even the meanest independence — and that Wei now proposes to exploit a dependency his own unshared surplus created. It is the story's sharpest social argument and the line that shames Wei Yin into releasing her.
+[^kangqiu]: *Kāngqiǔ* (糠糗) evokes husks and dry provisions. Even such meagre fare would give Zheng a measure of independence. Ren makes the political point in terms of the food and clothes Wei supplies.
 
-[^qinyu]: "A woman of Qin" (秦人) means a native of the Guanzhong region, the old Qin heartland where Chang'an stood — in modern terms, a local. Her next sentence concedes the related truth: her people were musicians, and her cousins are scattered through the pleasure quarters, which is why she can act as a broker of women for the friend she cannot marry.
+[^qinyu]: Ren calls herself a woman of Qin (秦人) and says she grew up in the old Qin heartland around Chang’an. She offers Wei her knowledge of the city and its households.
 
-[^shengqi]: The **shēngqì** (生气, "living breath" or "vital energy") belongs to the geomantic vocabulary: a sick person is moved toward the direction from which fresh yang energy flows. The bribed shaman's instruction is the mechanism by which the girl is physically delivered into Ren Shi's house.
+[^shengqi]: *Shēngqì* (生气) can mean “vital energy.” The shaman’s advice sounds like a prescription for restoring the girl’s health. Ren has already told him which house to prescribe.
 
-[^mashi]: The horse episode is an arbitrage on a **ghost asset**: the dead post-horse remained on the county register, so the clerk could keep drawing its forage allowance, and the government, discovering the fraud, assessed the animal's value at sixty thousand. A living horse with a matching flaw, bought cheap (for six thousand), supplied the proof-of-number at audit and let the buyer clear the debt — exactly the kind of bureaucratic seam an experienced capital insider could read.
+[^mashi]: The two transactions have different prices. Zheng borrows six thousand coins before buying the horse. The clerk buys it from him for less than thirty thousand to cover a liability of sixty thousand. The precise final price is left open.
 
-[^tianren]: The tailor's reaction — that Ren Shi must be "a being from heaven, of noble kindred" (天人贵戚), stolen away — dramatises the same dangerous beauty the pastry-seller had described from the other side of the social scale. His plea to return her "before misfortune reaches you" also foreshadows the ending: her beauty is read by ordinary people as evidence that contact with her is ruinous, though in fact she ruins no one.
+[^tianren]: The merchant’s cry *tiānrén guìqī* (天人贵戚) can suggest both heavenly beauty and an exalted family. His very practical fear is that Wei has abducted someone whose relatives could punish him.
 
-[^guoyi]: A **Guǒyì Wèi** (果毅尉) was a garrison vice-commandant in the Tang fubing (militia) system; the Huali garrison is placed in Jincheng county, west of Chang'an near modern Xingping — the posting that requires the fatal journey west. "Director-General of the Granaries" later (总监使) marks Zheng's eventual enrichment.
+[^guoyi]: The story gives the title *guǒyì wèi* (果毅尉) and names the garrison at Huaili. This military appointment sends Zheng west. The later title *zongjianshi* is left in Chinese because the passage does not specify what he supervised.
 
-[^mawei]: **Mǎwéi** (马嵬) station, west of the capital in modern Xingping, Shaanxi, is the most famous roadside post in Chinese history for events that occurred in 756, after the Tianbao world of the story had ended: during the flight from the An Lushan rebellion, the imperial guard there killed Yang Guozhong and forced Emperor Xuanzong to consent to the death of Yang Guifei. Setting a fox's death by imperial hounds at this same station, decades earlier in story-time, is a dark authorial echo Shen Jiji's first readers in 781 would instantly have felt.
+[^mawei]: The story opens in 750. In 756, six years after that first meeting, imperial troops killed Yang Guozhong at Mawei and demanded the death of Consort Yang, as recorded in the [Comprehensive Mirror, volume 218](https://zh.wikisource.org/wiki/資治通鑑/卷218). Shen dates the request to write this account to 781. Readers then could have recognised the place. The narrator makes no explicit connection.
 
-[^li]: A **lǐ** (里) in the Tang was roughly 450–530 metres depending on the measure used; "a li or more" (里余) is a short chase, perhaps six or seven hundred metres. The hounds' master has been training them at Luochuan for ten days, which explains their readiness and supplies the story's sense of a collision long prepared.
+[^li]: The pursuit lasts a little over one *lǐ* (里), roughly half a kilometre. A few lines later the two men cover the same ground again to visit Ren’s grave.
 
 ---
 
@@ -359,11 +346,11 @@ Shen Jiji's closing praise contains an admission that should not be missed. He d
 
 天宝九年夏六月，崟与郑子偕行于长安陌中，将会饮于新昌里。至宣平之南，郑子辞有故，请间去，继至饮所。崟乘白马而东。郑子乘驴而南，入升平之北门。偶值三妇人行于道中，中有白衣者，容色姝丽。郑子见之惊悦，策其驴，忽先之，忽后之，将挑而未敢。白衣时时盼睐，意有所受。郑子戏之曰：“美艳若此，而徒行，何也？”白衣笑曰：“有乘不解相假，不徒行何为？”郑子曰：“劣乘不足以代佳人之步，今辄以相奉。某得步从，足矣。”相视大笑。同行者更相眩诱，稍已狎昵。郑子随之东，至乐游园，已昏黑矣。见一宅，土垣车门，室宇甚严。白衣将入，顾曰：“愿少踟蹰。”而入。女奴从者一人，留于门屏间，问其姓第。郑子既告，亦问之。对曰：“姓任氏，第二十。”少顷，延入。郑子系驴于门，置帽于鞍。始见妇人年三十余，与之承迎，即任氏姊也。列烛置膳，举酒数觞。任氏更妆而出，酣饮极欢。夜久而寝，其妍姿美质，歌笑态度，举措皆艳，殆非人世所有。将晓，任氏曰：“可去矣。某兄弟名系教坊，职属南衙，晨兴将出，不可淹留。”乃约后期而去。
 
-既行，及里门，门扃未发。门旁有故人鬻饼之舍，方张灯炽炉。郑子憩其帘下，坐以候鼓，因与主人言。郑子指宿所以问之曰：“自此东转，有门者，谁氏之宅？”主人曰：“此隤墉弃地，无第宅也。”郑子曰：“适过之，曷以云无？”与之固争。主人适悟，乃曰：“吁！我知之矣。此中有一狐，多诱男子偶宿，尝三见矣。今子亦遇乎？”郑子赧而隐曰：“无。”质明，复视其所，见土垣车门如故。窥其中，皆蓁荒及废圃耳。既归，见崟。崟责以失期。郑子不泄，以他事对。然想其艳冶，愿复一见之，心尝存之不忘。
+既行，及里门，门扃未发。门旁有胡人鬻饼之舍，方张灯炽炉。郑子憩其帘下，坐以候鼓，因与主人言。郑子指宿所以问之曰：“自此东转，有门者，谁氏之宅？”主人曰：“此隤墉弃地，无第宅也。”郑子曰：“适过之，曷以云无？”与之固争。主人适悟，乃曰：“吁！我知之矣。此中有一狐，多诱男子偶宿，尝三见矣。今子亦遇乎？”郑子赧而隐曰：“无。”质明，复视其所，见土垣车门如故。窥其中，皆蓁荒及废圃耳。既归，见崟。崟责以失期。郑子不泄，以他事对。然想其艳冶，愿复一见之，心尝存之不忘。
 
 经十许日，郑子游，入西市衣肆，瞥然见之，曩女奴从。郑子遽呼之。任氏侧身周旋于稠人中以避焉。郑子连呼前迫，方背立，以扇障其后，曰：“公知之，何相近焉？”郑子曰：“虽知之，何患？”对曰：“事可愧耻，难施面目。”郑子曰：“勤想如是，忍相弃乎？”对曰：“安敢弃也。惧公之见恶耳。”郑子发誓，词旨益切。任氏乃回眸去扇，光彩艳丽如初，谓郑子曰：“人间如某之比者非一，公自不识耳，无独怪也。”郑子请之与叙欢。对曰：“凡某之流，为人恶忌者，非他，为其伤人耳。某则不然。若公未见恶，愿终己以奉巾栉。”郑子许与谋栖止。任氏曰：“从此而东，大树出于栋间者，门巷幽静，可税以居。前时自宣平之南，乘白马而东者，非君妻之昆弟乎？其家多什器，可以假用。”是时崟伯叔从役于四方，三院什器，皆贮藏之。郑子如言访其舍，而诣崟假什器。问其所用。郑子曰：“新获一丽人，已税得其舍，假其以备用。”崟笑曰：“观子之貌，必获诡陋，何丽之绝也？”
 
-崟乃悉假帷帐榻席之具，使家僮之惠黠者，随以觇之。俄而奔走返命，气吁汗洽。崟迎问之：“有乎？”又问：“容若何？”曰：“奇怪也！天下未尝见之矣。”崟姻族广茂，且夙从逸游，多识美丽。乃问曰：“孰若某美？”僮曰：“非其伦也！”崟遍比其佳者四五人，皆曰“非其伦”。是时吴王之女有第六者，则崟之内妹，秾艳如神仙，中表素推第一。崟问曰：“孰与吴王家第六女美？”又曰：“非其伦也。”崟抚手大骇曰：“天下岂有斯人乎？”遽命汲水澡颈，巾首膏唇而往。
+崟乃悉假帷帐榻席之具，使家僮之惠黠者，随以觇之。俄而奔走返命，气吁汗洽。崟迎问之：“有乎？”曰：“有。”又问：“容若何？”曰：“奇怪也！天下未尝见之矣。”崟姻族广茂，且夙从逸游，多识美丽。乃问曰：“孰若某美？”僮曰：“非其伦也！”崟遍比其佳者四五人，皆曰“非其伦”。是时吴王之女有第六者，则崟之内妹，秾艳如神仙，中表素推第一。崟问曰：“孰与吴王家第六女美？”又曰：“非其伦也。”崟抚手大骇曰：“天下岂有斯人乎？”遽命汲水澡颈，巾首膏唇而往。
 
 既至，郑子适出。崟入门，见小僮拥彗方扫，有一女奴在其门，他无所见。征于小僮。小僮笑曰：“无之。”崟周视室内，见红裳出于户下。迫而察焉，见任氏戢身匿于扇间。崟引出就明而观之，殆过于所传矣。崟爱之发狂，乃拥而凌之，不服。崟以力制之，方急，则曰：“服矣。请少回旋。”既缓，则捍御如初，如是者数四。崟乃悉力急持之。任氏力竭，汗若濡雨。自度不免，乃纵体不复拒抗，而神色惨变。崟问曰：“何色之不悦？”任氏长叹息曰：“郑六之可哀也！”崟曰：“何谓？”对曰：“郑生有六尺之躯，而不能庇一妇人，岂丈夫哉！且公少豪侈，多获佳丽，遇某之比者众矣。而郑生，穷贱耳。所称惬者，唯某而已。忍以有余之心，而夺人之不足乎？哀其穷馁不能自立，衣公之衣，食公之食，故为公所縻耳。若糠糗可给，不当至是。”崟豪俊有义烈，闻其言，遽置之。敛衽而谢曰：“不敢。”俄而郑子至，与崟相视咍乐。自是，凡任氏之薪粒牲饩，皆崟给焉。任氏时有经过，出入或车马舆步，不常所止。崟日与之游，甚欢。每相狎昵，无所不至，唯不及乱而已。是以崟爱之重之，无所吝惜；一食一饮，未尝忘焉。
 
@@ -383,6 +370,11 @@ Shen Jiji's closing praise contains an admission that should not be missed. He d
 
 建中二年，既济自左拾遗，与金吾将军裴冀、京兆少尹孙成、户部郎中崔需、右拾遗陆淳，皆谪居东南，自秦徂吴，水陆同道。时前拾遗朱放，因旅游而随焉。浮颍涉淮，方舟沿流，昼宴夜话，各征其异说。众君子闻任氏之事，共深叹骇，因请既济传之，以志异云。沈既济撰。
 
-*Source: 《任氏传》— 唐·沈既济 (c. 750–c. 800). Public domain. Preserved in 《太平广记》卷四百五十二 & 鲁迅辑《唐宋传奇集》.*
+*Simplified Chinese reading text. Compare [Taiping Guangji, volume 452, “Ren Shi”](https://zh.wikisource.org/wiki/太平廣記/卷第452#任氏) and [Shen Jiji, Ren Shi Zhuan](https://zh.wikisource.org/wiki/任氏傳). The online texts differ in wording and in how they handle a gap in Ren’s directions to the rented house. The English follows the surviving directions. Section titles are editorial.*
 
 </details>
+
+## Related Tales
+
+- [Yingning](/posts/the-fox-girl-who-laughed-at-everything) — A fox girl waits until after her marriage to tell her husband about the mother who raised her.
+- [The Fox Bride and the Stolen Cup](/posts/the-fox-bride-and-the-stolen-cup) — Compare the evidence left by a fox wedding with the clothes still hanging from Ren’s saddle.

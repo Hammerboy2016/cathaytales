@@ -215,10 +215,6 @@ The other thing that struck me is how casually the story disposes of Zhang Wei. 
 
 ---
 
-*Next tale: **The Courtesan Who Drowned a Fortune** — a woman builds a future, then destroys it in a single afternoon to make her point.* → [Already published](../posts/the-courtesan-who-threw-treasures-into-the-river)
-
----
-
 [^renzong]: Emperor Renzong of Song (宋仁宗) — reigned 1022–1063. The Northern Song dynasty under his rule is often remembered as a period of relative peace and cultural flowering, which makes it a common setting for huaben stories about ordinary people.
 [^huan-jia]: 宦家子弟 (huan-jia zidi) — "the son of an official's family." In Song society this carried an implicit threat: such young men had family connections to magistrates, examiners, and tax officials, and could ruin a commoner without ever appearing in court themselves. Feng Menglong is using a stock phrase that his readers would have recognized as a warning.
 [^jade-emperor]: The Jade Emperor (玉帝) — the supreme deity of folk Daoism, who runs the heavenly bureaucracy. Complaints from minor flower spirits would, in this cosmology, have to be filed up the chain through the Queen Mother of the West (西王母) to reach his desk. The story is being slightly tongue-in-cheek about this — heaven's grievance system is presented as a bureaucracy that actually works, unlike the human one.

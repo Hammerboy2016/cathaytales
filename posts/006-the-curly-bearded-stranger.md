@@ -235,10 +235,6 @@ There's a small editorial note at the end of the original that says, "Some say L
 
 ---
 
-*Next tale: **The Ghost Who Left Footprints** — Qing dynasty, a high judge, a midnight visitor with blood on his face, and a clerk who knew his ghosts didn't climb walls.*
-
----
-
 [^qiu]: *Qiú rán* (虬髯) literally means "dragon-curled beard" — a beard that twists like a young dragon. The man in this story is identified throughout only by this nickname; the *real* name Du Guangting never gives him, on purpose. He is an archetype, not a person. By the late Tang, "the Curly-Bearded Stranger" had already become a stock figure in opera and street storytelling, the way "the Mysterious Stranger" works in American Westerns.
 
 [^zhenren]: *Zhēn rén* (真人) — literally "true man" or "real person." In Taoist usage, originally meant an immortal who had completed inner cultivation. By the Tang, the term also carried a political-prophetic charge: the *zhen ren* was the one person in a given generation whom Heaven had picked to receive the Mandate of Heaven and found (or refound) the dynasty. To call someone the *zhen ren* of an age was to say, in coded language, *that one is going to be emperor.*
@@ -278,14 +274,6 @@ There's a small editorial note at the end of the original that says, "Some say L
 **The political-prophetic register.** When this story was written in the late 9th century, the Tang dynasty was visibly dying. The figure of the *zhen ren* — the "true man" whom Heaven has chosen as the next emperor — was a deadly serious political category, and any author talking about how empires recognize their next ruler was making an oblique comment about the present. Du Guangting's choice to set the story at the *founding* of the Tang, and to have his hero quietly hand power to the dynasty's first great emperor before sailing off to found his own kingdom abroad, was a way of asking a then-current question: when an empire is collapsing, what does an honest strong man owe it? Du Guangting's answer is, basically, *recognize the right one when you see him, fund him, and otherwise get out of the way.*
 
 </details>
-
-## Translator's Note
-
-This tale from the Tang dynasty *chuanqi* tradition has always struck me for its wit and philosophical depth. Tang dynasty prose has a cinematic economy that modern short fiction still envies — every clause carries weight.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

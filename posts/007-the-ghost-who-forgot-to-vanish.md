@@ -162,14 +162,6 @@ And the senior clerk's deduction — *a ghost has form but no substance; it shou
 
 </details>
 
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its domestic intimacy and structural unease. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
-
 ## Related Tales
 
 If you enjoyed this story, you might also like:

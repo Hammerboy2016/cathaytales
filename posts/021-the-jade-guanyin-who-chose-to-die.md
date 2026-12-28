@@ -130,8 +130,6 @@ Feng Menglong — who compiled this tale in 1624, in the last years of the Ming 
 
 I keep coming back to the moment she gets into the palanquin. She knows she's going to disappear. She goes anyway. Not because she's forced. Because she wants Guo to see her. Because she wants the commissioner to know. The disappearing is the point.
 
-*Next tale: **The Red Umbrella That Made Old Bones Speak** — a Song dynasty forensic mystery about one man's strange obsession with the truth.* → [Coming soon]
-
 ---
 
 [^han-shizhong]: *Han Shizhong* (韩世忠, 1089–1151) was a real Song dynasty general who fought at the Battle of Huangtianden and saved Emperor Gaozong from capture by Jurchen forces. Feng Menglong transplants his name into this storyteller's tale — a common practice in vernacular fiction, lending historical weight to fictional situations.
@@ -193,14 +191,6 @@ I keep coming back to the moment she gets into the palanquin. She knows she's go
 **Ghost women in Chinese literature.** The figure of the woman who returns from the dead is one of the oldest in Chinese literature, present already in the *Zhuangzi* and *Lüshi Chunqiu*. What distinguishes Feng Menglong's version here is the seamstress's relentless agency: she engineers her own escape, engineers her own return, engineers her own revenge. She is not a passive spirit awaiting rescue. She acts, and the story takes her seriously when she does.
 
 </details>
-
-## Translator's Note
-
-This tale from Feng Menglong's vernacular story collection has always struck me for its domestic intimacy and structural unease. Feng Menglong's genius is how ordinary greed becomes mythic — a merchant's mistake elevated to cosmic consequence.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

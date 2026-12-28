@@ -129,10 +129,6 @@ The Country of Two Faces is not a country. It is a way of being in any country. 
 
 ---
 
-*Next tale: **The Country of Women** — where the gender roles are flipped, the men do the embroidery, and a male visitor from Tang China gets fitted for foot-binding.* → [Coming soon]
-
----
-
 [^junzi]: **The Country of the Refined Scholars** (君子国 *Jūnzǐ Guó*) — the country visited in Chapters 11 and 12 of *Flowers in the Mirror*, where Tang Ao first encounters the satirical "imaginary country" form. Buyers in the Country of Refined Scholars insist on overpaying for every transaction, sellers insist on accepting less; the market grinds to a halt. The Liangmian Guo episode is the dark mirror to that earlier light-comic one.
 
 <details class="original-text">
@@ -192,14 +188,6 @@ The expression *liǎngmiàn pài* (literally "the two-faced faction") entered mo
 The **hàorán jīn** (浩然巾) was a real article of Ming and early Qing scholarly headwear — a long, flowing cloth cap with a drape extending down the back of the neck, named after the Tang poet Meng Haoran (孟浩然) who was traditionally depicted wearing one. Li Ruzhen's choice of this specific garment, rather than some invented fantasy headdress, is part of the satire's bite: the very garment associated with scholarly cultivation is what the two-faced citizens use to conceal their actual nature.
 
 </details>
-
-## Translator's Note
-
-This tale from Li Ruzhen's *Flowers in the Mirror* has always struck me for its wit and philosophical depth. Li Ruzhen builds each impossible country as a mirror for Qing China's own vanity, and the reflection still holds.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

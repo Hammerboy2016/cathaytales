@@ -69,10 +69,6 @@ All of this in about 120 characters of classical Chinese. I keep coming back to 
 
 ---
 
-*Next tale: **The Fox in the Study** — a fox spirit exposes the hypocrisy of a virtuous official, and flees only before a simple, illiterate servant woman.* → [Coming soon]
-
----
-
 [^karma]: **Karmic debt from a past life (夙冤, *sù yuān*):** A core Buddhist concept. *Sù* means "from long ago" or "from a previous existence"; *yuān* means "grievance" or "unjust treatment." The idea is that unresolved conflicts from previous incarnations carry forward, manifesting as irrational hostility between individuals who may have no present-day cause for enmity. This is more specific than the Western idea of "karmic baggage" — it implies a *relationship* between two souls that must be reconciled, not merely a residue to be worked off.
 
 [^poem]: **The inscription poem:** This five-character regulated verse (五言律诗) encapsulates a philosophical position: ferocity is not innate but circumstantial; compassion and moral cultivation (*道力*, "the power of the Way") can dissolve even the deepest hostility. The phrase *金石心* ("heart of metal and stone") suggests an unwavering commitment to goodwill — an echo of both Buddhist *bodhicitta* and Confucian *rèn* (仁, benevolence).
@@ -100,14 +96,6 @@ In the summer of the *jiyou* year of the Qianlong reign (1789), Ji Yun was stati
 *Notes from the Thatched Study* (阅微草堂笔记) is a five-part collection of *bǐjì* (笔记, "brush notes" — a genre of informal jottings mixing anecdotes, observations, and commentary). Ji Yun (1724–1805), also known as Ji Xiaolan, was one of Qing China's most powerful scholars — he served as chief editor of the *Siku Quanshu* (四库全书), the largest literary compilation in Chinese history. Unlike the more famous *Liaozhai Zhiyi* (Strange Tales from a Chinese Studio) by Pu Songling, Ji Yun's tales are deliberately sparse: he gives you the incident and steps back, trusting the reader to draw the conclusion.
 
 </details>
-
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its moral clarity and narrative restraint. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

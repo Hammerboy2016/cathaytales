@@ -123,10 +123,6 @@ She is anonymous in this translation too. I tried to fix it, then realized I cou
 
 ---
 
-*Next tale: **The Red Umbrella That Revealed the Truth** — a Song dynasty coroner uses a piece of optical equipment from 1247 to find injuries on a corpse no one can see with the naked eye.* → [Coming soon]
-
----
-
 [^song]: **Song** (宋) — a small state in what is now eastern Henan province, between the larger powers of Chu and Qi during the Warring States period (475–221 BCE). It was annexed by Qi, Chu, and Wei jointly around 286 BCE — about thirty years after this story takes place. Song Kang Wang (宋康王, r. c. 328–286 BCE) was its last king.
 
 <details class="original-text">
@@ -178,14 +174,6 @@ This story is the origin of three of the most enduring Chinese symbols of marrie
 The wife is referred to throughout as **Hé shì** (何氏) — literally "[a woman] of the He family." This was standard practice for women in Warring States and early imperial records: women appeared in historical writing only by their fathers' family name. Some later folk versions of the story call her Hé Niáng (何娘) or Hé Pínɡ (何贞), but these are post-Tang inventions; no Warring States source preserves a personal name for her.
 
 </details>
-
-## Translator's Note
-
-This tale from Gan Bao's *In Search of the Supernatural* has always struck me for its tenderness and refusal to sentimentalize. The living-married-to-the-dead motif haunts me — the question of consent across the grave, asked without judgment.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

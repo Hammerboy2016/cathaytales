@@ -87,10 +87,6 @@ The rest of the anecdote is the arithmetic of the ledger. A year and a bit after
 
 ---
 
-*Next tale: To be announced — drawn from one of six classical Chinese collections in rotation.* → Coming next week.
-
----
-
 [^judao]: ***Jùdào*** (剧盗) — literally *severe bandit* or *serious robber*. In late-imperial Chinese legal and popular usage the term distinguished the professional armed bandit — a man who committed robbery as a trade, usually in a gang, often with weapons and horses — from the common thief (*zéi* 贼) who worked alone, unarmed, and by stealth. A *jùdào* was a capital-crimes-only category: even a single conviction almost always led to execution.
 
 [^corruptmoney]: **The seven categories of dirty money** — Ji Yun's dream-father is essentially reciting a well-known list from Qing popular moral literature. It appears in slightly different orderings in other stories in *Yuewei*, in the sixteenth-century compilations of Feng Menglong, and in the Buddhist retribution manuals of the Ming. The categories are treated as descriptive, not prescriptive: this is the money that (according to this worldview) already fails to belong to its putative owner in the accounting of heaven. Bandits who took it were, on this reading, involuntary agents of a slow celestial audit.
@@ -149,14 +145,6 @@ The **chastity-widow institution** (节妇 *jiéfù*) reached its historical pea
 Ji Yun is famously restrained in *Yuewei*. Unlike his contemporary Pu Songling, who liked to end his stories with a signed authorial verdict (*The Chronicler of the Strange says…*), Ji Yun usually lets the story stop itself. When he does add a closing comment — as he does here, in seven characters, *gài tiāndào huòyín, lǐ gù bù shuǎng* (盖天道祸淫，理固不爽) — the effect is that of a magistrate closing a case file. *Heaven's Way punishes lechery. The principle admits no exceptions.* It is not a moral flourish. It is a docket entry.
 
 </details>
-
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its moral clarity and narrative restraint. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

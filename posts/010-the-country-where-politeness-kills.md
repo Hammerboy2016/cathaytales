@@ -30,7 +30,7 @@ seo_description: "Li Ruzhen translated: a Qing dynasty satire of a classical Chi
 
 ## The Arrival
 
-The first thing Tang Ao (唐敖, *a disgraced explorer-scholar — the former *tànhuā* third-place laureate of the imperial examinations, stripped of his title for being a friend of the rebel Xu Jingye, now traveling overseas on his brother-in-law's merchant ship to escape the political dust*) noticed about the Country of Gentlemen was the gate of the city. Above the gate, four characters were carved in plain stone:
+The first thing Tang Ao[^tang-ao] (唐敖, *a disgraced explorer-scholar — the former *tànhuā* third-place laureate of the imperial examinations, stripped of his title for being a friend of the rebel Xu Jingye, now traveling overseas on his brother-in-law's merchant ship to escape the political dust*) noticed about the Country of Gentlemen was the gate of the city. Above the gate, four characters were carved in plain stone:
 
 **唯善為寶 — "Goodness alone is treasure."**
 
@@ -42,7 +42,7 @@ The old man looked at him blankly. He didn't know. Tang Ao asked another elder. 
 
 By the time the captain, Duo Jiugong (多九公, *Duo the Ninth — a retired sea captain in his eighties, ten previous voyages, the only man on the ship who has actually been to most of these countries before; the closest thing the expedition has to a guide*), caught up, Tang Ao had collected six denials in a row from six separate elders, and was beginning to wonder whether the famous reputation of the country was a misunderstanding by its neighbors.
 
-"That's exactly what it is," Duo Jiugong said calmly. "The name 'Country of Gentlemen' was given to them by the foreigners next door. They don't think of themselves as anything special. They just live this way. Look around."
+"That's exactly what it is," Duo Jiugong said calmly. "The name 'Country of Gentlemen'[^junzi-guo] was given to them by the foreigners next door. They don't think of themselves as anything special. They just live this way. Look around."
 
 Tang Ao looked. Farmers stepped aside in the field-paths so that other farmers could pass. Pedestrians on a narrow road were all walking near the edges, each one trying to give more space than he took. Nobody was raising his voice. Nobody was hurrying. The traffic flowed in a kind of slow choreography, as if everyone in the town were performing the opening scene of a court ritual in which they had each been assigned the deferential role.
 
@@ -106,7 +106,7 @@ Duo Jiugong, who had been watching the same scene with the trained eye of a man 
 
 ## The House of Wu (The Twist)
 
-It was at this point that two old gentlemen approached them on the street, white-haired and ruddy-cheeked, dressed simply but with the unmistakable air of provincial scholars who had retired well. They introduced themselves as the brothers Wu — Wu Zhihe (吴之和, *the elder brother, a retired imperial scholar of Junzi Guo, formally a "minister of the realm" with a court-granted residence plaque*) and Wu Zhixiang (吴之祥, *the younger brother, also a retired scholar with court honors; together the two brothers are referred to in the original as 双宰辅 — "the twin ministers" — among the most senior intellectuals of the country*). They invited Tang Ao and Duo Jiugong home for tea.
+It was at this point that two old gentlemen approached them on the street, white-haired and ruddy-cheeked, dressed simply but with the unmistakable air of provincial scholars who had retired well. They introduced themselves as the brothers Wu[^wu-brothers] — Wu Zhihe (吴之和, *the elder brother, a retired imperial scholar of Junzi Guo, formally a "minister of the realm" with a court-granted residence plaque*) and Wu Zhixiang (吴之祥, *the younger brother, also a retired scholar with court honors; together the two brothers are referred to in the original as 双宰辅 — "the twin ministers" — among the most senior intellectuals of the country*). They invited Tang Ao and Duo Jiugong home for tea.
 
 The Wu residence was almost a parody of scholarly modesty. Two wooden gates, a hedge of climbing vines, a lotus pond in front, a small grove of bamboo behind. A plaque hung in the hall: **Wèichuān Villa** (渭川别墅) — a literary reference to the bamboo groves of the Wei River where the recluse-poets of the Tang were said to have hidden from court politics. The plaque had been granted to the brothers personally by the king of the country, in recognition of their public service.
 
@@ -118,7 +118,7 @@ The elder brother Wu bowed and demurred politely — *We are merely a remote sea
 
 Tang Ao said yes, please ask.
 
-What followed, in Chapter 12, is the most concentrated piece of social satire in all of nineteenth-century Chinese fiction. The two Wu brothers, taking turns, listed **eleven specific customs of the Tang Empire that they could not understand** — and asked Tang Ao to explain them. The eleven customs (paraphrased):
+What followed, in Chapter 12[^eleven-customs], is the most concentrated piece of social satire in all of nineteenth-century Chinese fiction. The two Wu brothers, taking turns, listed **eleven specific customs of the Tang Empire that they could not understand** — and asked Tang Ao to explain them. The eleven customs (paraphrased):
 
 1. **Funerals delayed for feng-shui.** Coffins kept above ground for years — sometimes two or three generations — while families search for an auspicious burial plot. Temple yards and outskirts piled with unburied dead. The brothers point out that feng-shui masters' own parents are usually buried in ordinary plots; if good geomancy worked, the masters would use it themselves.
 2. **Lavish birth-celebration banquets.** A child's first month, hundred-day, and first-birthday occasioning slaughter of dozens of animals — to bring the infant good fortune by killing other living things. The brothers note the contradiction with Buddhist and Confucian merit.
@@ -155,10 +155,6 @@ The joke is that the Country of Gentlemen is not paradise. It is the reductio ad
 This is what Jonathan Swift was doing in *Gulliver's Travels*. Li Ruzhen, in coastal Jiangsu in 1818, was doing it independently and very well. He had probably never heard of Swift. They reached the same trick across a century and ten thousand miles, and they reached it for the same reason: both of them lived in countries whose stated values and actual behavior had drifted so far apart that the only honest way to point it out was to invent a foreign land that took the values seriously and watch what happened.
 
 Li Ruzhen, by the way, was himself a failed examination candidate. He gave up the civil service ladder in his thirties, retired to a small house in coastal Jiangsu, and spent fifteen years writing this novel and a treatise on Chinese phonology nobody read. He was not a successful man in the eyes of his society. He was, however, paying close attention to it. The Country of Gentlemen chapter is what happens when a clever, frustrated, deeply learned man with no career left to lose decides to write down what he actually thinks of his country's habits. It came out funny. It also came out, four hundred years from now, completely intact.
-
----
-
-*Next port: **The Land of Giants** — where men stand thirty feet tall and walk on five-colored clouds whose color depends entirely on the moral worth of the walker. Tang Ao discovers that lying produces visibly black clouds, and that fashion in this country is therefore very difficult.* → [Coming soon]
 
 ---
 
@@ -242,14 +238,6 @@ The most historically significant passage in this chapter is not the comedy mark
 - The most accessible English version remains Lin Tai-yi, *Flowers in the Mirror* (Berkeley: University of California Press, 1965), an abridged translation of the first 50 chapters only. A complete bilingual edition (Library of Chinese Classics, 2005) is available but out of print.
 
 </details>
-
-## Translator's Note
-
-This tale from Li Ruzhen's *Flowers in the Mirror* has always struck me for its wit and philosophical depth. Li Ruzhen builds each impossible country as a mirror for Qing China's own vanity, and the reflection still holds.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

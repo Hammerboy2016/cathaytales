@@ -115,10 +115,6 @@ I find that strangely cheering.
 
 ---
 
-*Next tale: **The Magistrate Who Bowed to His Own Wax Doll** — a Qing official's life-sized mechanical lady-in-waiting wanders the study at night, learning who is afraid of her.* → [Coming soon]
-
----
-
 [^xunhu]: 薰狐 (*xūn hú*, "smoking foxes") was a recognized Qing rural occupation. Hunters lit smoke fires at the upwind entrance of a fox den and stretched nets across the downwind exits; foxes fleeing the smoke ran into the nets and were killed for their pelts. The fur trade between north China and the metropolitan markets was a steady source of income for villages along the Grand Canal.
 
 [^xumu]: 墟墓 (*xū mù*) literally combines *xū* ("ruined settlement") and *mù* ("grave") — abandoned cemeteries, especially those whose patron lineages had died out or moved away. In late imperial folklore, such places were the typical habitat of fox spirits, ghosts of the unburied, and supernatural creatures generally. A fox-hunter would naturally work them; so would a graveyard ghost.
@@ -148,14 +144,6 @@ I find that strangely cheering.
 **About** xunhu **as a profession.** Smoke-driven fox-hunting was widespread across late imperial north China, and was viewed by villagers as morally ambiguous: the foxes were valuable, the income was real, but folk belief held that any given fox might be a *xiūxiān* (修仙, immortality-cultivating) creature whose death would carry karmic consequences. The hunter in this story is doing exactly what a Qing rural reader would have recognized as a legitimate-but-risky trade; Ji Yun's narrative arc — *spared on oath, never returns* — is the morally tidy resolution that local oral tradition would have preferred.
 
 </details>
-
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its emotional complexity and quiet menace. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

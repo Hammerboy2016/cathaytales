@@ -1,5 +1,5 @@
 ---
-title: "The Fox Girl Who Laughed at Everything: A Qing Dynasty Ghost Story"
+title: "Yingning (婴宁) — Why the Fox Girl Stopped Laughing"
 slug: "the-fox-girl-who-laughed-at-everything"
 date: "2026-06-24"
 series: "liaozhai"
@@ -9,31 +9,25 @@ title_zh: "婴宁"
 hub: "Fox Spirits & Shapeshifters"
 dynasty: "Qing"
 tags: ["ghost story", "fox spirit", "Qing dynasty", "Pu Songling", "Liaozhai", "Yingning", "Shandong", "classical Chinese tale", "comedy and tragedy", "wild girl"]
-excerpt: "A young scholar fell in love with a girl at a lantern festival who laughed at him and walked away. Months later, half-dead from longing, he found her in a mountain valley where she laughed at everything — funerals, weddings, intimacy, scoldings. He married her anyway. Then one day she stopped laughing — and told him she had been raised by a ghost."
-seo_description: "A classical Chinese ghost story by Pu Songling, translated: a fox girl raised by a ghost laughs at everything — until the day she suddenly stops."
+excerpt: "A scholar follows a fallen plum blossom into the mountains. The girl he finds laughs through her own wedding. Why, when her mother-in-law asks her to choose her moments, does she never laugh again?"
+seo_description: "Read Yingning, Pu Songling’s story of a fox girl raised by a ghost, in an abridged English translation with notes and the Chinese text."
 ---
 
-# The Fox Girl Who Laughed at Everything / 婴宁
+# Yingning (婴宁) — Why the Fox Girl Stopped Laughing
 
-### *A lovesick scholar, a girl in a mountain valley who laughed at her own wedding, and the secret she finally cried out one night*
+*An abridged English translation of Pu Songling’s Liaozhai zhiyi, volume II*
 
-*From **Liaozhai Zhiyi** (聊斋志异 · Strange Tales from a Chinese Studio), Volume II*
+Yingning can laugh her way out of almost anything. One day she swears she will never laugh again. Her mother-in-law asks her to reconsider. Why does the promise hold?
 
-*By Pu Songling (蒲松龄, 1640–1715) · Translated with annotations*
-
----
-
-> **[Hook]** A young scholar fell in love with a girl at a festival because she dropped a flower and laughed that his eyes were "shining like a thief's." Months later, half-dead from longing, he found her in a remote mountain valley where she lived with an old woman and laughed at everything — sermons, scoldings, intimacy, even her own wedding. He married her anyway. Then one day, after one of her laughs caused a man to die, she stopped laughing forever — and told her husband she had been raised by a dead woman in the mountains.
-
----
+*This story includes a fatal injury during a sexual encounter. The details are in a folded passage.*
 
 ## The Story
 
 ### The Festival
 
-Wang Zifu (王子服, a fourteen-year-old prodigy from Luodian Village in Ju County) had passed the county-level civil exam at fourteen — early enough that his mother, a widow, still wouldn't let him wander into the open countryside alone. He had been betrothed once, to a Xiao girl, but she died before the wedding, so at sixteen he was still single and slightly sheltered.
+Wang Zifu grew up in Luodian, in Ju County. He lost his father early. An exceptionally bright boy, he was admitted to the local school at fourteen.[^xiucai] His mother doted on him and rarely let him wander out into the countryside. He had been betrothed to a daughter of the Xiao family, but she died before the wedding. He had yet to find another bride.
 
-On the Lantern Festival (上元 — the fifteenth night of the lunar new year, when young women were allowed out to walk under the lanterns, one of the very few times a year men got to look at unrelated women in public), his cousin Wu invited him out. They were barely past the village gate when a servant came to call Wu home. Wang stayed.
+At the Lantern Festival,[^lantern-festival] his cousin Wu invited him out. They had barely left the village when a servant called Wu home. With so many young women out walking, Wang decided to stroll on alone.
 
 Then he saw her.
 
@@ -47,25 +41,25 @@ His cousin Wu came to visit, and Wang — fever-faded, half-delirious — confes
 
 Wu laughed. *"That's all? Why didn't you say so? If she's not engaged we'll go and ask. If she is, we'll throw enough silver at it to fix it. Just get well — leave it to me."*
 
-Wang's appetite came back the next day.
+When Wu left, he told Wang’s mother what had happened. Between them they tried everywhere to find the girl, without success. Meanwhile Wang had started eating again.
 
-A few days later Wu returned and lied. He told Wang he had found her — that she was actually a cousin on the maternal side, a Mr. Qin's daughter, living in the mountains thirty *li* (about ten miles) southwest. *"Yes, technically she's a close relative, but families do work around that. Don't worry."*
+A few days later Wu came back with a lie. “I’ve found her! Would you believe it? She’s a cousin of yours on your mother’s side. She’s free to marry, too. People might object to a match between such close relatives, but I’m sure we can arrange it.”
 
-Wang's face lit up. His mother and the doctor were delighted with the recovery. Wu went home — and never came back. He had made the whole thing up to buy time.
+“Where does she live?”
 
-Wang, of course, didn't know that.
+“In the mountains, about thirty *li* to the southwest.”
 
 ### Walking into the Mountains
 
-After several days of waiting, Wang gave up on Wu, put the plum blossom in his sleeve, and set out alone. South. Into the hills.
+As Wang got better he often took the plum blossom from under his pillow. Though it had dried, the petals still clung to the stem. Looking at it, he could almost see her.
 
-He didn't tell anyone he was going.
+Wu found one excuse after another to stay away. At last Wang lost patience. Thirty *li* was hardly any distance. He slipped the blossom into his sleeve and set off alone, telling no one.
 
-About thirty *li* in, the valleys folded in on themselves, the air turned green and cool, and the path narrowed to a footpath through the trees. No people. Only birds. Then, at the bottom of a small valley, he saw a cluster of thatched cottages — modest but elegant — and the northernmost one had green willows out front, peach and apricot blossoms behind the wall, bamboo running down one side, wild birds calling in the grove.
+About thirty *li* in, the valleys folded in on themselves, the air turned green and cool, and the path narrowed to a footpath through the trees. No people. Only birds. Then, at the bottom of a small valley, he saw a cluster of thatched cottages — modest but elegant — and one facing north had green willows out front, peach and apricot blossoms behind the wall, bamboo running down one side, wild birds calling in the grove.
 
 He didn't dare walk in. He sat on a flat stone across the lane and waited.
 
-After a while, a young woman's voice from behind the wall — high and bright — called, *"Xiao Rong!"* (a maid's name). Wang sat up. A moment later a girl walked out of the eastern side of the courtyard, an apricot blossom in her hand, head bent as she fixed it into her hair. She looked up and saw him. She stopped fixing the flower, held it in her teeth, and walked back inside still laughing.
+After a while, a young woman's voice from behind the wall — high and bright — called, *"Xiao Rong!"* (a maid's name). Wang sat up. A moment later a girl walked out of the eastern side of the courtyard, an apricot blossom in her hand, head bent as she fixed it into her hair. She looked up and saw him. She stopped fixing the flower, held it between her fingers, and walked back inside still laughing.
 
 It was her. The girl from the lantern festival.
 
@@ -81,9 +75,9 @@ The old woman was a little deaf and didn't catch it. Wang said it again, louder.
 
 Wang couldn't answer.
 
-The old woman laughed. *"Astonishing. You don't even know the name of the person you're visiting. I can see you're one of those bookish boys. Come in, eat something coarse with us. We have a spare cot. Tomorrow morning you can go home, find out the surname, and come back. No shame in it."*
+The old woman laughed. *"Astonishing. You don’t even know the name of the person you’re visiting. I can see you're one of those bookish boys. Come in, eat something coarse with us. We have a spare cot. Tomorrow morning you can go home, find out the surname, and come back. No shame in it."*
 
-Wang followed her in. Inside the courtyard: white stone path, fallen red blossoms on the steps, a bean trellis covering the yard, walls polished like mirrors. They sat down. The old woman asked for his family background.
+Wang followed her in. Inside the courtyard: white stone path, fallen red blossoms on the steps, a bean trellis covering the yard, walls polished like mirrors. They sat down. The old woman asked about his family.
 
 Then she asked, *"Is your maternal grandfather's surname Wu?"*
 
@@ -91,13 +85,13 @@ Then she asked, *"Is your maternal grandfather's surname Wu?"*
 
 She gasped. *"Then you're my nephew. Your mother is my younger sister. We lost touch years ago — I was poor, no sons, and the letters stopped. I had no idea you had grown up like this."*
 
-Wang couldn't help it — he asked her surname.
+“It was you I came to see, Aunt,” Wang said. “In my hurry I forgot your name.”
 
-*"Qin (秦). I never had children of my own. There's just one girl in this house — a daughter from another family I took in after her mother remarried. Sweet thing, but I never disciplined her. She doesn't know what worry means. She'll come out and meet you."*
+“I married into the Qin family. I never had children myself. The one daughter I have was born to another woman in the household. Her mother remarried and left her in my care. She’s bright enough, but she’s had very little discipline. She plays all day without a care in the world. I’ll have her come and meet you.”
 
 ### Yingning
 
-A maid brought rice. The old woman ate, then called: *"Bring Ning over."*
+The maid brought in the meal. When Wang had eaten and the dishes had been cleared, the old woman said, “Bring Ning in.”
 
 From the next room, smothered laughter.
 
@@ -141,7 +135,7 @@ She saw him and laughed so hard she nearly fell out.
 
 *"Stop — you'll fall,"* he said.
 
-She laughed harder. Then she actually did fall — landed on him as he caught her. He took her wrist, secretly, and squeezed it. She laughed again, leaning against the tree.
+She came down laughing and lost her grip just before she reached the ground. That stopped her laughter. Wang helped her up and gave her wrist a furtive squeeze. Off she went again, leaning against the tree, quite unable to walk.
 
 When she finally calmed down, he pulled the plum blossom from his sleeve and showed her.
 
@@ -153,7 +147,7 @@ When she finally calmed down, he pulled the plum blossom from his sleeve and sho
 
 *"Because I love you and could not forget."*
 
-She tilted her head. *"That's a tiny thing. Family! What do you need to be stingy about? When you leave I'll have the old gardener bring you a whole armful of flowers — a huge bundle. He can carry them home for you."*
+“What a little thing to ask! We’re close relations. Why would I begrudge you flowers? When you go home, I’ll have someone cut a great bundle in the garden and carry it back for you.”
 
 *"Are you joking?"*
 
@@ -175,7 +169,7 @@ The maid arrived. Wang panicked and fled.
 
 A few minutes later, at the old woman's table, the old woman asked Yingning where she had been. Yingning said, *"In the garden, talking."*
 
-*"Talking about what for so long?"*
+*"What on earth kept you talking so long?"*
 
 *"Big cousin Wang wants me to sleep with him."*
 
@@ -195,23 +189,27 @@ That afternoon Wang's family servants finally tracked him down. (Wang's mother h
 
 Wang told the old woman his mother had been worried. He asked if Yingning could come home with him.
 
-The old woman, surprisingly, brightened. *"I've wanted to send her for a long time. But I'm too old to travel. If you can take her to meet your aunt — wonderful. Let her stay there. Teach her some poetry. Teach her to serve a mother-in-law. Then your aunt can find her a good husband."*
+The old woman brightened. “I’ve wanted this for a long time, but I’m too old to travel. How lovely if you could take her to meet your mother.”
 
 Yingning was called. She came in laughing.
 
 *"What is so funny that you can't stop?"* the old woman said. *"If you weren't always laughing you'd be a perfect girl."* She tried to put on a stern face. *"Your cousin is taking you with him. Go and pack."*
 
-The old woman fed the servants. She walked them out. When they reached the bend in the mountain pass, Wang looked back. The old woman was still standing at the door, watching them go.
+After giving the servants a meal, the old woman saw them off. “Your aunt can easily feed another mouth,” she told Yingning. “Stay a while. Learn a little poetry and good manners. It will help you get along with your future in-laws. Ask your aunt to find you a good husband.”
+
+At the bend in the mountain pass, they looked back. The old woman was still standing in the doorway, gazing north.
 
 At home, Wang's mother stared at the beautiful girl on her doorstep. *"Who is this?"*
 
 *"My aunt's daughter,"* Wang said.
 
-*"What aunt? I don't have an older sister. I never have."*
+“But Wu made up that story. I have no older sister. How can I have a niece?”
 
-Wang's mother asked Yingning directly. Yingning said calmly: *"I wasn't born to her. My father's name was Qin. He died when I was an infant. I don't remember him."*
+When she questioned Yingning, the girl said, “I wasn’t born to my mother. My father’s surname was Qin. He died when I was a baby. I can’t remember him.”
 
-Wang's mother said, *"I did have a sister who married a Qin — but she died years ago. How can her daughter still exist?"* She asked detailed questions about the woman's face — a mole here, a scar there. Every answer matched. She was bewildered. *"It really is her — but she has been dead for years. How is this possible?"*
+“I did have a sister who married a Qin,” Wang’s mother said. “But she died long ago. How could she still be there?”
+
+She asked about the marks on the old woman’s face. Every one matched.
 
 Then Wang's cousin Wu walked in. Yingning slipped into the next room. Wu listened to the story and went quiet for a long time. Finally he said, *"Is this girl's name Yingning?"*
 
@@ -219,21 +217,17 @@ Then Wang's cousin Wu walked in. Yingning slipped into the next room. Wu listene
 
 *"Then I know."* Wu turned to Wang's mother. *"After Auntie Qin died, your sister's husband lived alone. A fox haunted him. He wasted away and died from it. The fox had a daughter named Yingning. She was a baby in swaddling clothes — the household all saw her. After your brother-in-law died, the fox still visited the empty house from time to time. Eventually a Daoist priest pasted a talisman on the wall, and the fox took the child and left. This must be her."*
 
-Wang's mother put her hand on her chest. From the next room came peals of laughter — Yingning had heard everything and was not at all upset.
+While they tried to make sense of it, they could hear Yingning giggling in the other room. Wu asked to see her. It took a spell facing the wall before she could compose herself enough to come out. She managed one bow, darted back inside and burst out laughing. All the women in the room joined in.
 
-*"That girl is too innocent,"* Wang's mother muttered. Then, quietly, to Wu: *"Could she be a ghost?"*
+Wu offered to go back to the village and, if he could, open marriage negotiations. He found wildflowers scattered over the ground. Every house had vanished. His aunt’s grave ought to be nearby, he remembered, but he could no longer make it out.
 
-Wu took a few servants and rode back to the mountain valley. They found the spot — but there were no cottages. No house. Only wild mountain flowers, swaying in the wind. The grave of Wang's mother's older sister was supposed to be nearby, but the markers had eroded away. They couldn't find it. Wu came back, shaking.
+Wang’s mother suspected the girl might be a ghost. Yingning heard the news about the house without alarm or any apparent grief. She went on laughing as usual.
 
-Wang's mother questioned Yingning gently. Yingning was untroubled. She didn't seem to care that her foster mother and her home had apparently vanished. She just laughed her usual laugh.
-
-Wang's mother decided to test her. On a bright day, she watched the girl's shadow. It was a perfectly normal shadow — same length, same shape, no abnormality. (A ghost casts no shadow; foxes cast strange ones.) So not a ghost.
+She shared a room with the younger girls, came to pay her respects at first light and proved an exceptionally fine needlewoman. The neighbours’ daughters and young wives all wanted her company. Wang’s mother picked an auspicious day for the wedding. Still uneasy, she secretly watched Yingning in the midday sun. There was nothing unusual about her figure or her shadow.[^fox-and-ghost]
 
 They held the wedding. On the wedding day, Yingning laughed so hard she couldn't bow at any of the ritual stations. They had to stop the formal ceremony. After the wedding, Wang worried she would blurt out marital intimacies in public, but she turned out to be quietly discreet about anything bedroom-related — the one thing she would not laugh about openly. Whenever Wang's mother was angry or worried, one laugh from Yingning would dissolve it. When maids made mistakes and feared a beating, they begged Yingning to ask Wang's mother into a conversation. Yingning would walk over, the maids would come confess — and they would always be forgiven.
 
-She loved flowers. Within months, every wall, every step, every corner of the courtyard had a different flower planted in it. She sold her hairpins to buy rare seeds.
-
-She was happy. The household was happy.
+She loved flowers to distraction. She searched for new varieties among all their relatives and quietly pawned a gold hairpin to buy the best. Within months there were flowers everywhere, from the steps to the fence by the privy.
 
 ### The Neighbor's Son
 
@@ -245,30 +239,26 @@ Yingning didn't hide. She laughed at him.
 
 The neighbor's son took the laugh as encouragement.
 
-She gestured at the base of the wall — pointed, smiled, climbed down. *Meet me there,* he thought. *She just told me where.*
-
-That night, he sneaked over. She was there. He grabbed her in the dark.
-
-The instant he touched her, something deep inside her ripped at him like a thorn driving through his groin. He screamed. He fell.
-
-A neighbor brought a lantern. What he was clutching wasn't a girl. It was an old hollow log lying against the foot of the wall. Inside the hollow was an enormous scorpion the size of a small crab. The neighbor's son had stuck himself onto it.
+Yingning pointed to the foot of the wall, smiled and climbed down. He took it as an invitation. That evening he went to the spot. There she was, just as he’d hoped.
 
 <details class="content-warning">
-<summary>⚠️ <strong>Content Warning</strong> — graphic description of a fatal sexual encounter and venom injury (click to reveal)</summary>
+<summary>What the neighbour found at the wall (sexual encounter and fatal injury)</summary>
 
-What he was clutching wasn't a girl. It was an old hollow log lying against the foot of the wall. Inside the hollow was an enormous scorpion the size of a small crab, and the neighbor's son had stuck himself onto it: the venom went deep. He was carried home moaning, would not speak, finally told his wife in a few broken sentences. They lit a fire and looked into the hollow log. The scorpion was crushed. The boy died before dawn.
+As he tried to have sex with her, he felt a piercing pain and collapsed with a scream. Looking closely, he saw a dead log at the foot of the wall. He had pressed himself into a hole in the wood. When his father came running, he could only groan. He finally told his wife what had happened. They held a light to the hole. Inside sat a scorpion as big as a small crab. His father split the wood, killed the scorpion and carried him home.
 
 </details>
 
+A scorpion in a hollow log had stung him. The neighbour’s son died around midnight.
+
 The neighbor sued. He accused Wang's family — and Yingning specifically — of witchcraft. The magistrate, however, knew Wang and respected him. He read the complaint, dismissed it as malicious, and would have caned the old neighbor for filing a false suit. Wang asked him to drop it. They went home.
 
-Then Wang's mother spoke to Yingning. She didn't shout. She said quietly, *"This is what foolishness costs. I warned you. You laugh at everything. If the magistrate had been the wrong kind of man, our women would have been hauled into court for cross-examination. How could my son walk down the street?"*
+“All that wild laughter,” Wang’s mother said to Yingning. “I knew too much joy would have trouble lying in wait for it. We were lucky to have a sensible magistrate. A muddleheaded one would have dragged the women into court for questioning. How could my son have faced the neighbours?”
 
-Yingning's face went very still. She vowed she would never laugh again.
+Yingning grew solemn. She swore she would never laugh again.
 
-And she didn't.
+“Everyone laughs,” her mother-in-law said. “You only have to pick your moment.”
 
-Not when Wang's mother teased her. Not when the maids tried to make her smile. Not at festivals. Not at her own son later, when he was born. Whatever was in her that used to laugh had been switched off the night the scorpion killed the neighbor's son. She didn't look sad either. She just stopped.
+Yet from that day Yingning never laughed again. People tried to coax a laugh out of her, to no avail. All the same, she went about her days without a trace of sadness on her face.
 
 ### The Ghost Mother
 
@@ -276,19 +266,17 @@ One night, in their room, Yingning began to cry.
 
 Wang was alarmed. He had not seen her shed a single tear since he'd met her. He asked what was wrong.
 
-She choked it out, slowly. *"I haven't been with you long enough to risk telling you this. I was afraid of what you would think. But your mother is kind, and you are kind, and I think now it is safe to say.*
+Through her sobs she said, *“At first we’d been together such a short time that I was afraid of frightening you. Now I know how dearly you and your mother love me. Perhaps it’s safe to tell you.”*
 
-*"I am a fox's daughter. My real mother was a fox. When she had to leave, she gave me to a ghost — the woman you knew as the old auntie — to raise. The ghost raised me for more than ten years in the mountains. She gave me everything I had until the day I came down to you.*
+“A fox gave birth to me. When she had to leave, she entrusted me to a ghost. For more than ten years my ghost mother and I had only each other. I owe her everything. I have no brothers. You’re the only person I can turn to.
 
-*"I have no brothers. No one. There is only you.*
-
-*"My ghost mother is buried alone in the mountains, no one to mourn her, no one to bring her to her husband's grave. Every night, she is wretched in the dark. If you could go and bring her bones down — and bury her with my father — then she could rest. The mothers of unwanted girls in this world would have one less reason to drown them in basins."*
+“My mother lies alone on that mountainside. There’s no one to take pity on her and bury her beside her husband. It’s a grief she carries even in the world below. If you’ll spare the trouble and expense, you could put her heart at rest. Perhaps then people who have daughters will think twice before drowning or abandoning them.”
 
 Wang said yes immediately. But he worried — the markers were gone, the cottages had vanished, how would they find the body?
 
 Yingning said, *"Don't worry. I'll show you."*
 
-They went the next day with a coffin in a wagon. Yingning walked through the wild grass and the tangled trees, pointed at one specific place, and said, *"There."* They dug. The body of the old woman was inside — still intact, skin still on the bone, the way ghost-things often are when they are kept by other ghost-things. Yingning bent over the body and wept for a long time. They brought it home in the coffin and buried it next to the Qin family grave, the husband she had never seen since the world declared her dead.
+They fixed a day and took a coffin up into the mountains. In a wilderness of brambles and mist, Yingning pointed out the grave. There lay the old woman, her skin and flesh still intact. Yingning laid her hands on her and wept bitterly. They brought her back, found Mr Qin’s grave and buried them together.
 
 That night Wang dreamed the old woman came to him, bowed, and thanked him. He woke and told Yingning. She said, *"I saw her too. I told her not to wake you."*
 
@@ -298,56 +286,42 @@ Yingning said, *"She's a ghost. There are too many living people in this house. 
 
 He asked about Xiao Rong, the maid.
 
-*"She's a fox too. The cleverest one. My fox-mother left her to look after me. She brought me food. I was grateful. I asked her once and Mother said she had been married off."*
+“She’s a fox too, a very clever one. My fox mother left her to look after me. She used to fetch food for me. I’ve never forgotten her kindness. I asked Mother about her yesterday. She’s found her a husband.”
 
-After that, every Hanshi Festival (寒食 — the spring grave-sweeping day), Wang and Yingning went together to the Qin grave to mourn. The next year Yingning gave birth to a son. The boy was unafraid of strangers and would laugh into the face of anyone who picked him up.
+Every year after that, at the Cold Food Festival, husband and wife went to tend the Qin grave.
 
-He had his mother's laugh. He had it before she lost hers.
+A year later Yingning had a son. Even as a babe in arms he had no fear of strangers. At the sight of anyone at all, he laughed. In that he took very much after his mother.
 
 ---
 
 ### The Historian of the Strange Remarks
 
-*异史氏曰：*
+*异史氏曰*[^historian-of-the-strange]
 
 Watching her giggling away, you would think she had no heart and no mind. Then look at the trick under the wall — who could be sharper? And when she finally turned, in grief and longing, for her ghost mother, the laughter folded into weeping. My Yingning, I think, was hiding inside her laughter all along.
 
-I have heard there is a herb on the mountains called *xiaoyihu* — "laugh-already-then-what" — and anyone who smells it cannot stop laughing. If a man could plant one in his bedroom, it would put the *hehuan* flower (the silk tree, which is said to dissolve grief) to shame; it would humble all the "understanding flowers" of the old poems too — those women whose laughter is performed, who only mimic feeling. Yingning's was the real thing.
+I have heard of an herb in the mountains called *Xiaoyihu*. Smell it once and you cannot stop laughing. Plant one in your room and the silk tree, called “Joy Together,” and the daylily, called “Forget Sorrow,” would both pale beside it. As for a flower that understands words, I’d only find her affected.
 
----
+## What her mother-in-law asked
 
-## Translator's Reflection
+The hinge of the scene is *dàn xū yǒu shí* (但须有时), “you only have to pick your moment.” Wang’s mother has just imagined the public humiliation of the women in her household. When Yingning promises silence, the older woman softens her demand. Yingning keeps the more drastic promise anyway.
 
-Pu Songling wrote about a hundred fox girls in *Liaozhai*. Most of them are dangerous. They drain men, or seduce scholars, or take revenge on bad husbands. Yingning is the strange one. She doesn't seduce anybody. She doesn't drain anybody. She doesn't even know what seducing *is*. She just laughs.
+That leaves an uncomfortable question for the reader. Has she taken the rebuke too literally, or has she decided who gets to see what she feels? Pu’s closing comment describes a woman who could hide inside a laugh. The baby at the end laughs at everyone, just as his mother once did.
 
-What got me on the second reading is that Pu Songling sets up Yingning's laughter as the opposite of everything proper Confucian girlhood is supposed to be — silent, demure, eyes down, no opinions, no jokes — and then, in one paragraph, he kills the laughter forever. A neighbor's son sees her up on a wall, his desire snaps something open, she "laughs" him into a corner, and he dies on a scorpion. After that one scolding from her mother-in-law, Yingning never laughs again. She doesn't argue. She doesn't cry. She just stops. She becomes the proper Qing dynasty daughter-in-law everyone wanted. And the story tells you, in a sentence and a half, that something has died.
+[^lantern-festival]: *Shàngyuán* (上元), the fifteenth day of the first lunar month. Pu opens with a crowd of women out walking. The flower Wang saves from that day is a plum blossom. The flower he sees in the mountains is apricot.
 
-I had to sit with that for a while. Pu Songling doesn't moralize about it. He doesn't say *what a shame, what was lost.* He just lets it happen and moves on. Most of the older translations I've seen treat the scorpion scene as the climax — wild fox girl punishes a sexual predator, justice served, comedy ending. I don't think that's what's happening. The scorpion is a fox-spirit defense reflex. The girl herself doesn't know it's there until it's done. And the cost of finding out is that she has to become small enough to fit into a human household.
+[^xiucai]: *Rù pàn* (入泮) means admission to a government school, giving Wang the status often called *xiùcai*. Fourteen is his age at admission. Later in the story he confirms he is seventeen.
 
-The bit that wrecked me on a third reading is the very last line. Pu Songling slips in a sentence at the end that says: *Yingning gave birth to a son. The boy laughed in the face of strangers. He had a great deal of his mother in him.* The mother who has not laughed in a year. The mother whose laughter had to be killed. And here it is again, in a baby that doesn't know yet what laughter costs.
+[^fox-and-ghost]: The story distinguishes the fox who gave birth to Yingning from the ghost who brought her up. The shadow test tells us what Wang’s mother fears. Pu gives the question of ghosts and family life a different ending in [“Nie Xiaoqian”](https://zh.wikisource.org/wiki/聊齋志異/第02卷#聶小倩).
 
-Pu Songling closes with his usual *"the Historian of the Strange remarks"* coda, comparing Yingning to a mythical herb called *xiaoyihu* (笑矣乎 — "laugh-already-then-what") that makes anyone who smells it unable to stop laughing. He suggests planting it in the bedroom. That a man could marry the laughter itself, and forget all his worries. I read that as half a joke. The other half is grief — the kind of grief that doesn't even get to be sad out loud.
-
----
-
-*Next tale: a Tang dynasty scholar carries a letter for a dragon princess into the bottom of a lake — and the uncle who reads the letter goes to war.* → [Coming soon]
-
----
-
-[^lantern-festival]: The Lantern Festival (上元 / Shàngyuán) is the fifteenth night of the lunar new year. In the late Ming and Qing, it was one of the only nights of the year when young, unmarried women from respectable families were allowed out in public after dark to walk under the lanterns. For young men, it was the rare chance to actually *see* unrelated young women. A surprising number of *Liaozhai* love stories begin on this one night.
-
-[^xiucai]: At fourteen Wang Zifu was a *xiucai* (秀才), the lowest of the three exam degrees in the Qing imperial system. To pass at fourteen was prodigy-level — most candidates didn't pass it until their late teens or twenties, and many never passed at all. Pu Songling himself passed at nineteen and then failed the next-level provincial exam repeatedly until he was seventy.
-
-[^fox-and-ghost]: In Pu Songling's universe, fox spirits and ghosts are different species. Foxes are long-lived animals that have cultivated enough essence to take human form; they have shadows, can marry humans, can bear children. Ghosts are the lingering souls of dead humans; they cast no shadow, and they cannot bear children with the living. Yingning is the daughter of a fox who was raised by a ghost — an unusual cross-fostering that gives her foxlike vitality but ghostlike folk knowledge of grief and graves.
-
-[^historian-of-the-strange]: 异史氏 (*Yìshǐshì* — "the Historian of the Strange") is Pu Songling's self-styled signature for the editorial codas at the end of many *Liaozhai* tales. He is parodying Sima Qian, who closed each chapter of the *Records of the Grand Historian* with *"the Grand Historian remarks…"*. The joke is that Pu Songling was a failed civil-service candidate writing ghost stories, and the *"strange"* in his title is doing a lot of work.
+[^historian-of-the-strange]: *Yìshǐshì* (异史氏) is the name Pu uses for his closing commentary. Here he calls the episode at the wall a mischievous trick and wonders how much Yingning concealed behind her laughter.
 
 <details class="original-text">
 <summary>📜 Original Text in Classical Chinese · 文言原文</summary>
 
 > 王子服，莒之罗店人。早孤，绝慧，十四入泮。母最爱之，寻常不令游郊野。聘萧氏，未嫁而夭，故求凰未就也。会上元，有舅氏子吴生，邀同眺瞩。方至村外，舅家有仆来，招吴去。生见游女如云，乘兴独遨。有女郎携婢，拈梅花一枝，容华绝代，笑容可掬。生注目不移，竟忘顾忌。女过去数武，顾婢曰："个儿郎目灼灼似贼！"遗花地上，笑语自去。生拾花怅然，神魂丧失，怏怏遂返。至家，藏花枕底，垂头而睡，不语亦不食。母忧之。醮禳益剧，肌革锐减。医师诊视，投剂发表，忽忽若迷。母抚问所由，默然不答。适吴生来，嘱密诘之。吴至榻前，生见之泪下。吴就榻慰解，渐致研诘。生具吐其实，且求谋画。吴笑曰："君意亦复痴，此愿有何难遂？当代访之。徒步于野，必非世家。如其未字，事固谐矣；不然，拚以重赂，计必允遂。但得痊瘳，成事在我。"生闻之，不觉解颐。吴出告母，物色女子居里。而探访既穷，并无踪迹。母大忧，无所为计。然自吴去后，颜顿开，食亦略进。数日，吴复来。生问所谋。吴绐之曰："已得之矣。我以为谁何人，乃我姑氏女，即君姨妹行，今尚待聘。虽内戚有婚姻之嫌，实告之，无不谐者。"生喜溢眉宇，问居何里。吴诡曰："西南山中，去此可三十余里。"生又付嘱再四，吴锐身自任而去。
 
-> 生由此饮食渐加，日就平复。探视枕底，花虽枯，未便雕落。凝思把玩，如见其人。怪吴不至，折柬招之。吴支托不肯赴召。生恚怒，悒悒不欢。母虑其复病，急为议姻。略与商榷，辄摇首不愿，惟日盼吴。吴迄无耗，益怨恨之。转思三十里非遥，何必仰息他人？怀梅袖中，负气自往，而家人不知也。伶仃独步，无可问程，但望南山行去。约三十余里，乱山合沓，空翠爽肌，寂无人行，止有鸟道。遥望谷底，丛花乱树中，隐隐有小里落。下山入村，见舍宇无多，皆茅屋，而意甚修雅。北向一家，门前皆绿柳，墙内桃杏尤繁，间以修竹，野鸟格磔其中。意是园亭，不敢遽入。回顾对户，有巨石滑洁，因据坐少憩。俄闻墙内有女子，长呼"小荣"，其声娇细。方伫听间，一女郎由东而西，执杏花一朵，俯首自簪。举头见生，遂不复簪，含笑拈花而入。审视之，即上元途中所遇也。心骤喜，但念无以阶进，欲呼姨氏，而顾从无还往，惧有讹误。门内无人可问，坐卧徘徊，自朝至于日昃，盈盈望断，并忘饥渴。时见女子露半面来窥，似讶其不去者。忽一老妪扶杖出，顾生曰："何处郎君，闻自辰刻便来，以至于今，意将何为？得毋饥耶？"生急起揖之，答云："将以盼亲。"媪聋聩不闻。又大言之。乃问："贵戚何姓？"生不能答。媪笑曰："奇哉。姓名尚自不知，何亲可探？我视郎君，亦书痴耳。不如从我来，啖以粗粝，家有短榻可卧，待明朝归，询知姓氏，再来探访，不晚也。"生方腹馁思啖，又从此渐近丽人，大喜。从媪入，见门内白石砌路，夹道红花，片片堕阶上；曲折而西，又启一关，豆棚架满庭中。肃客入舍，粉壁光明如镜，窗外海棠枝朵，探入室内，裀藉几榻，罔不洁泽。甫坐，即有人自窗外隐约相窥。媪唤："小荣，可速作黍。"外有婢子噭声而应。坐次，具展宗阀。媪曰："郎君外祖，莫姓吴否？"曰："然。"媪惊曰："是吾甥也！尊堂，我妹子。年来以家窭贫，又无三尺男，遂至音问梗塞。甥长成如许，尚不相识。"生曰：此来即为姨也，匆遽遂忘姓氏。"媪曰："老身秦姓，并无诞育；弱息仅存，亦为庶产。渠母改醮，遗我鞠养。颇亦不钝，但少教训，嬉不知愁。少顷，使来拜识。"
+> 生由此饮食渐加，日就平复。探视枕底，花虽枯，未便雕落。凝思把玩，如见其人。怪吴不至，折柬招之。吴支托不肯赴召。生恚怒，悒悒不欢。母虑其复病，急为议姻。略与商榷，辄摇首不愿，惟日盼吴。吴迄无耗，益怨恨之。转思三十里非遥，何必仰息他人？怀梅袖中，负气自往，而家人不知也。伶仃独步，无可问程，但望南山行去。约三十余里，乱山合沓，空翠爽肌，寂无人行，止有鸟道。遥望谷底，丛花乱树中，隐隐有小里落。下山入村，见舍宇无多，皆茅屋，而意甚修雅。北向一家，门前皆绿柳，墙内桃杏尤繁，间以修竹，野鸟格磔其中。意是园亭，不敢遽入。回顾对户，有巨石滑洁，因据坐少憩。俄闻墙内有女子，长呼"小荣"，其声娇细。方伫听间，一女郎由东而西，执杏花一朵，俯首自簪。举头见生，遂不复簪，含笑拈花而入。审视之，即上元途中所遇也。心骤喜，但念无以阶进，欲呼姨氏，而顾从无还往，惧有讹误。门内无人可问，坐卧徘徊，自朝至于日昃，盈盈望断，并忘饥渴。时见女子露半面来窥，似讶其不去者。忽一老妪扶杖出，顾生曰："何处郎君，闻自辰刻便来，以至于今，意将何为？得毋饥耶？"生急起揖之，答云："将以盼亲。"媪聋聩不闻。又大言之。乃问："贵戚何姓？"生不能答。媪笑曰："奇哉。姓名尚自不知，何亲可探？我视郎君，亦书痴耳。不如从我来，啖以粗粝，家有短榻可卧，待明朝归，询知姓氏，再来探访，不晚也。"生方腹馁思啖，又从此渐近丽人，大喜。从媪入，见门内白石砌路，夹道红花，片片堕阶上；曲折而西，又启一关，豆棚架满庭中。肃客入舍，粉壁光明如镜，窗外海棠枝朵，探入室内，裀藉几榻，罔不洁泽。甫坐，即有人自窗外隐约相窥。媪唤："小荣，可速作黍。"外有婢子噭声而应。坐次，具展宗阀。媪曰："郎君外祖，莫姓吴否？"曰："然。"媪惊曰："是吾甥也！尊堂，我妹子。年来以家窭贫，又无三尺男，遂至音问梗塞。甥长成如许，尚不相识。"生曰："此来即为姨也，匆遽遂忘姓氏。"媪曰："老身秦姓，并无诞育；弱息仅存，亦为庶产。渠母改醮，遗我鞠养。颇亦不钝，但少教训，嬉不知愁。少顷，使来拜识。"
 
 > 未几，婢子具饭，雏尾盈握。媪劝餐已，婢来敛具。媪曰："唤宁姑来。"婢应去。良久，闻户外隐有笑声。媪又唤曰："婴宁，汝姨兄在此。"户外嗤嗤笑不已。婢推之以入，犹掩其口，笑不可遏。媪嗔目曰："有客在，咤咤叱叱，是何景象？"女忍笑而立，生揖之。媪曰："此王郎，汝姨子。一家尚不相识，可笑人也。"生问："妹子年几何矣？"媪未能解。生又言之。女复笑，不可仰视。媪谓生曰："我言少教诲，此可见也。年已十六，呆痴裁如婴儿。"生曰："小于甥一岁。"曰："阿甥已十七矣，得非庚午属马者耶？"生首应之。又问："甥妇阿谁？"答云："无之。"曰："如甥才貌，何十七岁犹未聘耶？婴宁亦无姑家，极相匹敌，惜有内亲之嫌。"生无语，目注婴宁，不遑他瞬。婢向女小语云："目灼灼，贼腔未改。"女又大笑，顾婢曰："视碧桃开未？"遽起，以袖掩口，细碎莲步而出。至门外，笑声始纵。媪亦起，唤婢幞被，为生安置。曰："阿甥来不易，宜留三五日，迟迟送汝归。如嫌幽闷，舍后有小园，可供消遣，有书可读。"次日，至舍后，果有园半亩，细草铺毡，杨花糁径；有草舍三楹，花木四合其所。穿花小步，闻树头苏苏有声，仰视，则婴宁在上。见生，狂笑欲堕。生曰："勿尔，堕矣。"女且下且笑，不能自止。方将及地，失手而堕，笑乃止。生扶之，阴捘其腕。女笑又作，倚树不能行，良久乃罢。生俟其笑歇，乃出袖中花示之。女接之曰："枯矣。何留之？"曰："此上元妹子所遗，故存之。"问："存之何意？"曰："以示相爱不忘也。自上元相遇，凝思成疾，自分化为异物；不图得见颜色，幸垂怜悯。"女曰："此大细事，至戚何所靳惜？待兄行时，园中花，当唤老奴来，折一巨捆负送之。"生曰："妹子痴耶？"女曰："何便是痴？"生曰："我非爱花，爱拈花之人耳。"女曰："葭莩之情，爱何待言。"生曰："我所谓爱，非瓜葛之爱，乃夫妻之爱。"女曰："有以异乎？"曰："夜共枕席耳。"女俯思良久，曰："我不惯与生人睡。"语未已，婢潜至，生惶恐遁去。少时，会母所。母问何往，女答以园中共话。媪曰："饭熟已久，有何长言，周遮乃耳。"女曰："大哥欲我共寝。"言未已，生大窘，急目瞪之，女微笑而止。幸媪不闻，犹絮絮究诘。生急以他词掩之，因小语责女。女曰："适此语不应说耶？"生曰："此背人语。"女曰："背他人，岂得背老母。且寝处亦常事，何讳之？"生恨其痴，无术可以悟之。食方竟，家中人捉双卫来寻生。
 
@@ -357,39 +331,11 @@ Pu Songling closes with his usual *"the Historian of the Strange remarks"* coda,
 
 > 异史氏曰：观其孜孜憨笑，似全无心肝者。而墙下恶作剧，其黠孰甚焉。至凄恋鬼母，反笑为哭，我婴宁殆隐于笑者矣。窃闻山中有草，名"笑矣乎"，嗅之则笑不可止。房中植此一种，则合欢忘忧，并无颜色矣。若解语花，正嫌其作态耳。
 
-*Source: 《聊斋志异·卷二·婴宁》— 清·蒲松龄. Public domain. [古文岛 m.gushiwen.cn](https://m.gushiwen.cn/shiwenv_354185b02278.aspx).*
+*Chinese text from [Pu Songling, “Yingning,” Guwendao](https://m.gushiwen.cn/shiwenv_354185b02278.aspx). Compare [Liaozhai zhiyi, volume II](https://zh.wikisource.org/wiki/聊齋志異/第02卷#嬰寧). The English condenses the search for the girl and some of the household scenes. The final commentary belongs to Pu.*
 
 </details>
-
-<details class="historical-context">
-<summary>🏛️ Historical Context · 历史背景</summary>
-
-**Pu Songling (蒲松龄, 1640–1715)** was a Shandong scholar who failed the provincial-level civil-service examination over and over again. He kept failing until he was seventy-one and finally got a consolation pass. In the meantime he made a living as a private tutor for a wealthy family in his hometown, and he spent forty years collecting and rewriting strange stories from anyone who would tell them to him — peasants, traveling merchants, retired officials, his own neighbors. The result was *Liaozhai Zhiyi* (聊斋志异, *Strange Tales from a Chinese Studio*), 494 tales in twelve volumes, finished around 1679 but not printed in his lifetime. He gave manuscripts to friends and let them circulate.
-
-*Yingning* is one of the most famous tales in the collection. Modern Chinese critics have generally read it two ways: as a celebration of a wild, "natural" femininity untamed by Confucian ritual, and as a quiet tragedy about that same femininity being killed off the moment it brushes against the adult world. Both readings are present in the text. Pu Songling himself, in the *Historian of the Strange* coda, calls Yingning a girl *"who hid herself inside laughter"* (殆隐于笑者矣) — which suggests he didn't think the laughter was simple either.
-
-**The setting:** Shandong, late seventeenth century. The story is set near "Luodian Village in Ju County" (莒之罗店) — a real place near Pu Songling's home, which is part of why the geography of "thirty *li* southwest into the mountains" feels so specific. The supernatural geography (fox spirits in a hidden valley, ghost mothers raising fox daughters) is laid over a recognizable Qing village landscape.
-
-**On fox spirits and ghosts:** In late imperial Chinese folk belief, foxes that lived long enough — five hundred years, a thousand — could cultivate their *qi* into human form, become beautiful young women or scholars, and walk into human communities. Some sought sex with men to advance their cultivation (vampire-style); some genuinely wanted ordinary human lives and married into families. Pu Songling's fox girls span the whole range — from murderous succubi to homemakers. Yingning is at the homemaker end. Her "fox" qualities show up only twice in the story: in the fact that her foster mother's body did not decompose (the bodies of those kept by spirits often don't), and in the scorpion at the foot of the wall (a defensive trap the fox-girl seems to set without quite realizing it).
-
-**On the scorpion scene:** Read as a moral story, this is a sexual predator getting what he deserves. Read as a story about Yingning herself, it is the moment she discovers she has a defense reflex she cannot control — and the cost of discovering it is that her freedom of expression has to die. Within a few sentences of the scorpion's death, her laughter dies too. The two events are causally linked in the text. The neighbor's son's death is, in Pu Songling's structure, the end of the comedy half of the tale; everything after it is elegy.
-
-</details>
-
-## Translator's Note
-
-This tale from Pu Songling's *Strange Tales from a Chinese Studio* has always struck me for its emotional complexity and quiet menace. Pu Songling gives his foxes and ghosts more humanity than the humans in his stories, and the irony is never lost on him.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Fox Bride and the Stolen Cup: A Qing Dynasty Ghost Story](/posts/the-fox-bride-and-the-stolen-cup) — another tale of a fox who out-humans the humans
-- [The Fox Widow Who Raised Her In-Laws: A Qing Dynasty Ghost Story](/posts/the-fox-wife-who-raised-her-in-laws) — a shapeshifter story where the transformation is emotional, not physical
-- [The Fox Wife Whose Pranks Cured a Fool: A Qing Dynasty Story of Xiao Cui and Wang Yuanfeng](/posts/the-fox-wife-whose-pranks-cured-a-fool) — where the fox spirit is the most honest character in the room
-- [The Fisherman Who Drank with a Drowning Ghost: A Qing Dynasty Ghost Story](/posts/the-fisherman-who-drank-with-a-ghost) — a love story in which the grave is a threshold, not a wall
-- [The Skull That Blew Cold Air Through the Mat: A Qing Dynasty Ghost Story](/posts/the-skull-that-blew-cold-air-through-the-mat) — an encounter that blurs the line between haunting and hospitality
+- [The Fox Bride and the Stolen Cup](/posts/the-fox-bride-and-the-stolen-cup) — At another fox wedding, a missing cup gives a guest something to show for a very strange night.
+- [Ren Shi Zhuan](/posts/the-fox-woman-who-kept-her-vow) — A fox woman in Tang Chang’an tells her lover what she is early on. Compare what the two women decide to disclose and when.

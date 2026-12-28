@@ -147,10 +147,6 @@ The tale survives in modern Chinese partly because of the line attributed to Shi
 
 ---
 
-*Next tale: **The Drowned Monk Whose Fists Were Empty** — a Southern Song forensic case where Song Ci reads a murder off the inside of a dead man's hands.* → [Coming soon]
-
----
-
 [^gui-pronoun]: The word the ghost uses — *guǐ* (鬼) — is the standard Chinese term for a returning dead, a spirit not yet reborn. In the Six Dynasties period when Gan Bao was compiling these stories, the *guǐ* was understood not as a horror-movie monster but as a kind of social category — a recently dead person who had not yet adjusted to incorporeality and who could be encountered, conversed with, and even cheated on a country road, much as a living traveler might be.
 
 [^wanshi]: **Wancheng** (宛城) was the administrative seat of Nanyang commandery in the Han dynasty, in modern southern Henan province. Its market was one of the larger ones in the southern Yellow River basin and would, in the late Han period, have been busy from before dawn — explaining both the early-morning timing of the climax and the fact that a buyer for an unmarked sheep was available without questions.
@@ -190,14 +186,6 @@ The tale survives in modern Chinese partly because of the line attributed to Shi
 **Connection to other Cathay Tales.** This is the first *Soushen Ji* tale on Cathay Tales in which the protagonist is a young commoner with no special standing — most of the *Soushen Ji* tales the site has translated so far have involved emperors ([the Son Who Cut Off His Own Head](../posts/the-son-who-cut-off-his-own-head-for-revenge)), kings ([the Couple Who Became Mandarin Ducks](../posts/the-couple-who-became-mandarin-ducks)), or filial daughters of officials ([the Girl Who Volunteered to Feed the Mountain Serpent](../posts/the-girl-who-volunteered-to-feed-the-mountain-serpent), [the Husband Who Broke the Three-Year Promise](../posts/the-husband-who-broke-the-three-year-promise)). Song Dingbo is none of these things. He is an ordinary young man on a country road. The fact that the *Soushen Ji* preserved his name at all is one of the small wonders of Chinese textual transmission — a Han-era anonymous traveler became, through one short anecdote, one of the most-named ghost-encounter protagonists in classical Chinese literature.
 
 </details>
-
-## Translator's Note
-
-This tale from Gan Bao's *In Search of the Supernatural* has always struck me for its domestic intimacy and structural unease. The living-married-to-the-dead motif haunts me — the question of consent across the grave, asked without judgment.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

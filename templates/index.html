@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cathay Tales — Classical Chinese Tales in English</title>
-  <meta name="description" content="Cathay Tales is an independent editorial project translating short fiction from classical Chinese — strange tales, forensic case files, mythic epics, gothic horror, and fantasy travelogues — into careful, readable English with cultural notes.">
-  <meta name="keywords" content="Chinese literature, classical Chinese, Chinese ghost story, Chinese folklore, Chinese mythology, Ji Yun, Yuewei Caotang Biji, Fengshen Yanyi, Xiyuan Jilu, Zibuyu, Jinghua Yuan, Sansui Pingyao Zhuan, Buddhism, Taoism, Qing dynasty">
+  <meta name="description" content="Read Chinese tales in English, from Tang fox spirits to Qing ghost stories. Explore eight collections with cultural notes and Chinese source texts.">
+  <meta name="keywords" content="Chinese literature, classical Chinese, Chinese ghost story, Chinese folklore, Chinese mythology, Ji Yun, Yuewei Caotang Biji, Pu Songling, Liaozhai, Xiyuan Jilu, Zibuyu, Jinghua Yuan, Tang chuanqi, Soushen Ji, Sanyan, Buddhism, Taoism, Qing dynasty">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Cathay Tales — Classical Chinese Tales in English">
-  <meta property="og:description" content="Six parallel series, one project: bringing classical Chinese strange tales, forensic case files, mythic epics, gothic horror, and fantasy travelogues to English readers — annotated, alive.">
+  <meta property="og:description" content="Read Chinese tales in English, from Tang fox spirits to Qing ghost stories. Explore eight collections with cultural notes and Chinese source texts.">
   <meta property="og:image" content="https://cathaytales.com/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cathay Tales — Classical Chinese Tales in English">
-  <meta name="twitter:description" content="Six parallel series, one project: classical Chinese tales in English with cultural annotations.">
+  <meta name="twitter:description" content="Read Chinese tales in English, from Tang fox spirits to Qing ghost stories. Explore eight collections with cultural notes and Chinese source texts.">
   <meta name="twitter:image" content="https://cathaytales.com/assets/og-image.png">
 
   <link rel="icon" href="assets/favicon.ico" sizes="any">
@@ -52,53 +52,27 @@
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <h1>Classical Chinese tales — strange, forgotten, alive again in English.</h1>
-      <p class="hero-sub">
-        <strong>Cathay Tales</strong> is an independent editorial project translating short fiction from late imperial China — fox spirits and rural ghosts, forensic case files from the 13th century, mythic wars between gods, gothic horror from a Qing libertine, and a fantasy voyage to thirty impossible kingdoms.
-      </p>
-      <p class="hero-sub">
-        Six parallel series. One project. All from the public domain. All annotated so a reader who has never opened a Chinese book can still feel the story land.
-      </p>
-    </section>
-
-    {{HUB_ENTRIES}}
-
+  <main class="container library">
     {{HOW_TO_READ}}
-
-    <section class="tale-list">
-      <h2>Tales</h2>
-      {{TALE_LIST}}
+    <section class="archive" id="stories" aria-labelledby="archive-title">
+      <div class="shelf-title"><h2 id="archive-title">The story archive</h2><a href="#series-list">Browse by book ↓</a></div>
+      <div class="archive-controls" hidden>
+        <label>Search<input type="search" id="find-tale" placeholder="Story, character or Chinese title" autocomplete="off"></label>
+        <label>Collection<select id="book-filter"><option value="">All collections</option>{{SOURCE_OPTIONS}}</select></label>
+        <label>Reading time<select id="length-filter"><option value="">Any length</option><option value="short">Up to 5 minutes</option><option value="medium">6–12 minutes</option><option value="long">13 minutes or more</option></select></label>
+      </div>
+      <div class="archive-results" hidden><span role="status" id="result-count"></span><button type="button" id="clear-search">Reset filters</button></div>
+      <div class="tale-list" id="catalog">{{TALE_LIST}}</div>
+      <button type="button" id="more-tales" hidden>Show more tales</button>
     </section>
-
-    <section id="about" class="about">
-      <h2>About this project</h2>
-      <p>
-        Most of these books exist in English only as scholarly translations — out of print, behind paywalls, or written for graduate seminars. Meanwhile, English-language readers have an enormous appetite for Chinese ghost stories, wuxia, xianxia, donghua, and folk-horror — but very little of the original source material is easy to find.
-      </p>
-      <p>
-        Cathay Tales is a small attempt to close that gap. One annotated tale at a time, drawn from <strong>six parallel series</strong>:
-      </p>
-      <ul class="series-list">
-        <li><strong>Notes from the Thatched Study</strong> — <em>Yuewei Caotang Biji</em> 阅微草堂笔记 (Ji Yun, c. 1798). A Qing scholar's notebook of foxes, ghosts, and karmic puzzles.</li>
-        <li><strong>Investiture of the Gods</strong> — <em>Fengshen Yanyi</em> 封神演义 (Xu Zhonglin, c. 1605). The mythic war that toppled the Shang dynasty, fought by gods, immortals, and mortals with magic weapons.</li>
-        <li><strong>The Coroner's Notebook</strong> — <em>Xiyuan Jilu</em> 洗冤集录 (Song Ci, 1247). The world's first systematic forensic manual, told as 13th-century true crime.</li>
-        <li><strong>What the Master Would Not Discuss</strong> — <em>Zibuyu</em> 子不语 (Yuan Mei, c. 1788). Gothic horror, gender-bending hauntings, and forbidden tales from a Qing libertine.</li>
-        <li><strong>Flowers in the Mirror</strong> — <em>Jinghua Yuan</em> 镜花缘 (Li Ruzhen, 1827). A Chinese <em>Gulliver's Travels</em> — thirty impossible kingdoms visited by sea, including a Country of Women that ruled men in 1827.</li>
-        <li><strong>Quelling the Demons' Revolt</strong> — <em>Sansui Pingyao Zhuan</em> 三遂平妖传 (Luo Guanzhong, Ming). Dark fantasy: rebel sorcerers, talismanic magic, and a holy woman who summons soldiers from beans.</li>
-      </ul>
-      <p>
-        Source texts are in the public domain. Our translations and annotations are released under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.
-      </p>
-      <p class="about-tag">
-        Story first, scholarship second. We write the way a friend telling you a strange story would — not the way a journal article would.
-      </p>
+    {{HUB_ENTRIES}}
+    <section class="book-index" id="series-list" aria-labelledby="book-heading">
+      <h2 id="book-heading">Browse by book</h2>
+      {{SOURCES}}
     </section>
-
     <section id="subscribe" class="subscribe-section">
       <h2>Subscribe</h2>
-      <p>Several annotated tales per week — fox spirits, forensic case files, demon hunts — free, by email.</p>
+      <p>Get selected stories and reading notes in your inbox. Free to join.</p>
       <!-- Beehiiv inline subscribe form -->
       <div class="beehiiv-embed">
         <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="dae8a031-45de-427a-b97f-90e6b7b2b4b1"></script>
@@ -112,7 +86,7 @@
 
       <div class="tip-jar tip-jar-home">
         <p class="tip-jar-lead">
-          <strong>Or support the translations directly</strong> — every cup of tea funds the next tale.
+          <strong>Support the translations</strong> with a one-time contribution.
         </p>
         <a class="kofi-btn" href="https://ko-fi.com/cathaytales" target="_blank" rel="noopener">
           <span class="kofi-emoji">🍵</span>

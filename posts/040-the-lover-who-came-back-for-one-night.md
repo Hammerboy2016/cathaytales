@@ -209,10 +209,6 @@ Two pieces of jade pass through this story years apart. A ring while she lived. 
 
 ---
 
-*Next tale: To be announced — drawn from one of six classical Chinese collections in rotation.* → Coming next week.
-
----
-
 [^zhanghua]: **Zhang Hua** (张华, 232–300 CE) — a famous polymath of the Western Jin who served as a senior court official and compiled the *Bowuzhi* (博物志, *Records of Things Vast and Various*), a foundational handbook of natural history, geography, and unusual phenomena. To call a Tang scholar "a second Zhang Hua" was the highest possible compliment for breadth of learning combined with skill in identifying unusual antiquities — exactly the skill that becomes important at the end of this tale, when Li Zhangwu must carry an object that no human jade-carver can recognize.
 
 [^huazhou]: **Huazhou** (华州) — a regional administrative seat about 130 km east of Chang'an, in what is now Hua County, Shaanxi province. The road from Chang'an to Huazhou ran through some of the most heavily-traveled territory of the Tang empire; an educated man visiting friends there was traveling no further than a senior administrator would commute today.
@@ -274,14 +270,6 @@ A small but exquisite detail in the original: there are two pieces of jade in th
 The last line of the tale, as preserved in the *Taiping Guangji*, reads: *"Zhangwu later traveled often to Huazhou and never stopped visiting Yang Liu-niang"* (章武后往来华州，访遗杨六娘，至今不绝) — a quiet, flat statement of ordinary continuity after so much extraordinary loss. He could not visit Wang-shi again. The road he could keep walking was the one to the woman who had carried Wang-shi's last words for him. The grief stayed where the love had been; the friendship took the shape it could.
 
 </details>
-
-## Translator's Note
-
-This tale from the Tang dynasty *chuanqi* tradition has always struck me for its tenderness and refusal to sentimentalize. Tang dynasty prose has a cinematic economy that modern short fiction still envies — every clause carries weight.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

@@ -119,10 +119,6 @@ That part is not in the moral. But it is in the story.
 
 ---
 
-*Next tale: A new translation. Coming soon to Cathay Tales.*
-
----
-
 [^han-dating]: The Han dynasty (汉, 202 BCE – 220 CE) is the longest-running dynastic frame in early imperial China. *Soushen Ji* — written about a hundred years after the dynasty ended — uses "during the Han" the way modern English fiction uses "in the nineteenth century": a broad temporal mood, not a precise date.
 
 [^shijing]: The **Book of Songs** (《诗经》, *Shī Jīng*) is the oldest surviving anthology of Chinese poetry, compiled c. 600 BCE. About a third of its three hundred and five poems are about courtship, longing, and marriage — including some of the most physical and direct love poetry in the classical canon. For a forty-year-old unmarried scholar in the Han dynasty, this would have been the only love life on offer.
@@ -158,14 +154,6 @@ What makes the Chinese version distinctive is that the wife is not divine, not a
 **Why the husband's failure is structural, not moral.** Later Chinese commentators sometimes read the story as a parable about scholarly impatience or marital trust. The text itself does not moralize. The wife's last line — *why could you not endure one more year* — is a pure statement of timing, not of character. The story belongs to a strain of *Soushen Ji* tales in which the supernatural operates by clock and calendar: there is a process, the process has a duration, the duration is non-negotiable, and the human in the story fails not because he is bad but because he is *human*. Patience, in this literature, is the rarest virtue, and the one most often missing.
 
 </details>
-
-## Translator's Note
-
-This tale from Gan Bao's *In Search of the Supernatural* has always struck me for its tenderness and refusal to sentimentalize. The living-married-to-the-dead motif haunts me — the question of consent across the grave, asked without judgment.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

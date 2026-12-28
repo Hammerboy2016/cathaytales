@@ -105,10 +105,6 @@ I think that's why this story sticks with me. Other Qing ghost tales scare you. 
 
 ---
 
-*Next tale: **The Killer Who Walked Into His Own Execution** — a Tang-dynasty bravo lets the wrong man take the blame, then changes his mind on the way to the scaffold.* → [Coming soon]
-
----
-
 [^xiucai]: 秀才 (*xiùcái*) was the entry-level degree of the imperial civil service examination system. Holders had passed the prefectural exam and were entitled to wear the scholar's cap, to be exempted from corporal punishment in court, and to attempt the next exam upward. Calling oneself a *xiucai* was a respectable mid-tier identification — neither a peasant nor an official, but a member of the literate gentry.
 
 [^fangjin]: 方巾 (*fāngjīn*, "square cap") was the soft black cap worn by Ming-Qing civil licentiates as a marker of their degree. Paired with vermilion shoes (朱履), it formed the recognizable street uniform of a scholar without office.
@@ -138,14 +134,6 @@ I think that's why this story sticks with me. Other Qing ghost tales scare you. 
 **About the fox bureaucracy.** Yuan Mei's universe is populated by spirits that participate in their own civil administration. Foxes are not merely shapeshifters but a *guild* with its own examination system, ranks, licensing, and demotion procedures. The Lady of Mount Tai, in her capacity as administrator of fox licensure, mirrors the imperial Ministry of Rites in administering the human civil exams. This is not a parody. Yuan Mei takes the parallel seriously as a literary device: the supernatural world has the same shape as the human world because both are produced by the same cosmic order. A fox who has passed the exam is, by definition, a member of the gentry — and is entitled to be addressed accordingly.
 
 </details>
-
-## Translator's Note
-
-This tale from Yuan Mei's *What the Master Would Not Discuss* has always struck me for its wit and philosophical depth. Yuan Mei writes the grotesque not as horror, but as dark comedy — the laugh catches in your throat.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

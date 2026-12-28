@@ -126,10 +126,6 @@ Yuan Mei does not editorialize. He gives us the joke and walks away. But the jok
 
 ---
 
-*Next tale: To be announced — drawn from one of six classical Chinese collections in rotation.* → Coming next week.
-
----
-
 [^yijing]: **Yìjīng** (易经, *the Book of Changes*) — one of the oldest texts in the Chinese canon, dated to roughly the early Zhou dynasty (c. 1000 BCE), used both as a divination manual and as a foundational philosophical work on the patterns of change. By the late Ming and Qing, it was widely believed among Confucian scholars to have apotropaic power against malevolent spirits — simply having a copy nearby, or reading it aloud, was thought to drive ghosts away. This belief is central to several stories in *Zibuyu* (see also Tale 22, *The Three Tricks Every Ghost Has*, where the Yijing also fails to do its job).
 
 <details class="original-text">
@@ -179,14 +175,6 @@ A small detail that would have hit Yuan Mei's audience harder than it hits moder
 A seventy-year-old man, sleeping in his own coffin, tucking a *yān dài* into his sleeve before bed, lighting it at midnight from a candle a guest had left burning — that whole image is, in 1780-something, both deeply traditional and absolutely up-to-date.
 
 </details>
-
-## Translator's Note
-
-This tale from Yuan Mei's *What the Master Would Not Discuss* has always struck me for its domestic intimacy and structural unease. Yuan Mei writes the grotesque not as horror, but as dark comedy — the laugh catches in your throat.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

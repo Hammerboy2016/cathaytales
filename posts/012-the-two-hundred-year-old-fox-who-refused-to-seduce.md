@@ -39,7 +39,7 @@ One afternoon, he saw her — seated alone on the raised earthen ridge between t
 
 She turned to him before he could speak. Her face was severe.
 
-"I have been refining my breath and cultivating my form for over two hundred years," she said. "I have sworn never to seduce a man. Do not entertain such thoughts with me."
+"I have been refining my breath and cultivating my form[^fuqi] for over two hundred years," she said. "I have sworn never to seduce a man. Do not entertain such thoughts with me."
 
 Shao stopped. She was not finished.
 
@@ -49,7 +49,7 @@ She raised her sleeve and swept it through the air.
 
 A cold wind rose. Dust whirled up and stung his eyes. When he could see again, she was gone.
 
-When this story reached the ears of Ji Yun's father, **Yao'an Gong** (姚安公, Ji Yun's father, a retired magistrate of Yao'an in Yunnan province), he heard it through and gave his verdict in a single line.
+When this story reached the ears of Ji Yun's father, **Yao'an Gong**[^yaoangong] (姚安公, Ji Yun's father, a retired magistrate of Yao'an in Yunnan province), he heard it through and gave his verdict in a single line.
 
 "A fox capable of speaking those words," he said, "is certainly destined to ascend to heaven."
 
@@ -70,8 +70,6 @@ I had to look up what "refining breath and cultivating form" (服气炼形) actu
 What I keep coming back to is Yao'an Gong's verdict at the end. Ji Yun's father doesn't say "a virtuous fox." He says: *destined to ascend to heaven*. That's a technical claim. In the cosmology of these stories, foxes who cultivate properly can transcend their animal form and become celestial immortals. Most never make it. This one will.
 
 The unsaid implication is harder. The young man, Shao, walks home eyes full of dust, having been spared. What he does next is not recorded. Ji Yun seems uninterested in him. The story belongs to the fox.
-
-*Next tale: **Soushen Ji** — In Search of the Supernatural, the earliest Chinese ghost-story collection. A drowned woman speaks from the wrong body.* → [Coming soon]
 
 ---
 
@@ -106,14 +104,6 @@ Where Pu Songling's foxes are mostly enchanting women navigating love affairs wi
 Shuzhou (束州) is an old place name — by Ji Yun's time the settlement was long absorbed into Hejian Prefecture, Hebei. Huai Town (淮镇) is in the same area. Both places appear repeatedly in *Notes from the Thatched Study* as sites of supernatural encounter, often connected to ancient graves and tomb mounds left over from the Han or Six Dynasties periods.
 
 </details>
-
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its emotional complexity and quiet menace. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

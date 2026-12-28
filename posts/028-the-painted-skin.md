@@ -238,10 +238,6 @@ There's one detail in the original I didn't want to flatten in translation. When
 
 ---
 
-*Next tale: A Qing dynasty fox spirit terrorized a magistrate's household — until an illiterate servant woman walked in. The fox was on the next coach out.* → [Coming soon]
-
----
-
 [^taiyuan]: Taiyuan (太原) — the capital of Shanxi province in north China, an old garrison and trading town that had been a regional seat since the Tang. In Pu Songling's setting it stands in as a generic northern city: respectable, large enough to have neighborhoods of literati with private studies, small enough that an unfamiliar new servant attracts notice.
 
 [^chen-shi]: Chen (陈氏) — the wife is named only by her surname plus *shi* (氏), the standard Qing-era convention for referring to a married woman by her father's clan name. She has no personal name in the original; she is "the wife of the Wang family, born a Chen." This is part of the story's irony: the unnamed wife is the one who actually does the moral work.
@@ -301,14 +297,6 @@ In *Painted Skin*, the moral is sharper than in most of his stories. Pu Songling
 By Western conventions *Painted Skin* sits between two genres: the supernatural horror tale (a demon kills the protagonist) and the marriage morality tale (a husband cheats and his wife pays). Pu Songling himself didn't see those as separate genres. For him a *ghost story* was always also a story about how people treated each other. We've kept the SEO subtitle "A Qing Dynasty Ghost Story" because that's the genre Western readers will be looking for; the moral story underneath is what the translator's reflection is for.
 
 </details>
-
-## Translator's Note
-
-This tale from Pu Songling's *Strange Tales from a Chinese Studio* has always struck me for its domestic intimacy and structural unease. Pu Songling gives his foxes and ghosts more humanity than the humans in his stories, and the irony is never lost on him.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

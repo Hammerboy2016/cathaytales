@@ -3,22 +3,22 @@ title: "The Spendthrift Who Almost Became an Immortal: A Tang Dynasty Story of D
 slug: "the-spendthrift-who-almost-became-an-immortal"
 date: "2026-07-10"
 series: "chuanqi"
-volume: "Xuanguai Lu (玄怪录) — Records of the Mysterious and Strange"
+volume: "Taiping Guangji (太平广记) — Volume 16, citing Xu Xuanguai Lu"
 tale_number: 67
 title_zh: "杜子春"
 hub: "Taoist Marvels"
 noindex: true
 dynasty: "Tang"
-tags: ["Chinese ghost story", "Tang dynasty", "chuanqi", "Niu Sengru", "Du Zichun", "Xuanguai Lu", "Taoist alchemy", "immortality test", "classical Chinese tale", "translated", "karma", "silence", "motherhood", "detachment"]
+tags: ["Chinese ghost story", "Tang dynasty", "chuanqi", "Du Zichun", "Xu Xuanguai Lu", "Taoist alchemy", "immortality test", "classical Chinese tale", "karma", "silence", "motherhood", "detachment"]
 excerpt: "A young man of good family drank his inheritance to nothing and stood one winter afternoon at the east gate of Chang'an, cursing the sky. A stranger in white listened, then handed him three million cash and walked away. Two years later, the money was gone. The stranger came back. He handed him ten million more. Two years later, that was gone too. The third time, the young man understood there was a test being run on him — but not what the test was."
-seo_description: "A Tang dynasty story from Niu Sengru's Xuanguai Lu, translated: a Chang'an wastrel is given three fortunes by a mysterious alchemist, then taken to Mount Yuntai for a night of illusions he must endure in silence. He fails at the one thing no Daoist test could have prepared him for."
+seo_description: "A retelling of Du Zichun, the Tang story of a man who must keep silent for one night to become an immortal."
 ---
 
 # The Spendthrift Who Almost Became an Immortal / 杜子春
 
-### *A translation of Niu Sengru's tale of a young man who conquered fear, pain, and death — and lost to a single cry for a child*
+### *A retelling of the Tang tale of a young man who conquered fear, pain, and death — and lost to a single cry for a child*
 
-*From **Xuanguai Lu** (玄怪録 · Records of the Mysterious and Strange), a Tang collection of the marvellous — By Niu Sengru (牛僧孺, 780–848) · Translated and annotated by Cathay Tales*
+*This version expands the scenes and dialogue. For our other reading, with the Chinese text, see [The Silence That Was Worth Three Fortunes](/posts/the-silence-that-was-worth-three-fortunes).*
 
 ---
 
@@ -208,7 +208,7 @@ He lived, the manuscript says, a long life afterward. He never again spent money
 
 ## Translator's Note
 
-The tale of Du Zichun is one of the most famous of the Tang chuanqi — the short "marvellous accounts" that Chinese scholars wrote for one another in the ninth century as a kind of parallel to the Tang poem. It survives in the *Xuanguai Lu* (玄怪录), a collection attributed to the statesman-poet Niu Sengru, and it has been retold in China more or less continuously for eleven hundred years. Akutagawa Ryūnosuke rewrote it in 1920 as a moral fable for Japanese schoolchildren, softening the ending; the Chinese original does not soften. In the original the child dies. In the original the elixir fails. In the original the alchemist walks away.
+[Volume 16 of the Taiping Guangji](https://zh.wikisource.org/wiki/太平廣記/卷第016) preserves the story of Du Zichun and credits the collection *Xu Xuanguai Lu* (續玄怪錄). In that telling, too, the child dies and the elixir fails.
 
 What the Tang reader would have recognised, and the modern reader sometimes misses, is that the story is not really about immortality. It is about which of the human bonds is hardest to sever.
 
@@ -232,7 +232,7 @@ For most of us, it would be exactly the one Du Zichun used.
 
 ---
 
-*If this piece moved you, the archive is [here](https://cathaytales.com/). Cathay Tales is a one-person editorial project translating short fiction from late imperial China — fox spirits, forensic case files, Tang alchemy, and gothic horror from a Qing libertine, all public domain, all annotated so a reader who has never opened a Chinese book can still feel the story land. If you would like to see the project keep going, the ["buy me a tea" link is at the foot of the page](https://cathaytales.com/support). The tea helps. The reading helps more.*
+*If this piece moved you, the archive is [here](https://cathaytales.com/). Cathay Tales is a one-person editorial project translating short fiction from late imperial China — fox spirits, forensic case files, Tang alchemy, and gothic horror from a Qing libertine, all public domain, all annotated so a reader who has never opened a Chinese book can still feel the story land. If you would like to see the project keep going, [you can support the project on Ko-fi](https://ko-fi.com/cathaytales). The tea helps. The reading helps more.*
 
 ## Translator's Note
 

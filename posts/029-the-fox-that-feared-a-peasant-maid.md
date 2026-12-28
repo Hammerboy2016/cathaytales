@@ -121,10 +121,6 @@ Two Qing dynasty writers, from different decades, looking at the same gap and re
 
 ---
 
-*Next tale: A Qing dynasty murder case that hinged on a single fly that wouldn't leave the corpse alone.* → [Coming soon]
-
----
-
 [^cangzhou]: Cangzhou (沧州) — a prefectural seat on the North China plain in modern Hebei, southeast of Beijing. In Ji Yun's time it was a working market town along the Grand Canal, known for ironwork, salt, and a famous regional martial-arts tradition. Ji Yun's own home county, Xianxian (献县), was in the same prefecture, which is why so many of the *Notes from the Thatched Study* are set in Cangzhou — these were stories he was hearing from his neighbors.
 
 [^xiaolian]: *xiàolián* (孝廉) — literally "filial and incorruptible," an old Han dynasty term that survived into the Qing as a polite reference to a *juren* (举人), the second of the three classical civil service degrees. A *juren* had passed the provincial examinations and was in principle eligible to hold an office, but in practice many never advanced further. To call Liu Shiyu a *xiaolian* is to say he is a respectable man with credentials, a regional notable, but not a metropolitan official.
@@ -166,14 +162,6 @@ The premise that a fox spirit would respect a *real* filial daughter-in-law was 
 This is one of the very early stories in *Luanyang Xiaoxia Lu I*, the opening volume of the entire *Yuewei Caotang Biji*. Ji Yun chose it as one of the first anecdotes the reader would encounter. That placement matters. Read in order, the volume opens with the famous *Pig and the Old Man* tale (about karmic debt), then moves to this one (about official hypocrisy), then to the *Old Pedant Met His Dead Friend* tale (about scholars whose books are smoke). All three are quietly making the same argument: the official world is not the moral world. The fox knows it. So does the dead friend. So, almost certainly, did Ji Yun.
 
 </details>
-
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its domestic intimacy and structural unease. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

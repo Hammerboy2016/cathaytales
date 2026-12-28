@@ -230,5 +230,3 @@ The ring Yingying sent back — the jade ring, the circle with no end — appear
 **On the text's transmission.** *Yingying Zhuan* survives in several versions. The version translated here follows the text as preserved in the *Taiping Guangji* (太平广记 — "Extensive Records of the Taiping Era"), a Song dynasty anthology compiled around 978, which is considered the most reliable of the surviving versions. The original text is approximately 3,200 characters. I have translated the full text, preserving the narrator's structure and voice, with annotations where the original is ambiguous or where context requires it.
 
 ---
-
-*Next week: the Yuan dynasty play that gave this story a happy ending — Wang Shifu's Romance of the Western Chamber, in which Hongniang finally gets the last word.*

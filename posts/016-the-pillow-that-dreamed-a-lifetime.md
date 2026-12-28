@@ -30,7 +30,7 @@ seo_description: "A Tang dynasty tale by Shen Jiji, translated: a poor scholar b
 
 ## The Story
 
-In the seventh year of the Kaiyuan reign — the year 719 — a Daoist named Lord Lü (a wandering immortal who, by the time of this tale, was already said to possess the arts of the gods) was traveling the road to Handan (an ancient city on the great north road, in what is now Hebei province). He stopped at a wayside inn. He took off his hat, loosened his belt, leaned back on his bundle, and sat.
+In the seventh year of the Kaiyuan reign — the year 719 — a Daoist named Lord Lü (a wandering immortal who, by the time of this tale, was already said to possess the arts of the gods) was traveling the road to Handan[^handan] (an ancient city on the great north road, in what is now Hebei province). He stopped at a wayside inn. He took off his hat, loosened his belt, leaned back on his bundle, and sat.
 
 Soon a young traveler appeared — Lu Sheng (a penniless out-of-luck scholar from Shandong, surname Lu, riding the kind of horse a struggling farm man rides). He was wearing a short brown coat of coarse cloth and riding a young dark horse, on his way out to his field. He stopped at the inn too, sat down on the same mat as the old man, and they talked and laughed pleasantly.
 
@@ -58,7 +58,7 @@ Lu Sheng lowered his head onto it. He saw the opening at the end grow wider, and
 
 ---
 
-A few months later he married a daughter of the Cui clan of Qinghe (one of the very greatest aristocratic clans of Tang China — marriage into the Cui clan was, in this period, the kind of dynastic match an entire scholar-family would scheme for over generations). Her beauty was extraordinary. His prospects rose. He grew elegant in dress and bearing.
+A few months later he married a daughter of the Cui clan of Qinghe[^cui] (one of the very greatest aristocratic clans of Tang China — marriage into the Cui clan was, in this period, the kind of dynastic match an entire scholar-family would scheme for over generations). Her beauty was extraordinary. His prospects rose. He grew elegant in dress and bearing.
 
 The next year he passed the *jinshi* (the highest level of the imperial examinations — passing it placed a man among the top scholars of his generation, eligible for the most senior posts). He was appointed to the Secretariat-Chancellery library, then took the imperial selection examination and was made magistrate of Weinan, then rapidly promoted to Investigating Censor, then to Court Diarist with the right to draft imperial edicts.
 
@@ -130,10 +130,6 @@ I notice the story doesn't tell us what Lu Sheng does after he walks away. It do
 
 ---
 
-*Next tale: To be selected from this week's queue. Friday brings a Liaozhai pairing with a Sanyan vernacular story.* → [Coming soon]
-
----
-
 [^cui]: **The Cui clan of Qinghe (清河崔氏)** — During the Tang, marriage among the Five Surnames and Seven Great Clans (五姓七望) was so prestigious that emperors themselves complained their imperial daughters could not get into them. The Cui of Qinghe were near the top. Lu Sheng marrying a Cui daughter in his dream is the Tang equivalent of "married into the royal family on his first year out of business school."
 [^handan]: **Handan and the millet dream** — The phrase *huángliáng yī mèng* (黄粱一梦), "a yellow millet dream," became the standard Chinese idiom for the entire span of human ambition viewed from the outside — and it comes directly from this story. To this day in the actual town of Handan in Hebei, there is a "Lord Lü Temple" and a "Yellow Millet Inn" built up around the legend.
 
@@ -172,14 +168,6 @@ I notice the story doesn't tell us what Lu Sheng does after he walks away. It do
 **The afterlife of the story.** *The Record of the Pillow* spawned the idiom *huángliáng yī mèng* (黄粱一梦), "a yellow millet dream," still in everyday use in modern Chinese to mean "an entire life of ambition, seen in retrospect to be insubstantial." It was rewritten into the Ming-dynasty playwright Tang Xianzu's drama *The Record of Handan* (邯郸记), one of his "Four Dreams of Linchuan" (临川四梦). It is also one of the most-cited sources of the *Strange Tales* tradition that we translate under the *Cathay Tales* banner — *Liaozhai* and *Zibuyu* both echo the pillow-into-other-life motif more than a thousand years later.
 
 </details>
-
-## Translator's Note
-
-This tale from the Tang dynasty *chuanqi* tradition has always struck me for its wit and philosophical depth. Tang dynasty prose has a cinematic economy that modern short fiction still envies — every clause carries weight.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

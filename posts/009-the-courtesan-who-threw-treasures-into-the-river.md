@@ -18,7 +18,7 @@ seo_description: "A Ming dynasty courtesan drowns a fortune in the Yangtze to pu
 
 ### *A Ming Dynasty Love Tragedy from the Sanyan Collection*
 
-*From **Sanyan** — Stories to Caution the World (警世通言), Volume 32 · Based on Song Maocheng's classical-Chinese* The Faithless Lover *(负情侬传, c. 1620)*
+*From **Sanyan** — Stories to Caution the World (警世通言), Volume 32 · Based on Song Maocheng's classical-Chinese* The Faithless Lover *(负情侬传, c. 1620)*[^source-text]
 
 *Compiled by Feng Menglong (冯梦龙, 1574–1646) · Translated and annotated by Cathay Tales*
 
@@ -44,13 +44,13 @@ She set the figure expecting Li Jia to fail. He almost did. He spent a week begg
 
 Shiniang took a small parcel out from the lining of her quilt. It contained one hundred and fifty taels in fragmented silver — money she had been saving, coin by coin, for years, hidden in the cotton stuffing where the madam would never look. "Take this to your friends," she told him. "Tell them I am the one putting up half. Ask them only to match what I have already raised."
 
-He went out the next morning with the silver and the story, and this time something turned. A single friend — Liu Yuchun (柳遇春, *a fellow tribute student who had refused him three times before*) — heard the part about Shiniang's hidden quilt, sat very still for a long moment, and counted out one hundred and fifty taels of his own. "This is for *her*," he said, "not for you. Do not lose it."
+He went out the next morning with the silver and the story, and this time something turned. A single friend — Liu Yuchun (柳遇春, *a fellow tribute student who had refused him three times before*)[^tribute-student] — heard the part about Shiniang's hidden quilt, sat very still for a long moment, and counted out one hundred and fifty taels of his own. "This is for *her*," he said, "not for you. Do not lose it."
 
 On the appointed day, Li Jia carried three hundred taels to the brothel. The madam tried, briefly, to back out of the deal. Shiniang sat down beside her and said calmly that if the silver was refused, she would kill herself on the spot, and the madam would lose both the money and the girl. The madam took the silver. Then, with the spite of someone who had just been beaten, she added: "She walks out with nothing. Not one hairpin. Not one piece of cloth that is not on her body."
 
 Shiniang bowed her head and agreed. She walked out of the house she had lived in for ten years in a plain cotton robe and a wooden hairpin.
 
-Her sister courtesans — the women of the same house — were waiting for her in the courtyard. They had been listening through the walls. They wept, one by one embraced her, and one by one pressed their own ornaments into her hands: silver hairpins, jade earrings, embroidered slippers, a winter cloak. Within minutes, Shiniang was dressed as well as she had ever been. Then four of them brought out a sealed travel chest of black-lacquered wood with brass corners — a *miáo jīn wén jù* (描金文具, *a gilt-cornered lady's writing-and-cosmetics chest, the standard luxury luggage of a wealthy Ming bride*) — and pressed it into Li Jia's arms.
+Her sister courtesans — the women of the same house — were waiting for her in the courtyard. They had been listening through the walls. They wept, one by one embraced her, and one by one pressed their own ornaments into her hands: silver hairpins, jade earrings, embroidered slippers, a winter cloak. Within minutes, Shiniang was dressed as well as she had ever been. Then four of them brought out a sealed travel chest[^miao-jin-wen-ju] of black-lacquered wood with brass corners — a *miáo jīn wén jù* (描金文具, *a gilt-cornered lady's writing-and-cosmetics chest, the standard luxury luggage of a wealthy Ming bride*) — and pressed it into Li Jia's arms.
 
 "For the long road south," they said. "Don't open it until you reach his father's gate."
 
@@ -168,13 +168,9 @@ Feng Menglong, writing eighty years after the fact, called the story *a caution 
 
 ---
 
-*Next tale: **The Pearl-Sewn Shirt** — Feng Menglong's other masterpiece, in which a single embroidered shirt unravels three marriages over twenty years.* → [Coming soon]
+[^miao-jin-wen-ju]: **The decorated chest.** The phrase 描金文具 describes a case ornamented with gold. The word *wénjù*, familiar in modern Chinese as “stationery,” refers here to the case and its compartments.
 
----
-
-[^miáo-jīn-wén-jù]: **Miáo jīn wén jù (描金文具):** Literally a "gold-traced writing-and-cosmetics box." In Ming-dynasty luxury furniture, the *wén jù* was a multi-drawer travel chest used by upper-class women as a combined vanity, jewelry box, and document case. The black-lacquer body with gold-traced edges and brass corners was a recognizable status object. A bride's *wén jù* was inspected as part of the dowry negotiation between families — which is exactly the role Shiniang had intended for hers.
-
-[^tribute-student]: **Tribute student (监生, *jiān shēng*):** A status created during the Wanli emergency war funding of 1592, in which the Imperial College in Beijing began admitting sons of wealthy families in exchange for a grain or silver "tribute" to the imperial treasury. *Jiān shēng* status gave the holder access to college lectures and eligibility for the civil service examination without having to pass the lower county-level exams. It was widely understood, by both holders and outsiders, to be a backdoor purchase rather than a meritorious degree. Li Jia and Sun Fu — both of whom appear in the story explicitly as *tài xué* students — were almost certainly both *jiān shēng*. The detail is part of Feng Menglong's quiet social commentary: the men who ruin Du Shiniang are not real scholars. They are rich boys who bought a credential.
+[^tribute-student]: **Imperial College students.** The Chinese term *jiānshēng* (监生) identifies a student of the Imperial College. The detail that Li Jia's place was bought matters here. A place in the college and the means to stay in the capital are two different things.
 
 [^source-text]: **Source-text relationship:** Feng Menglong's vernacular Chinese version in *Jing Shi Tong Yan* (1624) is an expansion of Song Maocheng's earlier classical-Chinese short story *Fùqíng Nóng Zhuàn* (负情侬传, "The Faithless Lover"), composed around 1620 and printed in his *Jiǔ Yuè Jí* (九籥集). Song's version is about 2,200 characters of compressed literary Chinese; Feng's runs to roughly 14,000 characters of fluent vernacular, with extensive added dialogue, scene-setting, and the famous backstory of Liu Yuchun. Both versions are reproduced together in modern critical editions. The Cathay Tales translation above follows Feng's structure but preserves Song's terser dialogue at key emotional moments.
 
@@ -223,14 +219,6 @@ What distinguishes the story from the long Chinese tradition of courtesan-and-sc
 Guazhou (瓜洲) was a major Yangtze crossing town in the Ming and Qing, located on the north bank of the Yangtze opposite Zhenjiang in modern Jiangsu province. It was the last northern stop on the Grand Canal before the river crossing south to Jiangnan, and was famous in poetry as a place of partings, snowfall, and waiting for fair weather. The town was largely destroyed by Yangtze flooding in the late nineteenth century and now exists only as a small district within Yangzhou. Local tourism still markets a "Du Shiniang's Pavilion" on the riverbank — a Qing-dynasty memorial structure, rebuilt several times, that has no documentary connection to the actual events but has been visited as a literary pilgrimage site for more than two hundred years.
 
 </details>
-
-## Translator's Note
-
-This tale from Feng Menglong's vernacular story collection has always struck me for its tenderness and refusal to sentimentalize. Feng Menglong's genius is how ordinary greed becomes mythic — a merchant's mistake elevated to cosmic consequence.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

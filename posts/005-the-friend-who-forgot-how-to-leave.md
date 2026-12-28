@@ -134,10 +134,6 @@ I think this is also Yuan Mei being a little cruel about how grief actually work
 
 ---
 
-*Next tale: **The Curly-Bearded Stranger** — Tang dynasty, a butcher's knife, a woman with a red whisk, and a kingdom on the other side of the sea.*
-
----
-
 [^hunpo]: Old Chinese folk biology held that a living person carried two kinds of soul. The *hún* (魂) was the conscious, ethical, social self — what made you "you." The *pò* (魄) was the animal soul tied to the body, mute and instinctive. At death the *hún* was supposed to drift up and the *pò* down. When something went wrong — unfinished business, sudden death, the *hún* leaving before the *pò* — the body could keep moving on *pò* alone, which is what later traditions called a "stiff corpse" or walking dead.
 
 [^jiangshi]: *Jiāngshī* (僵尸, literally "stiff corpse") — the hopping, green-faced reanimated dead of late Qing folklore and 20th-century Hong Kong horror cinema. Yuan Mei wrote a generation before the *jiāngshī* really took over Chinese ghost stories, and this tale is one of the earliest clear sketches of the type: a body that walks because the right part of its soul is gone, not because the wrong part of its soul came back.
@@ -169,14 +165,6 @@ I think this is also Yuan Mei being a little cruel about how grief actually work
 **Yuan Mei vs. Ji Yun.** Yuan Mei's near-contemporary Ji Yun (compiler of *Notes from the Thatched Study*) wrote ghost stories that almost always end with a moral, often a Confucian one. Yuan Mei deliberately doesn't. *Zi Bu Yu* is, by design, the book Confucius said you shouldn't write. The closing line of "The Nanchang Scholar" — the brief, almost shrugging note about *hun* and *po* — is not a moral. It's a folk-biology footnote, the way a modern writer might tag a horror story with "sleep paralysis is a known phenomenon." Yuan Mei is not telling you what to *do* with the story. He is just telling you the story, and watching to see if it bothers you.
 
 </details>
-
-## Translator's Note
-
-This tale from Yuan Mei's *What the Master Would Not Discuss* has always struck me for its domestic intimacy and structural unease. Yuan Mei writes the grotesque not as horror, but as dark comedy — the laugh catches in your throat.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

@@ -231,8 +231,6 @@ The medicine beast is not in the story by accident.
 
 ## Notes & Further Reading
 
-*Next Flowers in the Mirror stop coming later this rotation: **The Country of Great People** revisited from a different angle, and the further sea-lane countries — including **Shēnmù Guó** (深目国, the Country of Deep Eyes) and **Chángbì Guó** (长臂国, the Country of Long Arms) — that Duo Jiugong hurries past between here and Xuānyuán.*
-
 ---
 
 [^daren-link]: For the immediately preceding stop, see *Cathay Tales*, Tale 056: [The Country Where Your Soul Showed Beneath Your Feet](../posts/the-country-where-your-soul-showed-beneath-your-feet) — Dàrén Guó, the coastal country in which every citizen walks on a small colored cloud whose hue tracks the moral state of his soul.
@@ -298,14 +296,6 @@ The medicine beast is not in the story by accident.
 </details>
 
 <!-- [scheduled:21:23] -->
-
-## Translator's Note
-
-This tale from Li Ruzhen's *Flowers in the Mirror* has always struck me for its wit and philosophical depth. Li Ruzhen builds each impossible country as a mirror for Qing China's own vanity, and the reflection still holds.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

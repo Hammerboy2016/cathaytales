@@ -102,10 +102,6 @@ The image I keep coming back to is the muttered six words. *Surely the ancients 
 
 ---
 
-*Next tale: To be announced — drawn from one of six classical Chinese collections in rotation.* → Coming next week.
-
----
-
 [^houzhai]: **Houzhai-gong** (厚斋公) — Ji Yun's great-great-grandfather, **Ji Tan** (纪坦, courtesy name *Houzhai* 厚斋, meaning "thick-walled" in the studio-name tradition where Confucian scholars often took architectural metaphors as their literary identities). Ji Yun's habit of referring to senior ancestors by studio name rather than personal name is standard practice in Qing literati prose — it preserves filial respect while letting the reader know the source of the anecdote.
 
 [^cangzhou]: **Cangzhou** (沧州) was Ji Yun's home prefecture, on the Grand Canal in what is now southeast Hebei. Many of the stories in *Yuewei* — and especially in the *Luanyang Summer Records* (滦阳消夏录), the first six volumes — are drawn from his own family's network of scholars, retainers, and neighbors there. The reader should imagine the events of this tale as taking place within walking distance of the Ji family compound, and within memory of the people Ji Yun grew up with.
@@ -159,14 +155,6 @@ What makes Ji Yun's framing remarkable is the embedding. He gives us first a gho
 It is also worth noticing that Ji Yun does not let himself off the hook. The ghost at the grave is haunting *his own family's neighborhood*. The man muttering *did the ancients lie to me?* under the pines is someone Ji Yun's own great-great-grandfather had tried to talk out of his obsession, and failed. The story ends not with comfort, but with a faint, persistent echo.
 
 </details>
-
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its moral clarity and narrative restraint. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

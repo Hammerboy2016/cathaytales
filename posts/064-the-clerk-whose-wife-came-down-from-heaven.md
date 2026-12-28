@@ -38,8 +38,6 @@ One more thing before we begin. The theological premise of this story is not tha
 
 ---
 
----
-
 ## The Story
 
 ### The Dream
@@ -263,14 +261,6 @@ She kept coming down. Xian Chao lived into the next dynasty. On the third of the
 </details>
 
 <!-- [scheduled:16:20] -->
-
-## Translator's Note
-
-This tale from Gan Bao's *In Search of the Supernatural* has always struck me for its tenderness and refusal to sentimentalize. The living-married-to-the-dead motif haunts me — the question of consent across the grave, asked without judgment.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

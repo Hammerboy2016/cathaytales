@@ -205,10 +205,6 @@ The ghosts of the Lin'an Qiantang Gate ward were, in their own quiet way, more c
 
 ---
 
-*Next tale: **The Country Where Your Soul Showed Beneath Your Feet** — Tang Ao, Lin Zhiyang, and old Duo Jiugong reach a kingdom where every citizen walks on a small cloud that turns black, gold, or rainbow according to the state of their heart.* → [Coming soon]
-
----
-
 [^daoshi-exorcist]: A *dàoshì* (道士) in the Southern Song urban context was not necessarily a temple-resident priest. The wandering exorcist Daoist — the kind who slept in temple porches, carried a peach-wood sword and a small bundle of yellow-paper charms, and offered to clear hauntings, possessions, and *gu*-poisoning cases for whatever the householder could afford to pay — was a recognized urban occupation in Lin'an and Lin'an's sister cities throughout the Southern Song. The "mangy" or "scabby" Daoist (癞道人) is a particular sub-type in Southern Song popular fiction: ragged, ringworm-scarred, almost always despised by passers-by, and almost always revealed in the course of the story to be a master exorcist whose unkempt appearance is itself a deliberate concealment. The trope recurs across the *huaben* literature and reappears in late Ming and early Qing fiction including the *Liaozhai Zhiyi* of Pu Songling.
 
 [^spirit-officer]: The summoned spirit-officer in the original *huaben* is identified as a member of the **Six Ding and Six Jia** (六丁六甲) — the twelve celestial generals of Daoist liturgy who serve as enforcement agents for higher-rank exorcist rituals. The Six Ding (六丁) are the six female martial-aspect spirit-officers of the celestial bureaucracy; the Six Jia (六甲) are their six male martial-aspect counterparts. They are summoned by name in formal Daoist rituals to perform tasks of capture, transport, and binding. The figure who appears in this story is one of the Six Ding — "Spirit-officer of the Six Ding" is the Daoist's formal address — and her job is to round up the den of ghosts and bring them to the ritual circle for dispersal.
@@ -360,14 +356,6 @@ The ghosts of the Lin'an Qiantang Gate ward were, in their own quiet way, more c
 **Connection to other Cathay Tales sanyan stories.** This is the seventh **Three Words** (三言) tale on Cathay Tales. The earlier six — [the Courtesan Who Threw Treasures into the River](../posts/the-courtesan-who-threw-treasures-into-the-river) (杜十娘 from Volume 32 of *Awaken the World*), [the Jade Guanyin Who Chose to Die](../posts/the-jade-guanyin-who-chose-to-die) (崔待诏 from Volume 8 of *Caution the World*), [the Fifteen Strings of Cash](../posts/the-fifteen-strings-of-cash) (Volume 33 of *Awaken*), [the Old Gardener and the Flower Spirits](../posts/the-old-gardener-and-the-flower-spirits) (灌园叟 from Volume 4 of *Awaken*), [the Tavern Daughter Who Came Back from Her Grave](../posts/the-tavern-daughter-who-came-back-from-her-grave) (周胜仙 from Volume 14 of *Awaken*), and [the Philosopher Who Faked His Death to Test His Wife](../posts/the-philosopher-who-faked-his-death-to-test-his-wife) (庄子鼓盆 from Volume 2 of *Caution*) — have ranged across all three of the *Three Words* volumes. This is the first to draw from a ghost-marriage *huaben* of the Lin'an Southern Song tradition.
 
 </details>
-
-## Translator's Note
-
-This tale from Feng Menglong's vernacular story collection has always struck me for its domestic intimacy and structural unease. Feng Menglong's genius is how ordinary greed becomes mythic — a merchant's mistake elevated to cosmic consequence.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

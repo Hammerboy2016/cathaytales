@@ -92,10 +92,6 @@ He is talking about the beast. He is also talking about everything else.
 
 ---
 
-*Next tale: A ghost mistress who came back every eight days — and the night she finally told her lover why.* → Coming next.
-
----
-
 [^yuqi]: **Yu Qi Rebellion** (于七之乱) — a Han Chinese uprising in eastern Shandong led by **Yu Qi** (于七, 1607–1701, a salt-trader-turned-rebel) against the new Qing dynasty between roughly 1661 and 1662. The rebellion centered on Qixia and the mountains around Mount Kunyu, in the prefecture where Pu Songling himself lived. Manchu Qing forces suppressed it with mass executions of suspected sympathizers across dozens of villages, and the road-side corpse piles described in this story are a documented feature of the aftermath. Pu Songling was twenty-one at the time of the suppression; many of his earliest *Liaozhai* entries draw on what he or his neighbors witnessed.
 
 [^yegou]: **The Wild Dog** (野狗 *yěgǒu*) — literally "wild dog," but the creature Pu Songling describes is not a dog. It has a beast's body, a human head, and walks hunched forward "like an ape." In Qing-era Shandong folklore, *yěgǒu* was the local name for a type of corpse-eating spirit said to appear on battlefields and in plague villages — feeding specifically on the brains of the freshly dead. The creature is sometimes glossed in later commentaries as a kind of *gui* (鬼, "ghost") that has become so attached to carrion that it can no longer leave a battlefield. The single tooth Li Hualong takes home — *cheek-tooth of a beast, placement of a man* — was the standard way villagers in Shandong identified that one had been near.
@@ -150,14 +146,6 @@ The corpse-eating *yěgǒu* (野狗) of Shandong folklore is not the same creatu
 The single curved cheek-tooth Li Hualong takes home is the kind of physical relic that, in Pu Songling's stories, lets the supernatural breach the everyday. He does not tell us what eventually happened to the tooth. He only tells us that no one who saw it could identify the animal it came from.
 
 </details>
-
-## Translator's Note
-
-This tale from Pu Songling's *Strange Tales from a Chinese Studio* has always struck me for its domestic intimacy and structural unease. Pu Songling gives his foxes and ghosts more humanity than the humans in his stories, and the irony is never lost on him.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

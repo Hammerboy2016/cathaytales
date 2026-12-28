@@ -157,10 +157,6 @@ That's the part of Chinese ghost stories that's hardest to translate. Western gh
 
 ---
 
-*Next tale: **The Philosopher Who Faked His Own Death to Test His Wife** — a Ming retelling of Zhuangzi's most uncomfortable parable, in which the test goes exactly as he feared.* → [Coming soon]
-
----
-
 [^sedge]: 长莎 (*cháng shā*) is a tall coarse grass that grows shoulder-high in abandoned ground. Combined with mugwort (蒿艾), it's Pu Songling's standard shorthand for *nobody has cleared this path in years* — a visual signal to a Qing reader that you are about to walk into an event.
 
 [^yuetai]: 月台 (*yuètái*, "moon platform") was an open terrace on the upper floor or front of a hall, designed for viewing the moon and breezes. By Pu's time it was almost a status symbol — only larger compounds had them — which sharpens the contrast: this mansion was once important enough to have one, and is now empty enough that a poor scholar can sleep on it for free.
@@ -200,14 +196,6 @@ That's the part of Chinese ghost stories that's hardest to translate. Western gh
 **About the missing cup.** The closing line — *the foxes can move things across vast distances, but cannot keep them in the end* — is Pu Songling stating a metaphysical rule that runs through much of *Liaozhai*. The supernatural world overlaps with the human world, but is constrained by it. Foxes can borrow; they cannot own. This rule is what makes Pu Songling's universe feel sturdy rather than chaotic: even the spirits live under law.
 
 </details>
-
-## Translator's Note
-
-This tale from Pu Songling's *Strange Tales from a Chinese Studio* has always struck me for its emotional complexity and quiet menace. Pu Songling gives his foxes and ghosts more humanity than the humans in his stories, and the irony is never lost on him.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

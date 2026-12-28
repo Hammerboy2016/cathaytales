@@ -206,14 +206,6 @@ Pu Songling does not say, in this story, whether that is love or not. He leaves 
 
 *Retelling by Cathay Tales. Source: 《聊斋志异》卷七·小翠 (Pu Songling, c. 1680, edited woodblock edition of 1766). Historical notes on Ming-dynasty official ranks and fox lore drawn from standard commentaries.*
 
-## Translator's Note
-
-This tale from Pu Songling's *Strange Tales from a Chinese Studio* has always struck me for its emotional complexity and quiet menace. Pu Songling gives his foxes and ghosts more humanity than the humans in his stories, and the irony is never lost on him.
-
-— *Wang Cai*
-
-
-
 ## Related Tales
 
 If you enjoyed this story, you might also like:

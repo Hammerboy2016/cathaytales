@@ -191,10 +191,6 @@ I am not sure what to do with that. I do not think Feng Menglong knew either. Th
 
 ---
 
-*Next tale: **The Country Where Even the Tavern Waiters Spoke Classical Chinese** — three travellers walk into a kingdom of scholars, order one cup of wine, and get a half-hour lecture on the syntax of the word "have."* → [Coming soon]
-
----
-
 [^huizong]: **Emperor Huizong of the Song** (宋徽宗, r. 1100–1126) — the eighth emperor of the Northern Song, famous for his calligraphy, his patronage of Daoism, his pleasure gardens, and the loss of the Northern Song capital to the invading Jurchen Jin armies in 1127. The reign year of this story (the late Xuanhe era, c. 1120–1125) sits inside the last decade of his rule, when Bianjing was at its peak of commercial prosperity and a year or two away from the catastrophe.
 
 [^fanlou]: **Fan's Tavern** (樊楼, *Fánlóu*) was the most famous wine-house of Northern Song Bianjing — a five-storey timber complex of seventy-two private rooms, immortalised in Meng Yuanlao's nostalgic memoir *Dongjing Meng Hua Lu* (《东京梦华录》, c. 1147). It is referenced in dozens of Song *huaben* tales as the kind of place where merchants made deals, scholars wrote drinking poems, and respectable young women did not go alone. The Fan family's actual surname was probably 樊 (a brewing-family name); the romanization "Fan" here is the modern reading.
@@ -316,14 +312,6 @@ The tavern itself is real. Fan's Tavern, also called the **White Alum Tavern** (
 The most quietly radical thing about this *huaben* is the editor's refusal to apply the standard late-Ming chastity framework. A young woman who has been sexually compromised by a grave robber, in nearly any other Ming *huaben*, would either be quietly killed off, ritually purified, or rhetorically rehabilitated by some elaborate plot device that restores her honor. Feng Menglong does none of this. He gives Zhou Shengxian the full agency of her own death scene, her own resurrection, her own re-killing, and her own court case. He has her testify, in the City God's court, on her own behalf. He gives her the last word. The Ming literary critic Yao Shuyi's 1991 entry on this tale in the *Dictionary of Chinese Literature* notes that Feng Menglong's silence is "a clear case of editorial choice rather than narrative oversight" — a place where the editor simply declined to write the moralizing line that a more conservative compiler would have considered required.
 
 </details>
-
-## Translator's Note
-
-This tale from Feng Menglong's vernacular story collection has always struck me for its tenderness and refusal to sentimentalize. Feng Menglong's genius is how ordinary greed becomes mythic — a merchant's mistake elevated to cosmic consequence.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

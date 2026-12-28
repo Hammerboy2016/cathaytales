@@ -137,10 +137,6 @@ The flies were the only honest people in the county that day.
 
 ---
 
-*Next case: **The Hairpin That Caught the Drowning** — how a Song coroner distinguished between a man who fell into the river and a man who was thrown in already dead.* → [Coming soon]
-
----
-
 [^song-ci]: **Song Ci (宋慈, 1186–1249):** Author of *Xi Yuan Ji Lu* (洗冤集录, "The Washing Away of Wrongs"), the world's first systematic treatise on forensic medicine, completed in 1247. Born in Jianyang, Fujian — the same county that produced the Neo-Confucian master Zhu Xi a century earlier — Song Ci passed the *jinshi* examination in 1217 and spent his career as a judicial official in the southern provinces, rising to *tí xíng àn cá shǐ* (提刑按察使, judicial inspector) for Guangdong, Jiangxi, Guangxi, and Hunan. The manual was distilled from his own field experience and from a half-dozen earlier (now mostly lost) Song-dynasty coroner handbooks, including the *Nèi Shù Lù* (内恕录) cited in his preface.
 
 [^song-ci-procedure]: **The "compulsory production" technique:** Song Ci's instruction that *every household in the area must bring every sickle, and any household concealing a tool will be presumed the killer* is a deliberately designed game-theoretic trap. Once the order is issued, the killer's only options are (a) hand over the murder weapon and trust that wiping has rendered it indistinguishable from the others, or (b) refuse to hand it over and be presumed guilty by default. Both options, Song Ci's procedure ensures, lead to detection. This is one of several places in *Xi Yuan Ji Lu* where Song Ci shows an explicit awareness of suspect psychology and incentive design — a feature of his work that distinguishes it from earlier coroner manuals, which tend to focus narrowly on what to do with the body.
@@ -205,14 +201,6 @@ The case of the murder weapon identified by flies became a stock device in late-
 - The standard English translation remains McKnight (1981), with a more recent annotated edition by Sung Tsʻai (Brill, 2017) under the title *The Washing Away of Wrongs: A Tale of the World's First Forensic Pathologist.*
 
 </details>
-
-## Translator's Note
-
-This tale from Song Ci's *Collected Cases of Injustice Rectified* has always struck me for its moral clarity and narrative restraint. Song Ci's forensic instinct — evidence before verdict — feels startlingly modern, seven centuries before CSI.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

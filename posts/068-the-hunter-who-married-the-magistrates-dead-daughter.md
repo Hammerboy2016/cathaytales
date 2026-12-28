@@ -245,14 +245,6 @@ Whether he was right, we cannot now know. But he wrote it down as if he were wri
 
 <!-- [scheduled:12:50] -->
 
-## Translator's Note
-
-This tale from Gan Bao's *In Search of the Supernatural* has always struck me for its tenderness and refusal to sentimentalize. The living-married-to-the-dead motif haunts me — the question of consent across the grave, asked without judgment.
-
-— *Wang Cai*
-
-
-
 ## Related Tales
 
 If you enjoyed this story, you might also like:

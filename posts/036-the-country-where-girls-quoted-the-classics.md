@@ -162,10 +162,6 @@ Lin Zhiyang catches the tone in his voice and does not press. The next chapter, 
 
 ---
 
-*Next tale: A new translation. Coming soon to Cathay Tales.*
-
----
-
 [^liangmian]: For the previous stop in the journey, see *Cathay Tales*, Tale 019: [The Country Where Everyone Wore a Mask Over the Back of Their Head](../posts/the-country-of-two-faces).
 
 [^heichi]: **Hēichǐ Guó** (黑齿国, "Black Teeth Country") is one of the imaginary kingdoms in *Flowers in the Mirror*. The name and core idea are borrowed from the **Classic of Mountains and Seas** (《山海经》, *Shanhai Jing*), the ancient compendium of mythological geography, which lists a "Country of Black Teeth" as one of the realms beyond the eastern sea. Li Ruzhen takes the bare name and reinvents it: where the *Shanhai Jing* gives a one-line ethnographic note, *Flowers in the Mirror* turns it into a full satirical essay on Qing-dynasty male scholarship.
@@ -221,14 +217,6 @@ Lin Zhiyang catches the tone in his voice and does not press. The next chapter, 
 **Connection to the larger journey.** Black Teeth Country is the third in the long sequence of imaginary kingdoms in *Flowers in the Mirror* whose meaning Cathay Tales has been retelling. See also: [the Country Where Politeness Killed Business](../posts/the-country-where-politeness-kills) (Tale 010, the **Country of the Refined Scholars**, where merchants beg to be given less money), [the Country Where Everyone Wore a Mask Over the Back of Their Head](../posts/the-country-of-two-faces) (Tale 019, the **Country of Two Faces**, where the second face is the one waiting for everyone in plain clothes), and [the Country Where Men Bound Their Feet](../posts/the-country-where-men-bound-their-feet) (Tale 027, the **Country of Women**, where Lin Zhiyang himself is the one with the bandaged feet).
 
 </details>
-
-## Translator's Note
-
-This tale from Li Ruzhen's *Flowers in the Mirror* has always struck me for its wit and philosophical depth. Li Ruzhen builds each impossible country as a mirror for Qing China's own vanity, and the reflection still holds.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

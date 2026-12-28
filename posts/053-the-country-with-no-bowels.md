@@ -176,10 +176,6 @@ The line I think Li Ruzhen is quietly putting under all of this is: *miserliness
 
 ---
 
-*Next tale: A new translation. Coming soon to Cathay Tales.*
-
----
-
 [^heichi-link]: For an earlier stop in the journey, see *Cathay Tales*, Tale 036: [The Country Where Two Girls Outscholared an Old Man](../posts/the-country-where-girls-quoted-the-classics) — the chapter where Duo Jiugong and Tang Ao are quietly out-talked in classical Chinese by two teenage girls from Black Teeth Country.
 
 [^shushi-link]: For the immediately preceding stop, see *Cathay Tales*, Tale 044: [The Country Where Even the Tavern Boys Spoke Classical Chinese](../posts/the-country-where-the-tavern-boys-spoke-classical-chinese) — Shūshì Guó, where the entire population dresses as scholars and the wine tastes like vinegar.
@@ -229,14 +225,6 @@ The line I think Li Ruzhen is quietly putting under all of this is: *miserliness
 **Connection to other Cathay Tales.** This is the sixth *Flowers in the Mirror* tale on Cathay Tales. The earlier five — [the Country Where Politeness Killed Business](../posts/the-country-where-politeness-kills) (君子国), [the Country of Two Faces](../posts/the-country-of-two-faces) (两面国), [the Country Where Men Bound Their Feet](../posts/the-country-where-men-bound-their-feet) (女儿国), [the Country Where Two Girls Outscholared an Old Man](../posts/the-country-where-girls-quoted-the-classics) (黑齿国), and [the Country Where Even the Tavern Boys Spoke Classical Chinese](../posts/the-country-where-the-tavern-boys-spoke-classical-chinese) (淑士国) — together cover the most-quoted episodes of the novel's first half. Wúcháng Guó (Chapter 14) is structurally early in the journey, but Cathay Tales is publishing the imaginary-kingdom episodes out of chronological order, choosing instead the satirical bite of each chapter as the ordering criterion. The full list of imaginary countries in *Flowers in the Mirror* runs to more than thirty, and the next several will appear in coming weeks.
 
 </details>
-
-## Translator's Note
-
-This tale from Li Ruzhen's *Flowers in the Mirror* has always struck me for its wit and philosophical depth. Li Ruzhen builds each impossible country as a mirror for Qing China's own vanity, and the reflection still holds.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

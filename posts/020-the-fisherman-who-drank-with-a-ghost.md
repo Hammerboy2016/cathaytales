@@ -173,10 +173,6 @@ The story ends with a whirlwind circling a man on a country road, refusing to tu
 
 ---
 
-*Next tale: **The Jade Carver Who Married a Ghost** — a Southern Song love story that doesn't notice it has died.* → [Coming soon]
-
----
-
 [^liulang]: *Liulang* (六郎) literally "Sixth Brother" — a friendly way to refer to a young man as the sixth-born son in his family. The man is offering Xu the kind of nickname only friends and family use.
 
 [^ghost-confession]: In Chinese folk belief, a drowned person could not be reborn until another person drowned in the same place to take their position — a kind of cosmic queue. The "replacement" was called *tì sǐguǐ* (替死鬼), the substitute-corpse ghost.
@@ -218,14 +214,6 @@ The story ends with a whirlwind circling a man on a country road, refusing to tu
 **Yishi shi's closing barb.** The mocking little *Yueling* parody at the end is not a separate joke — it is the moral of the story, repeated in a different key. The whole tale is built to set up the contrast: a humble drowned ghost remembers an old friend across years and ranks; a great living official cannot even remember a childhood companion through a single visit. Pu Songling, exam-failure and country tutor, is writing about something he lived.
 
 </details>
-
-## Translator's Note
-
-This tale from Pu Songling's *Strange Tales from a Chinese Studio* has always struck me for its tenderness and refusal to sentimentalize. Pu Songling gives his foxes and ghosts more humanity than the humans in his stories, and the irony is never lost on him.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

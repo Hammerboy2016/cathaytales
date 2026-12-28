@@ -85,10 +85,6 @@ That one wrecked me a little. Most of what I do has an angle — even the kind t
 
 ---
 
-*Next tale: **The Ghost Who Resigned Twice** — a Ming dynasty magistrate quit office, died, asked not to be reincarnated, became an underworld official... and quit again.* → [Coming soon]
-
----
-
 [^huxian]: **Fox spirit (狐仙, *húxiān*):** In Chinese folklore, foxes that live long enough — often centuries — accumulate spiritual energy and gain the ability to shapeshift into human form, most often as beautiful women. Some are predatory, draining the vital essence of their human lovers; others are loyal, virtuous, sometimes more humane than the humans around them. Ji Yun's collection is full of both kinds, and he is unusually fair to the latter.
 
 [^consumption]: **Died of consumption (瘵, *zhài*):** A wasting illness, almost certainly what we now call tuberculosis. In Chinese medical thought, excessive sexual intimacy — especially with a supernatural partner — was believed to drain a man's *jīng* (vital essence), leaving him vulnerable to *láozhài* (痨瘵), the chronic wasting that ends in death. The fox's confession that he "loved me past all reason" is not metaphor; it is a medical diagnosis in folk-religious terms.
@@ -128,14 +124,6 @@ Mount Tai (泰山) in Shandong was, by the Qing, the most sacred mountain in pop
 The closing line of this tale refers obliquely to another fox story Ji Yun had recorded earlier in the same collection — a fox who performed virtuous acts as a kind of insurance policy against celestial punishment, and who consequently received only mercy, not transcendence. The pairing is one of Ji Yun's recurring moral structures: virtue performed *for* a reward forfeits the reward; virtue performed for nothing at all sometimes receives everything.
 
 </details>
-
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its emotional complexity and quiet menace. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

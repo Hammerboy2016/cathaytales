@@ -28,7 +28,7 @@ seo_description: "A classical Chinese tale by Yuan Mei, translated: a young monk
 
 ## The Story
 
-On **Mount Wutai** (五台山, *one of the four sacred Buddhist mountains of China, in the rugged north of Shanxi province — a network of high stone peaks where monasteries have clung to the rocks for over a thousand years*) there lived a **Chan master** (禅师, *a Buddhist meditation teacher of the Chan school, the Chinese branch of what the Japanese later called Zen*).
+On **Mount Wutai**[^wutai] (五台山, *one of the four sacred Buddhist mountains of China, in the rugged north of Shanxi province — a network of high stone peaks where monasteries have clung to the rocks for over a thousand years*) there lived a **Chan master** (禅师, *a Buddhist meditation teacher of the Chan school, the Chinese branch of what the Japanese later called Zen*).
 
 This master had taken in a small boy as his disciple. The boy was three years old when he arrived. The mountain was high and the master kept the two of them at its very summit, in a hut above the cloud line, where they meditated together and saw no one and went nowhere. The boy grew up there. Year after year, the master did not bring him down.
 
@@ -54,7 +54,7 @@ A short while later, a young woman happened to pass them on the road. She was yo
 
 > **Disciple:** *"And what is this one?"*
 
-The master worried. He was afraid that if he gave his disciple any honest answer at all, his disciple's mind might stir — and a stirred mind, in the Chan view, was the beginning of every kind of trouble. So he composed his face and spoke very seriously:
+The master worried. He was afraid that if he gave his disciple any honest answer at all, his disciple's mind might stir[^chan-mind] — and a stirred mind, in the Chan view, was the beginning of every kind of trouble. So he composed his face and spoke very seriously:
 
 > **Master:** *"That one is called a tiger. Anyone who goes near it will be bitten to death. Not even the bones will be left."*
 
@@ -83,10 +83,6 @@ Yuan Mei was a Qing dynasty literatus who was famously, almost programmatically 
 There is also a quieter joke. The master tries to make the woman *frightening*, and what he produces instead is *interesting*. A creature so dangerous that one approach means total annihilation — bones and all — is, to a sixteen-year-old who has spent his entire life on a mountain doing breathing exercises, the single most exciting thing that has ever happened to him. The framing backfired immediately. The boy is not afraid of the tiger. He is fascinated by it.
 
 I read somewhere that the modern Chinese pop song *Women Are Tigers* (《女人是老虎》) comes from this same story. I believe it. The line — *at the foot of the mountain there are tigers, child, you must avoid them* — is exactly the master's voice. And every kid who ever heard the song laughed for the same reason the disciple's answer is funny: the warning instructed him.
-
----
-
-*Next tale: **The Tiger Tale's Italian Twin** — Boccaccio wrote almost the exact same story four hundred years before Yuan Mei. The puzzle of how the tale crossed a continent.* → [Coming soon]
 
 ---
 
@@ -119,14 +115,6 @@ Yuan Mei's main supernatural collection is *Zibuyu* (子不语 — "What the Mas
 This particular tale has a remarkable cross-cultural twin. The Italian writer **Giovanni Boccaccio** (1313–1375), in his *Decameron* (Day Four, introduction), tells the story of *Filippo Balducci and the goslings*: a man who raises his son in total isolation from women, brings the boy down to Florence at eighteen, and tries to pass off a group of young women as "geese." The boy promptly asks his father to bring one of the geese home. The plot is so close to Yuan Mei's that the modern essayist **Wang Zengqi** (汪曾祺) speculated the story must have traveled from Italy to Qing dynasty China through some now-lost route — perhaps Jesuit missionaries, perhaps Silk Road merchants. The actual chain of transmission has never been proven. But the parallel is too exact to be coincidence, and the parallel itself is, perhaps, the more revealing observation: across four hundred years and ten thousand kilometers, the joke worked the same way, because the joke is on the same kind of attempt.
 
 </details>
-
-## Translator's Note
-
-This tale from Yuan Mei's *What the Master Would Not Discuss* has always struck me for its wit and philosophical depth. Yuan Mei writes the grotesque not as horror, but as dark comedy — the laugh catches in your throat.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

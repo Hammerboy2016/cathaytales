@@ -337,10 +337,6 @@ Only one of them ends with a corpse the singer dug up himself.
 
 ---
 
-*Next tale: **The Country Where Strange Old Men Knew Your Future** — from* The Flowers in the Mirror*, a Tang adventurer wanders into a country whose blind fortune-tellers all greet him by name.* → [Coming soon]
-
----
-
 [^niangzi]: 娘子 (*niángzǐ*) was a formal Ming-Qing address for a wife by her husband — closer to "Madam" than to anything affectionate. Used at home, it signals a deliberately respectful, almost distancing register; pairs of words like *xiansheng* and *niangzi* between spouses are markers of a scholarly household, not an intimate one.
 
 [^xiansheng]: 先生 (*xiānshēng*, "elder-born") in Ming usage was a term of respect for scholars and teachers. A wife calling her husband *xiansheng* rather than the more affectionate *guanren* or *langjun* is a tell: she sees him as her instructor, not her companion.
@@ -427,14 +423,6 @@ Only one of them ends with a corpse the singer dug up himself.
 **About** fenshen yinxing**.** The Daoist art of "body-splitting and rendering invisible" appears throughout Ming–Qing fiction as a marker of a fully realized adept — see, for example, the various transformations of the Eight Immortals or the Monkey King in *Journey to the West*. Feng Menglong uses it here for an unusual purpose in the story: the entire visiting prince, his retainer, his luggage, his clothing, his heart attack, and his demand for brain matter are projections of Zhuangzi himself. This makes the test of Lady Tian's fidelity not merely engineered but performed, in real time, by the man being tested against.
 
 </details>
-
-## Translator's Note
-
-This tale from Feng Menglong's vernacular story collection has always struck me for its moral clarity and narrative restraint. Feng Menglong's genius is how ordinary greed becomes mythic — a merchant's mistake elevated to cosmic consequence.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

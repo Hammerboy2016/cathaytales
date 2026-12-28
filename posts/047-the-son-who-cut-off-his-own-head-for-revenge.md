@@ -107,10 +107,6 @@ And the ending. Three heads, boiled past recognition, buried in one grave. The k
 
 ---
 
-*Next tale: **The Young Monk Who Met Real Tigers** — a Qing-era novice meets the one thing his master told him not to look at, and decides his master was lying.* → [Coming soon]
-
----
-
 [^twin-swords]: The male/female sword pair is one of the oldest motifs in Chinese metallurgical folklore. The names Gan Jiang and Mo Ye eventually became the names of the swords themselves — *Gan Jiang* (male) and *Mo Ye* (female) — and "Gan Jiang Mo Ye" remains a standard idiom in Chinese for "legendary weapon." The story's tension between the two blades — only one delivered, only one hidden — is also a tension between what a craftsman owes a tyrant and what he owes his own work.
 
 [^stranger-name]: Gan Bao's text calls him only *kè* (客) — "the guest," "the stranger," "the traveler." Later folk versions gave him a name (most commonly **Chi Bi** 尺比, or in the Lu Xun retelling, **Yan Zhi Ao Zhe** 宴之敖者), but in the *Soushen Ji* original he has no identity. He simply appears on the road, recognizes the boy from the bounty, and offers a transaction the boy cannot refuse. The anonymity is part of the story's point. Revenge is delivered by a man who does not need credit.

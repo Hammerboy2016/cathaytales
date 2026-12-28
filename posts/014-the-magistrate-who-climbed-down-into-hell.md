@@ -159,10 +159,6 @@ I think about him every time I pass a place where people leave money for the dea
 
 ---
 
-*Next tale: tomorrow returns to the brushed-paper world of Ji Yun and the Tang chuanqi tellers.* → [Coming soon]
-
----
-
 [^paper-money]: **Paper money for the dead** (纸钱 / **zhǐqián**) — joss paper, often printed with silver or gold leaf, has been burned as offerings to ancestors and ghosts since at least the Tang dynasty. The amount Yuan Mei specifies — three thousand strings of *bóqiáng* (帛镪, paper ingots) per year — would have represented a substantial cash equivalent in the Qing economy, suggesting Fengdu's "tribute" was less folk custom and more institutional protection racket.
 
 [^lord-bao]: **Lord Bao** (包公), or **Bao Zheng** (包拯, 999–1062 CE), was a real Song dynasty official renowned for incorruptibility and willingness to prosecute powerful men. After his death he was elevated in folk religion into the chief judge of the underworld — a position whose mythological weight, by Yuan Mei's time, rivaled that of the Buddhist King Yama (阎罗王 / Yánluó Wáng).

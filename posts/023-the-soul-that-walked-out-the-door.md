@@ -108,8 +108,6 @@ That matter-of-fact tone is part of why this short tale ended up shaping so much
 
 What stays with me is the moment when the two of them meet in the courtyard. Not her running barefoot to the boat — that's the story's most cinematic image — but the silent meeting at the end. The body has been waiting. The soul has been living. Neither of them owes the other anything. They walk toward each other and they fold together and the dress is double. Five years of grief, five years of not eating, five years of two sons in a foreign province, all collapse into one returning body with one heavier dress.
 
-*Next tale: **The Pedant Whose Ghost Friend Saw No Light** — a Qing dynasty satire about a dead man who could see the books glowing inside scholars' chests, and what he saw above one particular school.* → [Coming soon]
-
 ---
 
 [^binliao]: A *bīnliáo* (宾寮) was a junior aide or assistant on a regional official's staff — usually a young man at the start of a bureaucratic career, of acceptable but not distinguished family. To Zhang Yi, an offer from a *bīnliáo* of the right kind would have been a respectable match for his daughter; refusing it in favor of an in-family marriage to a nephew with no posting yet would have looked irrational.
@@ -147,14 +145,6 @@ What stays with me is the moment when the two of them meet in the courtyard. Not
 **Editorial postscript.** The closing paragraph in which the author names his source — Zhang Zhonggui, magistrate of Laiwu, a relative of the participants — is a chuanqi convention. It does not necessarily indicate the events occurred. It is the Tang fiction-writer's gesture toward verifiability: a way of saying *I am taking responsibility for this account*. Modern readers should treat it the way they would a "based on a true story" credit at the start of a film.
 
 </details>
-
-## Translator's Note
-
-This tale from the Tang dynasty *chuanqi* tradition has always struck me for its tenderness and refusal to sentimentalize. Tang dynasty prose has a cinematic economy that modern short fiction still envies — every clause carries weight.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

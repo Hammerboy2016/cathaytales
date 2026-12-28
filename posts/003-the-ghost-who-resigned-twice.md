@@ -77,10 +77,6 @@ Ji Yun doesn't add a moral. He just gives you the two characters Song wrote on t
 
 ---
 
-*Next tale: **The Man Who Lit His Books by a Ghost's Eyes** — what to do when a giant face emerges from the wall while you're studying.* → [Coming soon]
-
----
-
 [^shenzong]: **Emperor Shenzong of Ming (明神宗, r. 1572–1620):** The Wanli Emperor, whose long reign is remembered for its political paralysis — factions feuded endlessly at court while the emperor himself refused to hold audiences for decades. A magistrate who served under Shenzong and grew disgusted with infighting was not describing a personal misfortune; he was describing the entire system.
 
 [^yanluo]: **Yánluó (阎罗):** The Chinese adaptation of Yama, the Buddhist lord of death. By the Ming dynasty, Yánluó had been absorbed into a bureaucratic model of the afterlife: he judged the dead, assigned them to their next station, and managed a hierarchy of underworld officials — all modeled on the structure of a real imperial government. The ghost's request to "convert my next life's rank" into an underworld posting is exactly how Ming officials swapped between ministries in the living world.

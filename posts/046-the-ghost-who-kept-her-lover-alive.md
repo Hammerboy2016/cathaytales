@@ -77,10 +77,6 @@ The scholar, to his credit, does take it seriously. The story does not say he be
 
 ---
 
-*Next tale: To be announced — drawn from one of six classical Chinese collections in rotation.* → Coming next week.
-
----
-
 [^gui]: ***Gui*** (鬼) — the general Chinese term for a spirit of the unburied or restless dead. In Qing-era folk belief, a *gui* was neither immaterial nor symbolic — it was understood as a perfectly real being, carrying a residue of the personality the person had in life, occupying the world along the seams between yang (the living world) and yin (the underworld). The most common cause for a soul to become a *gui* was a violent or unjust death; the most common cause for it to *stay* a *gui* was being unable to find a substitute.
 
 [^daiti]: **The "waiting for a substitute"** (待替 *dài tì*) belief was one of the load-bearing structures of Qing supernatural lore. Ghosts of those who died wrongly — by drowning, by hanging, by murder — were said to be unable to move on to reincarnation until they caused a living person to die in the same way, who would then take their place in the cycle and let them advance. A drowning ghost waited at a river to pull someone under. A hanged ghost waited near rafters. A ghost who had died from sexual depletion (or simply a hungry yin spirit) waited to find a living lover. The terror of *dài tì* was not just that ghosts wanted to hurt you — it was that they *had* to. Ji Yun's ghost in this story is the rare *gui* who has the appetite for substitution and chooses, for five years, not to act on it.

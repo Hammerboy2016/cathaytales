@@ -190,8 +190,6 @@ The beggar with the rainbow cloud is not in the story by accident.
 
 ## Notes & Further Reading
 
-*Next tale: **The Body the Coroner Read by Smoke** — a Song dynasty inquest test for distinguishing a man who was burned alive from a man who was already dead when the fire started. From Song Ci's *Washing Away of Wrongs*, the world's first forensic-medicine handbook.* → [Coming soon]
-
 ---
 
 [^heichi-link]: For an earlier stop in the journey, see *Cathay Tales*, Tale 036: [The Country Where Two Schoolgirls Made the Old Scholar Sweat](../posts/the-country-where-girls-quoted-the-classics) — the chapter where Duo Jiugong and Tang Ao are quietly out-talked in classical Chinese by two teenage girls from Black Teeth Country.
@@ -243,14 +241,6 @@ The beggar with the rainbow cloud is not in the story by accident.
 **Connection to other Cathay Tales.** This is the **seventh** *Flowers in the Mirror* tale on *Cathay Tales*. The earlier six — [the Country Where Politeness Killed Business](../posts/the-country-where-politeness-kills) (君子国, Tale 010), [the Country of Two Faces](../posts/the-country-of-two-faces) (两面国, Tale 019), [the Country Where Men Bound Their Feet](../posts/the-country-where-men-bound-their-feet) (女儿国, Tale 027), [the Country Where Two Schoolgirls Made the Old Scholar Sweat](../posts/the-country-where-girls-quoted-the-classics) (黑齿国, Tale 036), [the Country Where Even the Tavern Boys Spoke Classical Chinese](../posts/the-country-where-the-tavern-boys-spoke-classical-chinese) (淑士国, Tale 044), and [the Country with No Bowels](../posts/the-country-with-no-bowels) (无肠国, Tale 053) — together cover the most-quoted episodes of the novel's first half. Dàrén Guó shares Chapter 14 with Wúcháng Guó: the two stops happen on the same long afternoon of the same voyage, separated by one short crossing and one passing reference to the cloud-less, ear-dropping intermediate countries that we have not given their own posts. The full list of imaginary countries in *Flowers in the Mirror* runs to more than thirty, and additional ones will appear in the coming weeks.
 
 </details>
-
-## Translator's Note
-
-This tale from Li Ruzhen's *Flowers in the Mirror* has always struck me for its wit and philosophical depth. Li Ruzhen builds each impossible country as a mirror for Qing China's own vanity, and the reflection still holds.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

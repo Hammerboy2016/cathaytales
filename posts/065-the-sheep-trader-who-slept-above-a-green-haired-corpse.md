@@ -117,10 +117,6 @@ But somewhere in Ruicheng county, in 1741, there was a house that had once been 
 
 ---
 
-*Next tale: **The Boy Who Cheated His Own Sister Out of Her Wedding Silks** — a Ming vernacular story in which a marriage of convenience turns, over one long evening, into a marriage of consequence.* → [Coming soon]
-
----
-
 [^dongchangan]: 董畅庵 was, by the internal logic of Yuan Mei's collection, a real person — a Zhejiang literatus who had taken a private-secretary (*mù* 幕) posting in a Shanxi county magistrate's office. In the Qing bureaucratic system, county magistrates arrived at their postings alone and hired their own confidential staff — legal secretaries, tax secretaries, and general clerks — out of pocket. These *muyou* (幕友) formed a professional class of educated men who never held official rank but who ran much of the actual administrative work of the empire. Yuan Mei's own father had served as such a *muyou* in Guangxi, and Yuan Mei used the *muyou* network as one of his richest sources for the material in *Zi Bu Yu*: they were literate, they traveled, they saw the courtroom filings, and they were happy to gossip.
 
 [^tonggong]: 佟公 — *Master Tong* — is one of Yuan Mei's characteristic naming choices. Tong (佟) is a Manchu clan-name; in the early Qing, members of the Tong lineage held some of the highest offices in the empire, and by the Qianlong era the surname had entered the general Manchu-elite pool. By naming the magistrate only *Master Tong*, Yuan Mei signals two things: that the magistrate was a bannerman (a Manchu, or a Han bannerman), not a Han Chinese official, and that the informant chain — Dong Changʼan → the Ruicheng magistrate's office → Yuan Mei's circle in Nanjing — was intact enough to place the surname without needing to embarrass the family with a full given name.
@@ -158,14 +154,6 @@ But somewhere in Ruicheng county, in 1741, there was a house that had once been 
 **About Yuan Mei's editorial voice.** *Zi Bu Yu* is, throughout its twenty-four volumes and ten-volume sequel, notable for what it does *not* do. Yuan Mei rarely closes a story with a moral verdict. He rarely tells you what an anecdote proves. He collects, dates, sources, and files — and then moves on. Modern scholars have read this restraint in various ways: as Enlightenment-style skepticism (Yuan Mei is documenting phenomena, not endorsing their supernatural explanations); as ironic Confucian orthodoxy (by titling the work *what Confucius would not speak of*, Yuan Mei is claiming a position outside the official ideological consensus); or as a straightforward editorial preference (Yuan Mei simply enjoyed stories that stopped short of their own moral, and thought the reader could be trusted to supply the rest). The *green-haired thing* under the Ruicheng temple is a good example of all three readings at once. Yuan Mei tells you what was found, what was done, and that the door was left unlocked afterward. He does not tell you whose body it was. He does not need to.
 
 </details>
-
-## Translator's Note
-
-This tale from Yuan Mei's *What the Master Would Not Discuss* has always struck me for its domestic intimacy and structural unease. Yuan Mei writes the grotesque not as horror, but as dark comedy — the laugh catches in your throat.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 

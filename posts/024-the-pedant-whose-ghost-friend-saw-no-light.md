@@ -95,8 +95,6 @@ The last line is the kindest possible cruelty: *the ghost burst out laughing and
 
 I think about this one when I am working too long on a deadline and my own writing starts to come out as paste. *What is the smoke level above this room right now*, I ask myself. *Would I want a dead friend walking past tonight?*
 
-*Next tale: **A new tale from the Qing strange-stories archive** — coming next week.* → [Coming soon]
-
 ---
 
 [^aitang]: Mr. Aitang (爱堂先生) is a recurring source figure in *Yuewei Caotang Biji*. Ji Yun cites him as a senior friend of his father's generation who told him many of the moral and supernatural tales in the collection. The repeated citation is part of Ji Yun's narrative technique: he frames his strange-stories as second-hand accounts from named older men, a gesture toward verifiability that also gives him plausible deniability for the more pointed satire.
@@ -142,14 +140,6 @@ I think about this one when I am working too long on a deadline and my own writi
 **Notes on the title.** The story is sometimes anthologized under the title *Wén Rén Yè Yǒu Guāng* (文人夜有光, "The Light Inside Scholars at Night") rather than *Lǎo Xuéjiū Yù Guǐ* (老学究遇鬼, "The Pedant Meets a Ghost"). Both are descriptive editorial titles applied later; the original text is untitled and runs as a single anecdote within the *Luanyang Xiaoxia Lu* sequence.
 
 </details>
-
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its moral clarity and narrative restraint. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
 
 ## Related Tales
 
