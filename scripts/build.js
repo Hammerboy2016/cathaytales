@@ -340,6 +340,7 @@ function articleJson(meta, series) {
     author: { '@type': writer === 'Cathay Tales' ? 'Organization' : 'Person', name: writer },
     publisher: { '@type': 'Organization', name: 'Cathay Tales' },
     datePublished: isoDate(meta.date), inLanguage: 'en',
+    ...(meta.updated ? {dateModified: isoDate(meta.updated)} : {}),
     mainEntityOfPage: `${SITE_URL}/posts/${meta.slug}`,
     isPartOf: { '@type': 'CreativeWork', name: meta.source_book || series.full },
   };
@@ -351,7 +352,9 @@ function writePage(file, html) {
   const route = path.relative(DIST_DIR, file).split(path.sep).join('/').replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '');
   const url = SITE_URL + '/' + route;
   const canonical = html.includes('rel="canonical"') ? '' : `<link rel="canonical" href="${url}">`;
+  const ogURL = html.includes('property="og:url"') ? '' : `<meta property="og:url" content="${url}">`;
   html = html.replace('</head>', `  ${canonical}
+  ${ogURL}
   <link rel="stylesheet" href="/assets/reading.css">
   <script defer src="/assets/reading.js"></script>
 </head>`);
@@ -525,6 +528,7 @@ function buildPost(filePath, template, allPosts) {
     TAGS: escapeHtml(tags),
     DATE: isoDate(meta.date),
     DATE_FORMATTED: formatDate(meta.date),
+    REVISION: meta.updated ? `<p class="revision">Revised <time datetime="${isoDate(meta.updated)}">${formatDate(meta.updated)}</time></p>` : '',
     TALE_NUMBER: meta.tale_number || '?',
     CONTENT: contentWithChips,
     RELATED_TALES: relatedHtml,
@@ -964,13 +968,13 @@ function buildBookIndex(book, introMarkdown, excerpts, themes, plannedThemes) {
             <span class="excerpt-source">${escapeHtml(t.source || '')}</span>
           </a>
         </li>`).join('\n');
-  const themeSection = themes.length ? `      <h2>主题精读 · 带着问题读通鉴</h2>
+  const themeSection = themes.length ? `      <h2 id="themes">主题精读 · 带着问题读通鉴</h2>
       <p class="classic-deck">不按卷顺序，而是按组织问题跨卷精选案例，每个案例配<strong>原文 · 简注 · 白话</strong>，并用五个透镜分析：<strong>识人</strong>（言辞、行为、利益、真实意图是否一致）、<strong>组织判断</strong>（正式组织结构与实际权力结构的差距）、<strong>战略判断</strong>（进、退、等、联合、分化）、<strong>历史感</strong>（看似特殊的问题在组织史中反复出现）、<strong>因果分析</strong>（大事是几年甚至几十年的积累）。</p>
       <ol class="classic-excerpt-list">
 ${themeList}
       </ol>
 ${plannedThemes.length ? `      <p class="classic-themes-planned"><strong>后续规划：</strong>${plannedThemes.map(t => escapeHtml(t)).join(' · ')}</p>` : ''}`
-    : (plannedThemes.length ? `      <h2>主题精读 · 带着问题读通鉴</h2>
+    : (plannedThemes.length ? `      <h2 id="themes">主题精读 · 带着问题读通鉴</h2>
       <p class="classic-themes-planned"><strong>规划中：</strong>${plannedThemes.map(t => escapeHtml(t)).join(' · ')}</p>` : '');
   const mainHtml = `    <article class="classic-book">
       <nav class="classic-breadcrumb" aria-label="面包屑">
@@ -1029,7 +1033,6 @@ function buildClassics(template) {
   if (!fs.existsSync(CLASSICS_DIR)) return [];
   const sitemapEntries = [];
   const bookSummaries = [];
-  const today = new Date().toISOString().slice(0, 10);
   for (const dir of fs.readdirSync(CLASSICS_DIR)) {
     const bookPath = path.join(CLASSICS_DIR, dir);
     if (!fs.statSync(bookPath).isDirectory()) continue;
@@ -1093,11 +1096,11 @@ function buildClassics(template) {
 
     const plannedThemes = Array.isArray(bm.planned_themes) ? bm.planned_themes : [];
     buildBookIndex(book, bookRaw.content, excerpts, themes, plannedThemes);
-    sitemapEntries.push({ loc: `${SITE_URL}/classics/${book.book_slug}/`, lastmod: today, priority: '0.65' });
+    sitemapEntries.push({ loc: `${SITE_URL}/classics/${book.book_slug}/`, priority: '0.65' });
     bookSummaries.push({ ...book, excerptCount: excerpts.length, themeCount: themes.length });
   }
   buildClassicsIndex(bookSummaries);
-  sitemapEntries.push({ loc: `${SITE_URL}/classics/`, lastmod: today, priority: '0.7' });
+  sitemapEntries.push({ loc: `${SITE_URL}/classics/`, priority: '0.7' });
   return sitemapEntries;
 }
 
@@ -1124,24 +1127,21 @@ function copyStatic() {
 const SITE_URL = 'https://cathaytales.com';
 
 function buildSitemap(posts, essays = [], classicUrls = []) {
-  const today = new Date().toISOString().slice(0, 10);
-  const isoDate = (d) => {
-    const dt = (d instanceof Date) ? d : new Date(d);
-    return dt.toISOString().slice(0, 10);
-  };
+  // Only report dates backed by publication or a recorded editorial revision.
+  const lastChange = items => items.map(p => isoDate(p.updated || p.date)).sort().pop();
   const urls = [
-    { loc: `${SITE_URL}/`, lastmod: today, priority: '1.0' },
-    { loc: `${SITE_URL}/about`, lastmod: today, priority: '0.7' },
-    { loc: `${SITE_URL}/contact`, lastmod: today, priority: '0.5' },
-    { loc: `${SITE_URL}/privacy`, lastmod: today, priority: '0.3' },
+    { loc: `${SITE_URL}/`, lastmod: lastChange(posts), priority: '1.0' },
+    { loc: `${SITE_URL}/about`, priority: '0.7' },
+    { loc: `${SITE_URL}/contact`, priority: '0.5' },
+    { loc: `${SITE_URL}/privacy`, priority: '0.3' },
     ...HUBS.map(h => ({
       loc: `${SITE_URL}/hubs/${h.slug}`,
-      lastmod: today,
+      lastmod: lastChange(posts.filter(p => p.hub_obj.key === h.key)),
       priority: '0.9',
     })),
     ...(essays.length ? [{
       loc: `${SITE_URL}/essays/`,
-      lastmod: today,
+      lastmod: lastChange(essays),
       priority: '0.85',
     }] : []),
     ...essays.map(e => ({
@@ -1152,15 +1152,14 @@ function buildSitemap(posts, essays = [], classicUrls = []) {
     ...classicUrls,
     ...posts.filter(p => !p.noindex).map(p => ({
       loc: `${SITE_URL}/${p.outPath.replace(/\.html$/, '')}`,
-      lastmod: isoDate(p.date),
+      lastmod: isoDate(p.updated || p.date),
       priority: '0.8',
     })),
   ];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url>
-    <loc>${u.loc}</loc>
-    <lastmod>${u.lastmod}</lastmod>
+    <loc>${u.loc}</loc>${u.lastmod ? `\n    <lastmod>${u.lastmod}</lastmod>` : ''}
     <priority>${u.priority}</priority>
   </url>`).join('\n')}
 </urlset>

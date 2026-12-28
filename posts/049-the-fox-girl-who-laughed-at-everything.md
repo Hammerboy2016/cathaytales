@@ -2,6 +2,7 @@
 title: "Yingning (婴宁) — Why the Fox Girl Stopped Laughing"
 slug: "the-fox-girl-who-laughed-at-everything"
 date: "2026-06-24"
+updated: "2026-12-29"
 series: "liaozhai"
 volume: "Liaozhai Zhiyi (聊斋志异) — Volume II"
 tale_number: 49

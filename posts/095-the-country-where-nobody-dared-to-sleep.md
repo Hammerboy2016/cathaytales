@@ -2,6 +2,7 @@
 title: "The Country Where Nobody Dared to Sleep"
 slug: "the-country-where-nobody-dared-to-sleep"
 date: "2026-12-07"
+updated: "2026-12-29"
 series: "jinghuayuan"
 volume: "Jing Hua Yuan (镜花缘) — Flowers in the Mirror, Chapter 27"
 tale_number: 95

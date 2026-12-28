@@ -2,6 +2,7 @@
 title: "The Man Who Made Himself a God: A Three Kingdoms Tale of Plague, Fire, and a Mountain That Changed Its Name"
 slug: "the-man-who-made-himself-a-god"
 date: "2026-12-28"
+updated: "2026-12-29"
 series: "soushen"
 volume: "Soushen Ji (搜神记) — Book V"
 tale_number: 98

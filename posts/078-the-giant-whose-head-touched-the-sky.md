@@ -2,6 +2,7 @@
 title: "The Giant Whose Head Touched the Sky"
 slug: "the-giant-whose-head-touched-the-sky"
 date: "2026-08-11"
+updated: "2026-12-29"
 series: "jinghuayuan"
 volume: "Jing Hua Yuan (镜花缘) — Flowers in the Mirror, Chapter 20"
 tale_number: 78

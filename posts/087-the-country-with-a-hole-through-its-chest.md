@@ -2,6 +2,7 @@
 title: "The Country with a Hole Through Its Chest"
 slug: "the-country-with-a-hole-through-its-chest"
 date: "2026-10-12"
+updated: "2026-12-29"
 series: "jinghuayuan"
 volume: "Jing Hua Yuan (镜花缘) — Flowers in the Mirror, Chapter 26"
 tale_number: 87

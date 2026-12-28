@@ -2,6 +2,7 @@
 title: "The Prisoner Who Died on the Thirteenth Day: A Reading of Song Ci"
 slug: "the-prisoner-who-died-on-the-thirteenth-day"
 date: "2026-11-23"
+updated: "2026-12-29"
 series: "xiyuan"
 author: 'Cathay Tales'
 source_book: "洗冤集录 / Xi Yuan Ji Lu (Song Ci) · 卷五 受杖死 / 验罪囚死 · 卷一 条令"

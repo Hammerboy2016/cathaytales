@@ -2,6 +2,7 @@
 title: "The White Snake and Thunder Peak Pagoda"
 slug: "the-white-snake-buried-beneath-thunder-peak-pagoda"
 date: "2026-11-30"
+updated: "2026-12-29"
 series: "sanyan"
 volume: "Jingshi Tongyan (警世通言) — Stories to Warn the World, Chapter 28"
 tale_number: 94

@@ -2,6 +2,7 @@
 title: "The Burned Body Whose Throat Held No Smoke: The Door in the Courtyard"
 slug: "the-burned-body-whose-throat-held-no-smoke"
 date: "2026-06-28"
+updated: "2026-12-29"
 series: "xiyuan"
 author: 'Cathay Tales'
 volume: "Xi Yuan Ji Lu (洗冤集录), Volume IV — Death by Fire (火死)"

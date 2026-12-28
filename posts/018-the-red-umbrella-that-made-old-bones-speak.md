@@ -2,13 +2,13 @@
 title: "The Red Umbrella That Made Old Bones Speak"
 slug: "the-red-umbrella-that-made-old-bones-speak"
 date: "2026-06-11"
+updated: "2026-12-29"
 series: "xiyuan"
 author: 'Cathay Tales'
 volume: "Xi Yuan Ji Lu, juan 3, section 17 (验骨)"
 case_number: 2
 title_zh: "红伞验骨"
 hub: "Karma & Retribution"
-noindex: true
 dynasty: "Song"
 tags: ["Song dynasty","Song Ci","Shen Kuo","history of inquests","red umbrella","historical fiction"]
 excerpt: "An examiner asks for a red umbrella on the sunniest day of the year. A short fictional scene introduces two different uses of the umbrella in Song writings."

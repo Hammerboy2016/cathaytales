@@ -2,6 +2,7 @@
 title: "The Hanged Man Whose Rope Mark Went the Wrong Way"
 slug: "the-hanged-man-whose-rope-mark-went-the-wrong-way"
 date: "2026-06-21"
+updated: "2026-12-29"
 series: "xiyuan"
 author: 'Cathay Tales'
 volume: "Xi Yuan Ji Lu, juan 3, section 20"

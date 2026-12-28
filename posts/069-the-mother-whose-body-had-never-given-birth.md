@@ -2,6 +2,7 @@
 title: "The Mother Whose Body Had Never Given Birth: A Mystery in Chuzhou"
 slug: "the-mother-whose-body-had-never-given-birth"
 date: "2026-07-15"
+updated: "2026-12-29"
 series: "xiyuan"
 author: 'Cathay Tales'
 volume: "Xi Yuan Ji Lu, juan 2, section 9 (妇人)"

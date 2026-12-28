@@ -2,6 +2,7 @@
 title: "The Drowned Monk Whose Fists Were Empty"
 slug: "the-drowned-monk-whose-fists-were-empty"
 date: "2026-06-25"
+updated: "2026-12-29"
 series: "xiyuan"
 author: 'Cathay Tales'
 volume: "Xi Yuan Ji Lu, juan 3, section 21 (溺死)"

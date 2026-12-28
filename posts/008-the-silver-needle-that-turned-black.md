@@ -2,13 +2,13 @@
 title: "The Silver Needle That Turned Black"
 slug: "the-silver-needle-that-turned-black"
 date: "2026-06-07"
+updated: "2026-12-29"
 series: "xiyuan"
 author: 'Cathay Tales'
 volume: "Xi Yuan Ji Lu, juan 4, section 28 (服毒)"
 case_number: 1
 title_zh: "银钗验毒"
 hub: "Karma & Retribution"
-noindex: true
 dynasty: "Song"
 tags: ["Song dynasty","Song Ci","forensic history","silver hairpin","tarnish","historical fiction"]
 excerpt: "A widow watches an examiner wash a silver hairpin a second time. A fictional inquest opens a reading of Song Ci’s description of darkened silver and the questions it leaves unanswered."
@@ -60,7 +60,7 @@ It is the second bowl that gives the scene its suspense. Everyone in the courtya
 
 Elsewhere in the chapter the author describes how signs can vary according to whether a person has eaten, how old they are and how frail they have become. He tells the examiner to consider other evidence. He even sends the inquiry back to the place where the dead person sat, to look for vessels and other things that might have been left there.
 
-The widow’s question would have sent our clerk back there too. When did the merchant first feel ill? Who was with him then? Had the two men who heard the quarrel agreed on anything besides the hour at which one lent the other a ladder?
+The widow’s question would have sent our clerk back there too. When did the merchant first feel ill? Who was with him then? Had the two neighbors agreed on anything besides the hour at which one lent the other a ladder?
 
 ## What changed color
 

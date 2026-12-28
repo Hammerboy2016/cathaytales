@@ -2,6 +2,7 @@
 title: "Ren Shi Zhuan (任氏传) — The Fox Woman Who Kept Her Vow"
 slug: "the-fox-woman-who-kept-her-vow"
 date: "2026-09-21"
+updated: "2026-12-29"
 series: "chuanqi"
 author: "Shen Jiji (沈既济)"
 volume: "Taiping Guangji (太平广记) — Volume 452"

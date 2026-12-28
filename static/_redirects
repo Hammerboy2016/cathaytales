@@ -1,2 +1,15 @@
 # Google Search Console requires .html verification file to return 200, not 308
 /google10e5845a5509ac23.html  /google10e5845a5509ac23.html  200!
+
+# Historical story links and navigation paths. Keep missing URLs as real 404s.
+/posts/the-courtesan-who-threw-her-treasures-into-the-river /posts/the-courtesan-who-threw-treasures-into-the-river 301
+/the-curly-bearded-stranger /posts/the-curly-bearded-stranger 301
+/support /about#support 301
+/classics/zizhi-tongjian/themes /classics/zizhi-tongjian/#themes 301
+/classics/zizhi-tongjian/themes/ /classics/zizhi-tongjian/#themes 301
+
+# The original September essays were expanded into the current thematic readings.
+/classics/zizhi-tongjian/themes/power-succession /classics/zizhi-tongjian/themes/succession 301
+/classics/zizhi-tongjian/themes/reading-people /classics/zizhi-tongjian/themes/talent 301
+/classics/zizhi-tongjian/themes/strategic-judgment /classics/zizhi-tongjian/themes/alliances 301
+/classics/zizhi-tongjian/themes/formal-vs-real-power /classics/zizhi-tongjian/themes/name-reality 301

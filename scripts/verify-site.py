@@ -219,11 +219,53 @@ def check_sitemap(pages, error):
     expected = {SITE + key for key, page in pages.items() if not page.noindex}
     if doc.getroot().tag != ns + "urlset" or not urls:
         error("sitemap.xml", "缺少标准 urlset 或网址")
+    for item in doc.findall(ns + "url"):
+        loc = item.findtext(ns + "loc") or ""
+        key = loc.removeprefix(SITE)
+        last = item.findtext(ns + "lastmod")
+        try:
+            if last is not None:
+                date.fromisoformat(last)
+            if key.startswith("/posts/") and key in pages:
+                node = json.loads(pages[key].schema[0])
+                if node.get("dateModified", node["datePublished"]) != last:
+                    error(key, "站点地图日期和文章修改或发表时间不一致")
+                if last and last < node["datePublished"]:
+                    error(key, "修改日期早于发表日期")
+        except (IndexError, KeyError, TypeError, ValueError):
+            error(key, "无效的站点地图或文章日期")
     for url in sorted(expected | set(urls)):
         if urls[url] != int(url in expected):
             label = url[len(SITE):] if url.startswith(SITE + "/") else "无效或站外地址"
             error("sitemap.xml", f"{label.partition('?')[0]} 实际 {urls[url]} 条，应有 {int(url in expected)} 条")
     return sum(urls.values())
+
+
+def check_redirects(pages, error):
+    """Legacy URLs must lead straight to a live document or a valid section."""
+    rules = DIST / "_redirects"
+    if not rules.is_file():
+        error("_redirects", "缺少历史网址映射")
+        return
+    seen = set()
+    for line in rules.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        parts = line.split()
+        if len(parts) != 3:
+            error("_redirects", "转向规则字段错误")
+            continue
+        src, dst, code = parts
+        if code == "200!" and src == dst and SKIP.fullmatch(src.lstrip("/")):
+            continue
+        loc = urlsplit(dst)
+        if src in pages or src in seen or code != "301" or not src.startswith("/"):
+            error(src, "旧路径重复、覆盖正常内容或非永久跳转")
+        if loc.scheme or loc.netloc or loc.path not in pages:
+            error(src, "旧路径未直接指向有效本站页面")
+        elif loc.fragment and loc.fragment not in pages[loc.path].ids:
+            error(src, "目标页缺少锚点")
+        seen.add(src)
 
 
 def read_publishers():
@@ -301,6 +343,7 @@ def main():
             else:
                 loaders_ok += 1
 
+    check_redirects(pages, error)
     entries = check_sitemap(pages, error)
     count = sum(map(len, problems.values()))
     print(f"稿件 {len(posts)}，故事页 {len(built)}，普通页 {len(pages)}，"

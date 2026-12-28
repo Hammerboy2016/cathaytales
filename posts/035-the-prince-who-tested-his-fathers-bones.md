@@ -2,6 +2,7 @@
 title: "The Prince Who Tested a Dead Emperor’s Bones with His Own Blood"
 slug: "the-prince-who-tested-his-fathers-bones"
 date: "2026-06-18"
+updated: "2026-12-29"
 series: "xiyuan"
 author: 'Cathay Tales'
 volume: "Nan Shi, juan 53 · Xi Yuan Ji Lu, juan 3, section 17 (验骨)"

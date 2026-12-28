@@ -2,6 +2,7 @@
 title: "Judge Lu (陆判) — A Strange Tale from Pu Songling’s Liaozhai"
 slug: "the-hell-judge-who-came-over-for-drinks"
 date: "2026-06-17"
+updated: "2026-12-29"
 series: "liaozhai"
 volume: "Liaozhai Zhiyi (聊斋志异) — Volume II"
 tale_number: 33

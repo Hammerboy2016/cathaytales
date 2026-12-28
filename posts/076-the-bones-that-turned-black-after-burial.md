@@ -9,6 +9,7 @@ volume: "Volume IV — On Poisoning (服毒) & Volume III — Verifying Bones (�
 chapter: "Section 28, 服毒 · Section 17, 验骨"
 tale_number: 76
 date: "2026-07-31"
+updated: "2026-12-29"
 tags: ["Song dynasty","Song Ci","forensic history","poison","historical fiction","exhumation","archaeology"]
 slug: "the-bones-that-turned-black-after-burial"
 seo_description: "An imagined inquest inspired by Song Ci’s account of dark bones, with a translation of his text and a look at what else can stain buried bone."

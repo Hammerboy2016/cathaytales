@@ -2,6 +2,7 @@
 title: "The Bruise That Went Soft Under the Magistrate’s Thumb"
 slug: "the-bruise-that-went-soft-under-the-magistrates-thumb"
 date: "2026-10-05"
+updated: "2026-12-29"
 series: "xiyuan"
 author: 'Cathay Tales'
 source_book: "司马光《涑水记闻》卷十四 · 郑克《折狱龟鉴》卷六 · 桂万荣《棠阴比事》李公验榉"

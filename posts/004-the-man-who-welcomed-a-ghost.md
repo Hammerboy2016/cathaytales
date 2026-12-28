@@ -2,6 +2,7 @@
 title: "The Scholar Who Welcomed a Ghost"
 slug: "the-man-who-welcomed-a-ghost"
 date: "2026-06-05"
+updated: "2026-12-29"
 series: "yuewei"
 volume: "Luanyang Xiaoxia Lu (Part VI)"
 tale_number: 4

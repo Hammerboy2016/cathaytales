@@ -2,6 +2,7 @@
 title: "Fifteen Strings of Cash and the Wrongful Execution of Cui Ning"
 slug: "the-fifteen-strings-of-cash"
 date: "2026-06-14"
+updated: "2026-12-29"
 series: "sanyan"
 volume: "Xing Shi Heng Yan (醒世恒言) — Stories to Awaken the World, Volume 33"
 tale_number: 33
