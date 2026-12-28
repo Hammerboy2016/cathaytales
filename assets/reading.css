@@ -101,6 +101,21 @@ body{overflow-wrap:anywhere}
 .library .hubs-section-lead {text-align:left;margin:12px 0 24px}
 .library .subscribe-section {max-width:720px;margin:24px auto}
 .library .subscribe-section h2 {text-align:center}
+.tip-jar .kofi-btn {padding-inline:14px;font:500 14px/1.5 var(--font-sans);background:#913624;box-shadow:none}
+.tip-jar .kofi-btn:hover {background:#70281b;box-shadow:none}
+.library .rss-option {font:14px/1.6 var(--font-sans);margin:15px auto 28px}
+.rss-option a {color:var(--color-accent);text-underline-offset:3px}
+.library .beehiiv-embed {max-width:560px;border-radius:5px;background:#fff}
+.library .beehiiv-embed iframe {display:block}
+@media(max-width:540px) {
+  /* The embedded form reserves 80px of blank space on both sides. */
+  .library .beehiiv-embed {overflow:hidden}
+  .library .beehiiv-embed iframe {width:calc(100% + 128px)!important;max-width:none!important;margin-inline:-64px!important}
+}
+@media(max-width:350px) {
+  .library .beehiiv-embed {margin-inline:-10px}
+  .tip-jar .kofi-btn {padding-inline:8px;font-size:13px}
+}
 .lost {text-align:center;padding-block:12vh}
 .lost img {border-radius:50%}
 .lost .eyebrow {justify-content:center;margin-top:1rem}
