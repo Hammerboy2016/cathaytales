@@ -130,5 +130,5 @@ Selected passages in simplified characters, with punctuation for this edition. [
 
 - [The Mother Whose Body Had Never Given Birth](/posts/the-mother-whose-body-had-never-given-birth) follows a family dispute into a merchant’s courtyard.
 - [The Red Umbrella That Made Old Bones Speak](/posts/the-red-umbrella-that-made-old-bones-speak) explores another passage from the section on bones.
-- [The Flies That Pointed to the Killer](/posts/the-flies-that-pointed-to-the-killer) turns to an anonymous examiner and a row of sickles.
+- [The Flies and the Sickle in Song Ci’s Book of Inquests](/posts/the-flies-that-pointed-to-the-killer) — Before the examiner sees a single sickle, what does the widow tell him in private?
 - [The Pillow That Dreamed a Lifetime](/posts/the-pillow-that-dreamed-a-lifetime) gives a young man another life in a dream.

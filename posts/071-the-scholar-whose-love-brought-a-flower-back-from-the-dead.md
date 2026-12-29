@@ -266,10 +266,5 @@ The monks said nothing. They tended the garden.
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Lover Who Came Back for One Night: A Tang Dynasty Ghost Story](/posts/the-lover-who-came-back-for-one-night) — another tale of love across boundaries
-- [The Tavern Daughter Who Came Back from Her Grave: A Northern Song Ghost Love Story](/posts/the-tavern-daughter-who-came-back-from-her-grave) — a romance that treats death as a minor inconvenience
-- [The Princess Who Came Back for Three Days: A Spring and Autumn Era Ghost Story](/posts/the-princess-who-came-back-for-three-days) — where devotion outlasts the body that held it
-- [The Fox Girl Who Laughed at Everything: A Qing Dynasty Ghost Story](/posts/the-fox-girl-who-laughed-at-everything) — a fox tale that resists the easy moral
-- [The Two-Hundred-Year-Old Fox Who Refused to Seduce: A Qing Dynasty Ghost Story](/posts/the-two-hundred-year-old-fox-who-refused-to-seduce) — proof that the fox in Chinese fiction is philosopher, not monster
+- One uprooted peony brings Huang to tears. When a whole garden is wrecked in [The Old Gardener and the Flower Spirits](/posts/the-old-gardener-and-the-flower-spirits), the flowers have a say in what happens next.
+- For a livelier argument about who should own a flower, meet [Huang Ying](/posts/the-chrysanthemum-wife-who-sold-flowers-and-kept-her-name). Her husband loves chrysanthemums and hates the idea of selling one.

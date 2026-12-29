@@ -71,17 +71,11 @@ Ji Yun adds: *This tale comes close to another fox story I recorded earlier. But
 
 ## Translator's Reflection
 
-When I first read this, I assumed it was going to be a horror story. A fox who loved her husband to death, living by his grave, knocking on doors in the mountains — that is exactly how the bad ones start in Chinese tales. I was waiting for the trap to spring.
+Before the young woman tells the couple who she is, she gives them the seats of honor. She bows, remains standing and hurries the servants along with dinner. By the time she calls them 翁姑, her husband’s parents, she has already shown them where they stand in her household.
 
-It never sprang. She really was just sorry.
+Six or seven years later, when she orders a coffin, the couple have to ask her a second time to explain herself. She takes them to see the black fox on the bed. They can lift it like a leaf. They can tap it and hear it ring.
 
-The thing that surprised me is that the parents *also* expected the trap. They demand to know who she is, she confesses, they are terrified — and only then, slowly, do they decide she means it. The story makes room for their suspicion. Nobody here is naive. The fox is not being trusted because the parents are gullible; she is being trusted because they watched her for a few hours and decided she was real.
-
-I had to look up *解形证果* — the term the fox uses for her own ascension. It turns out to be a Daoist technicality: most aspiring immortals were expected to spend decades cultivating an inner elixir before they could shed their bodies. She skips that step entirely. Years of serving two grieving old strangers are accepted as the equivalent of a lifetime of meditation. I don't think that idea has a clean equivalent in the religion I grew up around.
-
-The line I keep turning over is Ji Yun's last one. He says somewhere else in the collection he recorded another fox who *also* did good deeds — but with an angle, with something to gain. That one barely escaped punishment. This one had no angle. She wasn't even trying to become an immortal; she was trying to apologize to a dead man she loved. The reward came because she wasn't asking for one.
-
-That one wrecked me a little. Most of what I do has an angle — even the kind things. I'd love to say I could serve two strangers for seven years with nothing in it for me, but honestly? I'm not sure I could. She did. And the universe noticed.
+What becomes of the family after that marvel? They rent a house. The young woman has a new post on Mount Tai, and nobody sees her anymore. The couple still have everything they need. The little phrase 供养仍如初, “her care for them continued exactly as before,” takes us all the way back to the first dinner.
 
 ---
 
@@ -127,10 +121,5 @@ The closing line of this tale refers obliquely to another fox story Ji Yun had r
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Two-Hundred-Year-Old Fox Who Refused to Seduce: A Qing Dynasty Ghost Story](/posts/the-two-hundred-year-old-fox-who-refused-to-seduce) — another tale of a fox who out-humans the humans
-- [The Fox Girl Who Laughed at Everything: A Qing Dynasty Ghost Story](/posts/the-fox-girl-who-laughed-at-everything) — a shapeshifter story where the transformation is emotional, not physical
-- [The Fox Wife Whose Pranks Cured a Fool: A Qing Dynasty Story of Xiao Cui and Wang Yuanfeng](/posts/the-fox-wife-whose-pranks-cured-a-fool) — where the fox spirit is the most honest character in the room
-- [The Pedant Whose Ghost Friend Saw No Light: A Qing Dynasty Ghost Story](/posts/the-pedant-whose-ghost-friend-saw-no-light) — a karmic puzzle where the answer is quieter than you'd expect
-- [The Friend Who Forgot How to Leave: A Qing Dynasty Ghost Story](/posts/the-friend-who-forgot-how-to-leave) — an encounter that blurs the line between haunting and hospitality
+- [Nie Xiaoqian](/posts/nie-xiaoqian-the-ghost-bride) — The fox takes in her husband’s parents. Can a ghost find a place in a family by helping an exhausted mother?
+- [The Two-Hundred-Year-Old Fox](/posts/the-two-hundred-year-old-fox-who-refused-to-seduce) — The widow blames herself for her husband’s death. Another fox warns a young man what loving her kind can cost.

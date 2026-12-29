@@ -244,10 +244,5 @@ This story is one of the quietest and most devastating things Pu Songling ever w
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Scholar Whose Love Brought a Flower Back From the Dead](/posts/the-scholar-whose-love-brought-a-flower-back-from-the-dead) — another Liaozhai flower-spirit story, about a white peony and the red camellia that stayed
-- [The Fox Wife Whose Pranks Cured a Fool](/posts/the-fox-wife-whose-pranks-cured-a-fool) — a Liaozhai retelling about a fox wife who fixes a family and then leaves
-- [The Fox Bride and the Stolen Cup](/posts/the-fox-bride-and-the-stolen-cup) — a fox-spirit marriage that ends differently
-- [The Two-Hundred-Year-Old Fox Who Refused to Seduce](/posts/the-two-hundred-year-old-fox-who-refused-to-seduce) — a Qing tale about a spirit who chose virtue over instinct
-- [The Young Monk Who Could Not Forget the Tiger](/posts/the-young-monk-who-could-not-forget-the-tiger) — a story about the thing you cannot let go of
+- Ge Jin’s husband wants to know where she comes from. [Huang Ying’s husband](/posts/the-chrysanthemum-wife-who-sold-flowers-and-kept-her-name) wants to know how she can bear to sell chrysanthemums. Both men marry into extraordinary gardens.
+- How much should a lover ask? At the end of [The Fox Woman Who Kept Her Vow](/posts/the-fox-woman-who-kept-her-vow), the storyteller faults Zheng for asking too little.

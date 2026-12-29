@@ -461,9 +461,5 @@ One last note. The new old gentleman who walks in at the end of the chapter, in 
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Young Monk Who Could Not Forget the Tiger: A Qing Dynasty Ghost Story](/posts/the-young-monk-who-could-not-forget-the-tiger) — a Taoist miracle that is also a riddle
-- [The Country Where Men Bound Their Feet: A Qing Dynasty Satire](/posts/the-country-where-men-bound-their-feet) — where the Taoist sage is less wizard than mirror
-- [The Pillow That Dreamed a Lifetime in a Bowl of Millet: A Tang Dynasty Tale of Borrowed Glory](/posts/the-pillow-that-dreamed-a-lifetime) — a tale of supernatural wit that exposes a very human failing
-- [The Ghost Who Kept Her Lover Alive on Purpose: A Qing Dynasty Ghost Story](/posts/the-ghost-who-kept-her-lover-alive) — a love story in which the grave is a threshold, not a wall
+- After trying to order a drink in classical Chinese, Lin Zhiyang reaches [The Country with No Bowels](/posts/the-country-with-no-bowels), where even the customs officers eat on duty.
+- A student finds an unexpected reading lamp in [The Scholar Who Welcomed a Ghost](/posts/the-man-who-welcomed-a-ghost). His candle has just gone out when two bright eyes appear in the wall.

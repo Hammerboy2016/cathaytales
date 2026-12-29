@@ -241,9 +241,5 @@ The most historically significant passage in this chapter is not the comedy mark
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Curly-Bearded Stranger: A Tang Dynasty Folktale of Three Heroes](/posts/the-curly-bearded-stranger) — a Taoist miracle that is also a riddle
-- [The Country Where Everyone Wore a Mask Over the Back of Their Head: A Qing Dynasty Satire](/posts/the-country-of-two-faces) — where the Taoist sage is less wizard than mirror
-- [The Country Where Even the Tavern Boys Spoke Classical Chinese: A Qing Dynasty Satire](/posts/the-country-where-the-tavern-boys-spoke-classical-chinese) — a tale of supernatural wit that exposes a very human failing
-- [The Silver Needle That Turned Black: A 13th-Century Chinese Poison Test](/posts/the-silver-needle-that-turned-black) — a karmic puzzle where the answer is quieter than you'd expect
+- [The Country of Two Faces](/posts/the-country-of-two-faces) — After a market full of courteous strangers, see how quickly the welcome changes when two travellers swap clothes.
+- [The Country Where Men Bound Their Feet](/posts/the-country-where-men-bound-their-feet) — A buyer tries to raise the price here. Elsewhere Lin goes ashore to sell cosmetics and catches a ruler’s eye.

@@ -23,10 +23,6 @@ seo_description: "A classical Chinese ghost story by Ji Yun, translated: a Qing 
 
 ---
 
-> **[Hook]** A Qing fox-hunter is out in the cemetery at night with his fire and his net, hunting in the standard way of the trade. Something comes up out of one of the tombs. It is not a fox. It is a man in a scholar's square cap and the long student gown, who lets out a piercing whistle — *the* sound, Ji Yun helpfully glosses, *that ancient texts identify as a ghost's voice*. From every direction the foxes come running. The hunter, suddenly outnumbered and outranked, scrambles up the tallest tree he can find. The scholar-ghost nods politely to his foxes and tells them to saw the tree down.
-
----
-
 ## The Story
 
 ### The Hunter's Profession
@@ -147,10 +143,5 @@ I find that strangely cheering.
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Two-Hundred-Year-Old Fox Who Refused to Seduce: A Qing Dynasty Ghost Story](/posts/the-two-hundred-year-old-fox-who-refused-to-seduce) — another tale of a fox who out-humans the humans
-- [The Fox Wife Whose Pranks Cured a Fool: A Qing Dynasty Story of Xiao Cui and Wang Yuanfeng](/posts/the-fox-wife-whose-pranks-cured-a-fool) — a shapeshifter story where the transformation is emotional, not physical
-- [The Fox Widow Who Raised Her In-Laws: A Qing Dynasty Ghost Story](/posts/the-fox-wife-who-raised-her-in-laws) — where the fox spirit is the most honest character in the room
-- [The Ghost Who Kept Her Lover Alive on Purpose: A Qing Dynasty Ghost Story](/posts/the-ghost-who-kept-her-lover-alive) — a love story in which the grave is a threshold, not a wall
-- [The Couple Who Became Mandarin Ducks: A Warring States Love Tragedy](/posts/the-couple-who-became-mandarin-ducks) — proof that in these texts, grief is just love with nowhere to go
+- Another man spends the night up a tree in [The Sheep-Trader Who Slept Above a Green-Haired Corpse](/posts/the-sheep-trader-who-slept-above-a-green-haired-corpse). At daybreak he goes looking for what chased him there.
+- The fox hunter wants the ghost to go away. [Jiang Sanmang](/posts/the-ghost-hunter-who-caught-nothing) takes a rope to the graveyard and hopes to bring one home.

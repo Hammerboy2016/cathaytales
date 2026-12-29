@@ -304,12 +304,8 @@ Every translation of this tale has to decide what to do with the ending, where L
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Pillow That Dreamed a Lifetime: A Tang Dynasty Tale of Borrowed Glory](/posts/the-pillow-that-dreamed-a-lifetime) — Shen Jiji's millet dream, the other half of the founding pair, and the same joke told with a gentler hand
-- [The Curly-Bearded Stranger: A Tang Tale of the Man Who Gave Away an Empire](/posts/the-curly-bearded-stranger) — the Tang chuanqi of ambition at full scale, where the dream is a throne and the dreamer walks away from it
-- [The Spendthrift Who Almost Became an Immortal: A Tang Tale of the Alchemist's Test](/posts/the-spendthrift-who-almost-became-an-immortal) — the same dynasty, the same question about what a life is worth, and a much crueller examiner
-- [The Soul That Walked Out the Door: A Tang Tale of a Lover Who Left Her Body Behind](/posts/the-soul-that-walked-out-the-door) — another Tang world that is real for exactly as long as it is believed in
+- Chunyu Fen measures a career by the wine left in his cup. In [The Pillow Dream at Handan](/posts/the-pillow-that-dreamed-a-lifetime), keep an eye on the millet cooking at the inn.
+- For a different end to a dream of power, watch [The Curly-Bearded Stranger](/posts/the-curly-bearded-stranger) size up the young Li Shimin and walk away from a throne.
 
 ---
 

@@ -164,10 +164,5 @@ And the senior clerk's deduction — *a ghost has form but no substance; it shou
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Jade Guanyin Who Chose to Die: A Southern Song Ghost Story](/posts/the-jade-guanyin-who-chose-to-die) — a ghost story that refuses the happy ending
-- [The Old Man Who Slept in His Own Coffin: A Qing Dynasty Ghost Story](/posts/the-old-man-who-slept-in-his-own-coffin) — where the haunting is less about the ghost and more about the witness
-- [The Fox That Feared a Peasant Maid: A Qing Dynasty Ghost Story](/posts/the-fox-that-feared-a-peasant-maid) — a tale of supernatural persistence that feels strangely domestic
-- [The Night the Foxes Tried to Saw Down a Tree: A Qing Dynasty Ghost Story](/posts/the-night-the-foxes-tried-to-saw-down-a-tree) — a fox tale that resists the easy moral
-- [The Fisherman Who Drank with a Drowning Ghost: A Qing Dynasty Ghost Story](/posts/the-fisherman-who-drank-with-a-ghost) — proof that in these texts, grief is just love with nowhere to go
+- [The Flies and the Sickle](/posts/the-flies-that-pointed-to-the-killer) — A trail of mud changes one verdict. In another murder inquiry, watch where the flies settle.
+- [The Fox Who Stole Dinner](/posts/the-fox-who-stole-dinner) — The clerk looks for mud on the roof. Guests who suspect their host of inventing a fox go straight to the kitchen.

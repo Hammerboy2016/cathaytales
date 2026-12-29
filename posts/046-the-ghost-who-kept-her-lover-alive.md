@@ -61,19 +61,11 @@ The scholar shook for a long time. He went to the distant province. He worked. H
 
 ## Translator's Reflection
 
-The first time I read this story I thought it was about the ending — the hair coming down, the tongue, the wail. That is the image Ji Yun puts last, and that is the image every Chinese reader remembers when they remember this story. But on the second reading I realized that the ending is not the point. The point is the seven or eight days.
+The scholar thinks the gap between visits tells him something about the woman’s husband. He could hardly guess that the person whose condition determines when she comes back is himself.
 
-Most ghost-lover stories in the classical tradition follow a pretty fixed shape. The man meets the woman. They fall in love. He gets thin and pale. By the end of the story he is dead, or saved at the last minute by a Daoist with a sword. The ghost is either innocent and tragic (she did not know she was killing him) or knowing and cruel (she knew and did not care). Either way, the story is about the man's body wearing out.
+She lets him in on the secret when he’s about to leave. In her account, seven or eight days give him time to recover what each visit costs him. The two halves of 有剥有复, depletion and recovery, fit neatly into four characters. It takes the couple five or six years to live them out.
 
-Ji Yun's ghost is doing math. She knows the rule. She knows that one night with a ghost strips a measurable amount of yang from a man. She knows that yang regenerates if you give the body time. So she budgets him. She gives him a week to recover. She comes back. She gives him another week. Five years of this, and he is still healthy.
-
-The reason this hit me on the second reading is that it is the first time I have seen the *taking* and the *giving* in a ghost story treated as a kind of accounting problem the ghost herself is solving. She is not a victim of her own nature. She is not a predator who happened to fall in love. She is a creature with a known appetite and an instinct for restraint. The restraint is what she is offering him in place of the substitute soul she was supposed to be taking.
-
-The thing I keep turning over is her last line: *there are very many of us. There are very few of the kind I am. Watch yourself.* Read one way, it is a warning about ghosts. Read another way, it is one of the bleaker descriptions of love I have come across in a Qing text. She is telling him: most people who want something from you will take everything you have. I made a different choice for you. You will not get this lucky twice.
-
-The wail at the end, then, is not the ghost dropping the mask. It is the ghost letting him *see her*, all at once, after five years of being polite. She is saying: this is what I am, this is what I have been choosing not to do, and now I am going. Take it seriously.
-
-The scholar, to his credit, does take it seriously. The story does not say he became a virtuous man. It only says that for the rest of his life he did not look at beautiful strangers. There is, in that one line, the entire weight of what just happened to him.
+Then she lets down her hair and shows him her face as a ghost. Why frighten him now? Listen to what he’s just been told. Other ghosts may be easy to find. One willing to leave him alone for a week may be very hard to find indeed.
 
 ---
 
@@ -142,20 +134,7 @@ That, in *Yuewei*'s house style, is the whole reflection.
 
 </details>
 
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its tenderness and refusal to sentimentalize. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
-
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Courtesan Who Drowned a Fortune to Punish a Coward: A Ming Dynasty Tragedy](/posts/the-courtesan-who-threw-treasures-into-the-river) — another tale of love across boundaries
-- [The Fisherman Who Drank with a Drowning Ghost: A Qing Dynasty Ghost Story](/posts/the-fisherman-who-drank-with-a-ghost) — a romance that treats death as a minor inconvenience
-- [The Boy Who Followed His Soul: A Qing Dynasty Story of Sun Zichu and A Bao](/posts/the-boy-who-followed-his-soul) — where devotion outlasts the body that held it
-- [The Ghost Who Forgot to Vanish: A Qing Dynasty Murder Mystery](/posts/the-ghost-who-forgot-to-vanish) — proof that the scariest ghosts are the ones who sit down and stay
-- [The Three Tricks Every Ghost Has: A Qing Dynasty Ghost Story](/posts/the-three-tricks-every-ghost-has) — an encounter that blurs the line between haunting and hospitality
+- The ghost in [The Fisherman Who Drank with a Drowning Ghost](/posts/the-fisherman-who-drank-with-a-ghost) knows just when his replacement will cross the river. Then he sees who she’s carrying.
+- In [The Two-Hundred-Year-Old Fox Who Refused to Seduce](/posts/the-two-hundred-year-old-fox-who-refused-to-seduce), a young man follows a fox to a grave and gets a warning about what a night together could cost him.

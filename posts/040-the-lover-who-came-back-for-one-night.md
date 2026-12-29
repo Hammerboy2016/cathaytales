@@ -273,10 +273,5 @@ The last line of the tale, as preserved in the *Taiping Guangji*, reads: *"Zhang
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Tavern Daughter Who Came Back from Her Grave: A Northern Song Ghost Love Story](/posts/the-tavern-daughter-who-came-back-from-her-grave) — another tale of love across boundaries
-- [The Fisherman Who Drank with a Drowning Ghost: A Qing Dynasty Ghost Story](/posts/the-fisherman-who-drank-with-a-ghost) — a romance that treats death as a minor inconvenience
-- [The Princess Who Came Back for Three Days: A Spring and Autumn Era Ghost Story](/posts/the-princess-who-came-back-for-three-days) — where devotion outlasts the body that held it
-- [The Killer Who Walked Into His Own Execution: A Tang Dynasty Tale of Honor and Murder](/posts/the-killer-who-walked-into-his-own-execution) — a karmic puzzle where the answer is quieter than you'd expect
-- [The Fox Bride and the Stolen Cup: A Qing Dynasty Ghost Story](/posts/the-fox-bride-and-the-stolen-cup) — proof that the fox in Chinese fiction is philosopher, not monster
+- Another visitor keeps a strict schedule in [The Ghost Who Kept Her Lover Alive on Purpose](/posts/the-ghost-who-kept-her-lover-alive). Why does she make him wait a week between visits?
+- For a reunion promised down to the very day, see who turns up for chicken and millet in [The Friend Who Rode a Thousand Li to a Funeral](/posts/the-friend-who-rode-a-thousand-li-to-a-funeral).

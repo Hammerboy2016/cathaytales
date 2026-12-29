@@ -122,15 +122,13 @@ Those who understood such matters said this: A man's *hún*-soul is gentle and g
 
 ## A Note from the Dark
 
-The first time I read this, I kept waiting for Yuan Mei to tell me what the lesson was. He never does. That's part of why this one keeps me up.
+The dead man has three favors to ask. His mother and wife will need rice. His manuscript needs a printer. The man who sold him writing brushes is still waiting for his money.
 
-Because if you actually sit with what happens — the friend comes back, the friend behaves *exactly* like the friend, the friend says the kind of things a real friend would say (look after my mother, print my book, pay my small debts), the friend even cries at goodbye — and then somewhere between "I have to go" and actually walking out the door, the *person* falls out of the body, and what's left is something that just runs. That's the horror Yuan Mei is interested in. Not the ghost. The hollowing.
+The fourth request comes from the living man. Could his friend stay a little longer?
 
-The folk explanation he tacks on at the end is that humans have two souls: the *hun*, which is gentle and intelligent, and the *po*, which is mute and dumb and animal[^hunpo]. The *hun* came back to settle accounts. When it was done, it left. The *po* stayed behind because it had no idea where else to go, and walking corpses — *jiāngshī*, the things that would later become the green-faced hopping zombies of Chinese horror movies[^jiangshi] — are just *po* with nowhere to be.
+For a moment it works. The visitor has stood up to leave, and now he sits down on the bed again. The next time he stands, getting him to move at all becomes the problem.
 
-What gets me is the texture of the scene before it goes wrong. They sit on the bed and chat. The dead one even cries. If you stopped the story two paragraphs earlier, it would be one of the kindest ghost stories I've read — a man comes back to die properly with his friend. The horror is that the kindness is on a timer, and the timer runs out mid-conversation.
-
-I think this is also Yuan Mei being a little cruel about how grief actually works. The young man is the one who asks him to stay longer. He gets exactly what he wants. He gets to keep his friend for another ten minutes. And those ten minutes are what ruin him.
+The explanation at the end gives names to what has come apart. The *hun* can remember a debt and ask a friend to pay it. The *po* can keep a body moving after the *hun* has gone.[^hunpo] The old account of a walking corpse[^jiangshi] leaves the young man with a particularly cruel choice of words. He has to tell his friend to go while the friend who could have understood him is already gone.
 
 ---
 
@@ -168,10 +166,5 @@ I think this is also Yuan Mei being a little cruel about how grief actually work
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Ghost Who Forgot to Vanish: A Qing Dynasty Murder Mystery](/posts/the-ghost-who-forgot-to-vanish) — a ghost story that refuses the happy ending
-- [The Young Man Who Sold a Ghost at the Market: A Six Dynasties Ghost Story](/posts/the-young-man-who-sold-a-ghost) — where the haunting is less about the ghost and more about the witness
-- [The Teacher Whose Entire Wedding Party Was Dead: A Southern Song Ghost Story](/posts/the-teacher-whose-entire-wedding-party-was-dead) — a tale of supernatural persistence that feels strangely domestic
-- [The Magistrate Who Climbed Down a Well into Hell: A Qing Dynasty Ghost Story](/posts/the-magistrate-who-climbed-down-into-hell) — the afterlife as mirror of the magistrate's courtroom
-- [The Hell Judge Who Came Over for Drinks: A Qing Dynasty Ghost Story](/posts/the-hell-judge-who-came-over-for-drinks) — where death is not an exit but a transfer
+- [The Scholar Who Welcomed a Ghost](/posts/the-man-who-welcomed-a-ghost) — Another pair of students share a bed in a temple. This time the visitor comes through the wall.
+- [The Fisherman Who Drank with a Ghost](/posts/the-fisherman-who-drank-with-a-ghost) — One friend lingers over a farewell. Down by the river, a fisherman keeps buying wine for the next visit.

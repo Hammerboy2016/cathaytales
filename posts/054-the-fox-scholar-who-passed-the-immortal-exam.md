@@ -23,10 +23,6 @@ seo_description: "A classical Chinese ghost story by Yuan Mei, translated: a Qin
 
 ---
 
-> **[Hook]** A Manchu general sits down to read late at night in a locked upper room of his official residence. Something slides in through the gap between window-leaves — flat as a sheet of paper at first, rounding out as it walks. It bows, hands him a calling card, and announces itself as a *xiùcái*[^xiucai] — a licensed scholar. Then it explains that fox spirits, like humans, must sit for an annual examination, and that those who pass are admitted to the Daoist immortality track. The general, by morning, has decided to let the room.
-
----
-
 ## The Story
 
 ### The General in the Upper Room
@@ -37,7 +33,7 @@ Something came in through the crack between the window-leaves.
 
 It came in sideways, the way a person edges through a half-shut door, except that the crack was the width of a knife. Its body was — for the first moment — flat. Flat the way a folded letter is flat. Once inside the room it began to do something with its hands: rubbing its head, rubbing along its arms, rubbing down its legs. The flatness eased out of it. It rounded into a shape. The shape was a man.
 
-He was wearing the square scholar's cap[^fangjin] and the vermilion shoes of a low-ranking civil licentiate. He turned toward Zhao, folded both hands inside his sleeves, and made a deep bow with the longer of the two formal salutes.
+He was wearing the square scholar's cap[^fangjin] and the vermilion shoes of a low-ranking civil licentiate.[^xiucai] He turned toward Zhao, folded both hands inside his sleeves, and made a deep bow with the longer of the two formal salutes.
 
 *"Sir,"* he said. *"This humble scholar is a fox spirit. I have lived here a hundred years. All the previous governors have, by tacit arrangement, permitted my residence. You have now come to use this tower as your reading room. I would not presume to obstruct a high minister of the throne. I have come to ask your instruction."*
 
@@ -91,17 +87,11 @@ The fox, presumably, went back to its hundred-year tenancy. Yuan Mei does not re
 
 ## Translator's Reflection
 
-What I love about this story is how completely Yuan Mei commits to the bureaucracy of it. The fox does not arrive with red eyes glowing in the dark. He arrives with a *résumé*. He has passed an exam. He has tenure. He has a hundred years of undisturbed occupancy. He is, in his own self-understanding, a respectable member of the supernatural civil service.
+How would you know a fox had passed an exam? Zhao first sees the square cap, the red shoes and the bow. By then he’s already seen the effort it takes to get a body into the right shape to wear those clothes.
 
-The first time I read this I assumed the joke was on the fox — that Yuan Mei was poking fun at the absurdity of an examination system extending into the spirit world. But the more I sit with it, the more I think the joke is the other way around. The Qing examination system *was* this bureaucratic. There was a Mount Tai shrine to the Lady of Mount Tai. There were licentiates and degree-holders and wild men. The fox is not an absurdity grafted onto a sensible world. He is the world.
+The fox needs a hundred years, five hundred years and three days for quite different purposes. He’s lived in the tower for a hundred years. By his reckoning, five hundred years of work go into acquiring human form and speech. Three days is how much notice he’d like if Zhao wants him out.
 
-The detail that breaks me is the entry. He doesn't dematerialize through the window. He slides through the *crack between the leaves*, which means he treats the locked window as a permeable surface but still respects its physical geometry. He is flat in transit because the crack is flat. Once inside, he reconstitutes his volume by *rubbing* his head and arms and legs — like someone smoothing out a folded letter to read it. This is one of the strangest and most specific descriptions of shapeshifting I have come across in Chinese fiction. It is mechanical. It is fiddly. It is the work of a creature with limbs and a body, not a being of pure spirit. He has to do it with his hands.
-
-The recruiting pitch at the end is the funniest part. The fox is, transparently, trying to get Zhao to join the cult. He has done the math: a fox has to spend five hundred years learning bird languages before it can even start; Zhao, by virtue of being a literate Han-trained Manchu official, has a thousand-year track that resolves to a couple of centuries. *Sir, you are leaving so much value on the table.* It reads as a sincere offer from a fellow professional in the immortality industry, one who knows a promising candidate when he sees one.
-
-What I keep thinking about is the line *"this scholar will fold itself in and out as it has always done, troubling no one."* That is the negotiating posture of an actual tenant. Yuan Mei has written a haunting in which the haunting comes to the table with a legal argument: prior tenancy, no observed damage, willing to be flexible on hours. The general's response — give him the room — is the response of a man who can recognize, across species lines, an equal in administrative reasoning.
-
-I think that's why this story sticks with me. Other Qing ghost tales scare you. This one *negotiates* with you.
+His best argument for staying might be the one he demonstrates on the way in. A locked window presents no difficulty at all. Zhao can give the fox the run of the place simply by locking up.
 
 ---
 
@@ -137,10 +127,5 @@ I think that's why this story sticks with me. Other Qing ghost tales scare you. 
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Country Where Politeness Killed Business: A Qing Dynasty Satire](/posts/the-country-where-politeness-kills) — a Taoist miracle that is also a riddle
-- [The Young Monk Who Could Not Forget the Tiger: A Qing Dynasty Ghost Story](/posts/the-young-monk-who-could-not-forget-the-tiger) — where the Taoist sage is less wizard than mirror
-- [The Country Where the Teacher Read Every Character Wrong: A Qing Dynasty Satire on Fake Scholars](/posts/the-country-where-the-teacher-read-every-character-wrong) — a tale of supernatural wit that exposes a very human failing
-- [The Skull That Blew Cold Air Through the Mat: A Qing Dynasty Ghost Story](/posts/the-skull-that-blew-cold-air-through-the-mat) — proof that the scariest ghosts are the ones who sit down and stay
-- [The Night the Foxes Tried to Saw Down a Tree: A Qing Dynasty Ghost Story](/posts/the-night-the-foxes-tried-to-saw-down-a-tree) — proof that the fox in Chinese fiction is philosopher, not monster
+- In [The Fox Who Stole Dinner](/posts/the-fox-who-stole-dinner), the candidates are human. A fox has their supper and may already know who’s going to pass.
+- For a look at the questions the gods set, sit beside Song Tao in [The Exam for City God](/posts/the-scholar-who-died-to-take-the-exam). His whole topic fits into eight characters.

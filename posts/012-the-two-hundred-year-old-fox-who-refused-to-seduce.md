@@ -107,10 +107,5 @@ Shuzhou (束州) is an old place name — by Ji Yun's time the settlement was lo
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Fox Bride and the Stolen Cup: A Qing Dynasty Ghost Story](/posts/the-fox-bride-and-the-stolen-cup) — another tale of a fox who out-humans the humans
-- [The Fox Widow Who Raised Her In-Laws: A Qing Dynasty Ghost Story](/posts/the-fox-wife-who-raised-her-in-laws) — a shapeshifter story where the transformation is emotional, not physical
-- [The Fox Girl Who Laughed at Everything: A Qing Dynasty Ghost Story](/posts/the-fox-girl-who-laughed-at-everything) — where the fox spirit is the most honest character in the room
-- [The Ghost Who Kept Her Lover Alive on Purpose: A Qing Dynasty Ghost Story](/posts/the-ghost-who-kept-her-lover-alive) — a love story in which the grave is a threshold, not a wall
-- [The Ghost Who Forgot to Vanish: A Qing Dynasty Murder Mystery](/posts/the-ghost-who-forgot-to-vanish) — an encounter that blurs the line between haunting and hospitality
+- [The Fox Woman Who Kept Her Vow](/posts/the-fox-woman-who-kept-her-vow) — One fox sends a suitor away with a warning. Lady Ren has a question for the man who keeps following her.
+- [The Fox Widow Who Raised Her In-Laws](/posts/the-fox-wife-who-raised-her-in-laws) — What if the fox truly loved the man? A widow tells his parents why she lives beside his grave.

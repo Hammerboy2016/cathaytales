@@ -244,9 +244,5 @@ The beggar with the rainbow cloud is not in the story by accident.
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Country Where the Teacher Read Every Character Wrong: A Qing Dynasty Satire on Fake Scholars](/posts/the-country-where-the-teacher-read-every-character-wrong) — a Taoist miracle that is also a riddle
-- [The Country Where Politeness Killed Business: A Qing Dynasty Satire](/posts/the-country-where-politeness-kills) — where the Taoist sage is less wizard than mirror
-- [The Old Gardener and the Flower Spirits: A Northern Song Tale of Cosmic Justice](/posts/the-old-gardener-and-the-flower-spirits) — a tale of supernatural wit that exposes a very human failing
-- [The Sheep-Trader Who Slept Above a Green-Haired Corpse: A Qing Ghost Story of a Sealed Temple, an Iron-Clawed Thing, and the Magistrate Who Opened the Coffin](/posts/the-sheep-trader-who-slept-above-a-green-haired-corpse) — proof that the scariest ghosts are the ones who sit down and stay
+- Where else can a stranger see your character at a glance? In [the Country with a Hole Through Its Chest](/posts/the-country-with-a-hole-through-its-chest), Lin wonders where the heart could possibly fit.
+- A length of red silk can hide a black cloud. In [The Pedant Whose Ghost Friend Saw No Light](/posts/the-pedant-whose-ghost-friend-saw-no-light), a dead friend can see straight through a scholar’s ribs.

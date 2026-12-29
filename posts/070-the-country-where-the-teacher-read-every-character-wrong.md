@@ -299,9 +299,5 @@ The medicine beast is not in the story by accident.
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Silence That Was Worth Three Fortunes: A Tang Dynasty Tale of an Immortal's Test](/posts/the-silence-that-was-worth-three-fortunes) — a Taoist miracle that is also a riddle
-- [The Old Gardener and the Flower Spirits: A Northern Song Tale of Cosmic Justice](/posts/the-old-gardener-and-the-flower-spirits) — where the Taoist sage is less wizard than mirror
-- [The Country Where Two Schoolgirls Made the Old Scholar Sweat: A Qing Dynasty Satire](/posts/the-country-where-girls-quoted-the-classics) — a tale of supernatural wit that exposes a very human failing
-- [The Couple Who Became Mandarin Ducks: A Warring States Love Tragedy](/posts/the-couple-who-became-mandarin-ducks) — a love story in which the grave is a threshold, not a wall
+- After the teacher’s disastrous reading of Mencius, let [two schoolgirls](/posts/the-country-where-girls-quoted-the-classics) take the floor. Their question about rhyme puts the visiting scholars on the spot.
+- The teacher’s pupils give him away by reading aloud. In [The Pedant Whose Ghost Friend Saw No Light](/posts/the-pedant-whose-ghost-friend-saw-no-light), a schoolmaster gives himself away in his sleep.

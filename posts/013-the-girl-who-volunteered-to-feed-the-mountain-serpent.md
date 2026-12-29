@@ -183,10 +183,5 @@ A folk song commemorating Li Ji is said to have survived in the Fujian highlands
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Friend Who Forgot How to Leave: A Qing Dynasty Ghost Story](/posts/the-friend-who-forgot-how-to-leave) — a ghost story that refuses the happy ending
-- [The Young Man Who Sold a Ghost at the Market: A Six Dynasties Ghost Story](/posts/the-young-man-who-sold-a-ghost) — where the haunting is less about the ghost and more about the witness
-- [The Three Tricks Every Ghost Has: A Qing Dynasty Ghost Story](/posts/the-three-tricks-every-ghost-has) — a tale of supernatural persistence that feels strangely domestic
-- [The Husband Who Broke a Three-Year Promise: A Han Dynasty Ghost Story](/posts/the-husband-who-broke-the-three-year-promise) — a love story in which the grave is a threshold, not a wall
-- [The Clerk Whose Wife Came Down from Heaven: A Wei Dynasty Immortal-Marriage Tale](/posts/the-clerk-whose-wife-came-down-from-heaven) — proof that in these texts, grief is just love with nowhere to go
+- [The Magistrate Who Climbed Down a Well](/posts/the-magistrate-who-climbed-down-into-hell) — Li Ji takes a sword to the serpent’s cave. A magistrate asks for a rope to go and bargain with the dead.
+- [The Cricket](/posts/the-cricket-that-cost-a-boy-his-soul) — The serpent demands a girl each year. The court wants a cricket. Both demands put a child in danger.

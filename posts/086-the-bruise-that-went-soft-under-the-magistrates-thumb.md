@@ -129,7 +129,7 @@ The title imagines the magistrate’s thumb. The texts say 指, “finger,” an
 
 ## Related Tales
 
-- [The Flies That Pointed to the Killer](/posts/the-flies-that-pointed-to-the-killer)
+- [The Flies and the Sickle in Song Ci’s Book of Inquests](/posts/the-flies-that-pointed-to-the-killer) — Why does the examiner ask the crowd to stand back when he questions the widow?
 - [The Mother Whose Body Had Never Given Birth](/posts/the-mother-whose-body-had-never-given-birth)
 - [The Hanged Man Whose Rope Mark Went the Wrong Way](/posts/the-hanged-man-whose-rope-mark-went-the-wrong-way)
 - [The Burned Body Whose Throat Held No Smoke](/posts/the-burned-body-whose-throat-held-no-smoke)

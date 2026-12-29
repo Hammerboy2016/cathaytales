@@ -23,10 +23,6 @@ seo_description: "A classical Chinese tale by Shen Yazhi, translated: a Tang kni
 
 ---
 
-> **[Hook]** A Tang knight-errant seduces another man's wife. The husband — drunk, asleep, oblivious — has come home unexpectedly. The lover hides behind the bedroom door. The husband's headcloth has fallen on the pillow, next to his sword. The lover signals the wife to fetch the headcloth. She fetches the sword. She hands it to him handle-first. He looks at her for a long moment. Then he uses it on her, picks up the headcloth, and walks out. The next morning, the husband is dragged off to be executed for his wife's murder. A thousand people gather at the execution ground to watch. One of them is the man who actually did it.
-
----
-
 ## The Story
 
 ### The Brawler from Wei
@@ -206,20 +202,7 @@ The last thing I want to flag is what Shen Yazhi *doesn't* tell us. The wife has
 
 </details>
 
-## Translator's Note
-
-This tale from the Tang dynasty *chuanqi* tradition has always struck me for its moral clarity and narrative restraint. Tang dynasty prose has a cinematic economy that modern short fiction still envies — every clause carries weight.
-
-— *Wang Cai*
-
-
-
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [A Pig That Hated Only One Man: A Qing Dynasty Ghost Story](/posts/the-pig-and-the-old-man) — a story of karmic debt that refuses simple justice
-- [The Silver Needle That Turned Black: A 13th-Century Chinese Poison Test](/posts/the-silver-needle-that-turned-black) — a tale where retribution arrives from an unexpected quarter
-- [The Fifteen Strings of Cash: A Joke That Killed Four People](/posts/the-fifteen-strings-of-cash) — proof that karma in these texts is never mechanical
-- [The Soul That Walked Out the Door: A Tang Dynasty Ghost Story](/posts/the-soul-that-walked-out-the-door) — a love story in which the grave is a threshold, not a wall
-- [The Beauty Wearing a Painted Skin: A Qing Dynasty Ghost Story](/posts/the-painted-skin) — an encounter that blurs the line between haunting and hospitality
+- What if no one steps forward in time? A traveler carries just the wrong sum of money in [Fifteen Strings of Cash and the Wrongful Execution of Cui Ning](/posts/the-fifteen-strings-of-cash).
+- Watch the gap between a man claiming a weapon and confessing to murder in [The Flies and the Sickle in Song Ci’s Book of Inquests](/posts/the-flies-that-pointed-to-the-killer).

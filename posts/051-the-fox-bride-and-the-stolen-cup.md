@@ -1,208 +1,193 @@
 ---
-title: "The Fox Bride and the Stolen Cup: A Qing Dynasty Ghost Story"
+title: "The Fox Bride and the Stolen Cup"
 slug: "the-fox-bride-and-the-stolen-cup"
 date: "2026-06-26"
+updated: "2026-12-29"
 series: "liaozhai"
+source_book: "Liaozhai Zhiyi (聊斋志异)"
 volume: "Liaozhai Zhiyi (聊斋志异) — Volume I"
 tale_number: 51
 title_zh: "狐嫁女"
 hub: "Fox Spirits & Shapeshifters"
 dynasty: "Qing"
-tags: ["ghost story", "fox spirit", "fox wedding", "Qing dynasty", "Pu Songling", "Liaozhai", "Shandong", "Yin Tianguan", "haunted mansion", "classical Chinese tale", "translated"]
-excerpt: "A young scholar in Shandong took a bet to spend the night alone in a derelict mansion that everyone said was haunted. At midnight a fox clan came up the stairs to throw a wedding banquet around his sleeping body. He pretended to be asleep — then quietly slipped one of their golden cups into his sleeve. Ten years later, an old official took out a matching set of seven cups, baffled that the eighth had vanished from a sealed chest."
-seo_description: "A Qing dynasty ghost story by Pu Songling, translated: a scholar pockets a fox clan gold cup at a wedding — its owner appears ten years later."
+tags: ["fox spirit", "fox wedding", "Qing dynasty", "Pu Songling", "Liaozhai", "Licheng", "haunted mansion", "classical Chinese tale"]
+excerpt: "Yin promises to bring back proof that he spent the night in a haunted house. At a fox wedding, he slips a gold cup up his sleeve. Then someone starts counting the cups."
+seo_description: "Read Pu Songling’s fox wedding story in English and Chinese. A guest steals a gold cup to win a bet. At another dinner, he learns who owned it all along."
 ---
 
 # The Fox Bride and the Stolen Cup / 狐嫁女
 
-### *A bet, a haunted mansion, and one piece of evidence the fox clan could not get back*
+*By Pu Songling (蒲松龄) · From [Liaozhai Zhiyi, volume 1](https://zh.wikisource.org/wiki/聊齋志異/第01卷#狐嫁女) · Complete English translation and notes by Cathay Tales with AI assistance.*
 
-*From **Liaozhai Zhiyi** (聊斋志异 · Strange Tales from a Chinese Studio), Volume I*
+When Minister Yin of Licheng was young, he had very little money and plenty of nerve.[^yin]
 
-*By Pu Songling (蒲松龄, 1640–1715) · Translated with annotations*
+An old family in the county owned a great house. Hall after hall stretched over acres of land. So many strange things had been seen there that the place stood abandoned. In time it filled up with weeds. Nobody dared go in even by daylight.
 
----
+One day Yin was drinking with a group of students when one of them said for a joke, “If any man here can spend a night in that house, the rest of us will put on a feast for him.”
 
-> **[Hook]** A young scholar in Shandong was tired of his friends saying the old abandoned mansion was haunted. He bet them dinner that he could sleep there one night alone. Around midnight a whole fox clan came up the stairs to throw a wedding banquet on the floor next to his pretending-to-sleep body. He played dead through the whole ceremony — and on the way out, quietly slipped one of their golden ceremonial cups into his sleeve. Ten years later, the rightful owner of that cup invited him to dinner.
+Yin sprang to his feet. “What’s so hard about that?”
 
----
+He picked up a sleeping mat and set off. The others saw him to the gate.
 
-## The Story
+“We’ll wait here a bit,” they teased. “If you see anything, be sure to yell.”
 
-### The Bet
+Yin laughed. “If there’s a ghost or a fox in there, I’ll catch you one for proof.”
 
-**Yin Tianguan** (殷天官, *a poor young scholar from Licheng in Shandong who would later rise to the Ministry of Personnel — his title* Tianguan, 天官, *refers to that future post; at the time of this story he was nobody*) had two things going for him: he was clever, and he was unusually unafraid of the dark.
+Tall sedge hid the path. The mugwort grew thick as hemp. Luckily the moon was in its first quarter and by its dim yellow light he could just make out the doorways. He felt his way through one courtyard after another until he reached a building at the back.
 
-In his county there was a former great house — a mansion belonging to a once-prominent family that had collapsed generations earlier. The buildings still stood, dozens of *mu* of connected halls and pavilions, but no one lived there. People said strange things happened inside. Servants who had stayed there reported lantern light moving by itself, voices, music. The owners eventually gave up and abandoned it. After enough years the courtyards filled with chest-high weeds and even passers-by would not enter in broad daylight.
+He climbed up onto a terrace. It was so clean and bright and pleasant there that he decided to stay. To the west, a thread of moonlight still clung to the hills.
 
-One evening Yin was drinking with a group of fellow students. Someone, half-joking, said: *"If any one of us could spend a single night in that house, the rest of us will all chip in for a banquet."*
+He sat for a long time. Nothing in the least out of the ordinary happened. Chuckling to himself at the stories people told, he spread his mat on the ground, pillowed his head on a stone and lay looking up at the stars of the Cowherd and the Weaver Girl.
 
-Yin jumped to his feet. *"What's hard about that?"*
+## A living man upstairs
 
-He took a single sleeping mat and walked over.
+The first watch was nearly over. Yin was drifting off to sleep when he heard a clatter of feet coming up the stairs.
 
-His friends followed him to the gate, still half-laughing. *"We'll wait out here a while. If you see anything, scream for us."*
+He feigned sleep and took a sideways peek. A servant dressed in blue was carrying a lotus lantern on a pole. At the sight of Yin the servant started back.
 
-He laughed back. *"If I find a ghost or a fox spirit, I'll catch you one as proof."*
+“There’s a living man up here!”
 
-### Inside
+“Who is it?” someone called from below.
 
-The path through the courtyard was buried in wild sedge[^sedge] and mugwort. The moon was waxing — not bright, but bright enough to make out doorways. He pushed his way through several inner courts and finally reached a rear pavilion, climbed up to the moon-viewing platform[^yuetai] on its upper floor, and found it surprisingly clean and pleasant in the moonlight. He stopped there.
+“I don’t know him.”
 
-To the west, the moon was just sliding behind the hills. He sat for a long time. Nothing happened. He started to quietly congratulate himself: *the rumors are wrong, as I thought*. He spread his mat on the floor, used a stone for a pillow, and lay back looking up at the Cowherd and Weaving Maid stars[^niuwu].
+Presently an old man came up and took a good look at Yin.
 
-Around the end of the first watch[^geng] — roughly between 8 and 9 in the evening — he began to drift toward sleep.
+“Why, it’s Minister Yin. He’s sound asleep. Let’s get on with our business. He’s an easygoing gentleman. Perhaps he won’t take us to task.”
 
-That was when he heard the footsteps coming up the stairs. Many footsteps.
+They filed into the building and flung all the doors open. More and more people came and went. Soon the lamps made the whole upper floor as bright as day.
 
-He half-closed his eyes and watched through his lashes. A servant in dark blue robes came up first, carrying a lotus-shaped lantern. The servant saw him and froze, then backed down a step and called softly to the people behind: *"There's a living person up here."*
+Yin turned over a little and made a show of sneezing and coughing.
 
-A voice from below: *"Who?"*
+Hearing his guest stir, the old man came out and knelt before him.
 
-*"I don't recognize him."*
+“My daughter is to be married tonight. I had no idea we’d be disturbing a gentleman of your standing. I do hope you’ll forgive us.”
 
-Then an old gentleman came up — clearly someone in charge, judging by the deferential silence around him — and walked over to look directly at Yin's face. He studied it for a long moment and said, calmly: *"This is Yin Shangshu*[^shangshu]. *His sleep is deep. Just get on with our business. The young man is generous-spirited — he probably won't make trouble for us."*
+Yin got up and pulled him to his feet. “If only I’d known there was a wedding tonight! I’m ashamed to have come without a gift.”
 
-Yin did not move a muscle. *Yin Shangshu*. The old man had just told everyone that Yin would, decades from now, be a Minister of the imperial court. Yin did not let his face change. He kept his breathing slow.
+“How lucky we are to have you! Your very presence will keep ill fortune away. If you’d do us the kindness of joining us at table, we’d be doubly honored.”
 
-The whole group came up. The doors of the upper hall were thrown open. More and more figures came and went. Within minutes the floor was lit as bright as day.
+Yin was delighted to accept.
 
-### The Wedding
+The rooms inside were splendidly furnished. A woman in her forties came out and bowed.
 
-Yin shifted very slightly, faked a small cough.
+“My wife,” said the old man.
 
-The old gentleman heard him stir. He came outside the door, knelt down on the floor next to Yin's mat, and spoke to him with great formality.
+Yin returned her greeting.
 
-*"This humble person has a daughter — small and unworthy — who is being married off tonight. We did not realize a person of rank was here. Please don't take it as an offense."*
+Suddenly the reed pipes struck up a deafening tune. Someone came running upstairs. “They’re here!”
 
-Yin sat up, took the old man's hand and helped him to his feet. *"I didn't know there was a wedding tonight. I'm embarrassed to have brought no gift."*
+The old man hurried off to meet them. Yin rose to wait.
 
-The old man bowed. *"Your presence here, sir, scatters any malign influence we feared. That alone is gift enough. If you would do us the further honor of sitting with us at the table, our family would be deeply honored."*
+A cluster of gauze lanterns led in the groom, a handsome, graceful young man of seventeen or eighteen. The old man told him to pay his respects to the guest of honor first.
 
-Yin agreed.
+The young man looked at Yin. Yin took on the duties of a master of ceremonies, acting half the part of a host. Then the old man and his son-in-law bowed to each other and everyone sat down.
 
-He stepped inside. The hall had been transformed — silk hangings, lacquer tables, flowers everywhere. A middle-aged woman, perhaps forty, came forward and bowed. The old man introduced her: *"This is my wife."* Yin returned the bow.
+A cloud of women in powder and rouge swept in. Wine and platters of meat came pouring down like rain. Jade bowls and gold cups cast their light across the tables.
 
-Then music broke out — pipes and flutes, very loud — and someone ran up the stairs shouting *"They're here!"* The old man hurried down to meet the wedding party. Yin stood respectfully.
+After several rounds of wine the old man sent a maid to fetch his daughter. The maid said yes and went in. A long time passed. At last the old man went over himself, lifted the curtain and urged them to hurry.
 
-A cluster of red silk lanterns came up the stairs, and in the middle of them the groom — a young man of seventeen or eighteen, handsome, bright-eyed. The old man instructed him to first pay respects to "the honored guest." The boy looked at Yin. Yin, taking on the role of an unofficial best man, returned the courtesy as a half-host. Then the old man and the groom performed the formal exchange of bows. Everyone took their seats.
+Out came the bride surrounded by maids and older women. Her pendants chimed as she walked. The fragrance of musk and orchids filled the air. At her father’s bidding she bowed to the place of honor, then rose and sat beside her mother.
 
-In moments women in powder and rouge came and went like clouds. Wine and dishes appeared in dense mist — jade bowls, golden cups, light reflecting off lacquer tables. After several rounds of toasts the old man called for the women servants: *"Bring our daughter in."* They went, but did not come back. The old man got up, lifted the curtain himself, hurried them. Finally a knot of maids brought the bride out, her pendants and ornaments chiming softly, the scent of musk and orchid pouring off her clothes.
+Yin stole a glance. A kingfisher-blue phoenix in her hair, bright jewels at her ears. He’d never seen such beauty.
 
-The old man told her to bow first to "the honored guest." She did. Then she sat by her mother's side. Yin glanced sideways. *Kingfisher-blue phoenix hair-pins. Earrings of pearl. A face that no description he had ever read had prepared him for.*
+## One cup short
 
-After the bride was seated, someone poured golden wine — into a large golden cup, the kind that could hold several pints[^jue].
+Now they poured wine into a gold cup big enough to hold several *dou*.[^cup]
 
-And Yin, in that moment, had an idea.
+Here, Yin thought, was something he could show his friends.
 
-*This thing. If I could take this back with me. None of them could deny what I saw.*
+He slipped it up his sleeve.
 
-He slid the cup into his sleeve. Then he leaned forward on the table, dropped his head, and pretended to be drunk — heavily, conclusively drunk. Around him the family murmured: *"The gentleman is asleep."*
+Then he leaned on the table, made a fine show of being drunk and slumped over as if asleep.
 
-A short while later the groom announced he was leaving. The music started up again, the wedding party flowed down the stairs and out. Then the old man began clearing the table. He counted the cups. One was missing — a small, particular one. He hunted for it everywhere. He could not find it. Someone whispered: *maybe the sleeping guest.*
+“The gentleman’s had too much,” everyone said.
 
-The old man cut them off sharply: *"Quiet. Don't let him hear."*
+Before long Yin heard the groom take his leave. The pipes blared out again. Down the stairs they all went in a rush.
 
-### Morning
+When the hosts gathered up the drinking vessels, they were one cup short. They hunted high and low. Someone whispered a suspicion about the sleeping guest. The old man hurriedly hushed them up, terrified that Yin might hear.
 
-After a while the noise died down. The hall went quiet inside and out. Yin sat up. No lights — but the smell of perfume and wine still hung thick on all four walls. To the east the sky was already pale. He slipped down the stairs, walked back through the weeds, and reached up his sleeve.
+Yin waited until all was quiet inside and out before he got up. The lights had gone out. The whole place still smelled of face powder and wine.
 
-The golden cup was still there.
+The sky was pale in the east. He took his time leaving. He felt inside his sleeve. The gold cup was still there.
 
-At the front gate, his friends were already waiting — they'd guessed he had snuck out late and crept back early to fake the bet. He held up the cup. They stared.
+The students were already waiting at the gate. They suspected he’d slipped out during the night and sneaked back in at dawn.
 
-He told them everything.
+Yin produced the cup. Amid a flurry of startled questions he told them what had happened. They all agreed that a poor scholar could never have owned such a thing. Only then did they believe him.
 
-They passed the cup around. None of them had ever held anything like it. *No poor scholar could possibly own this.* That settled it: they believed him.
+## Seven cups in a chest
 
-### Ten Years Later
+In time Yin earned the *jinshi* degree and took up a post in Feiqiu.[^place] A member of the prominent Zhu family gave a banquet for him and called for a large drinking cup.
 
-Years passed. Yin sat the imperial exam[^jinshi] and passed it. He was appointed magistrate of **Feiqiu** (肥丘, in modern Shandong).
+They waited and waited. No cup.
 
-A local family of standing — surnamed Zhu — invited him to a private banquet. Halfway through the meal the host called for "the great cups." The servants went off and stayed gone too long. A small house-boy came back and whispered something behind the host's hand. The host's face went tight.
+A young servant put a hand to his mouth and whispered to Zhu. Anger flashed across the host’s face.
 
-Then he brought out a single golden cup himself and pressed Yin to drink from it.
+Presently Yin was offered a drink in a gold cup. He looked closely at the shape and the engraved design. Every detail matched the cup he’d taken from the foxes.
 
-Yin looked at it carefully. The shape. The engraved pattern. *Identical.* Not similar — *identical* — to the cup he had taken from the fox wedding ten years before.
+Greatly puzzled, he asked where it had been made.
 
-He kept his face neutral. *"This is unusual workmanship. Where was it made?"*
+“There were eight of them,” said Zhu. “When my father was a high official in the capital he found a fine craftsman and oversaw the work himself. They’re family treasures. We’ve kept them carefully wrapped up for years.
 
-The host answered: *"We had a set of eight. My late father, when he was serving as a court official in the capital, commissioned them from a master craftsman. They've been in the family for generations — sealed in chests, brought out only for honored guests. Since you, sir, were coming, we opened the chest today, and… only seven were there. The eighth is gone. Family servants may have taken it, but the chests have been sealed for ten years and the seals are untouched. We can't explain it."*
+“Today, in honor of your visit, we went to take them out of storage. There were only seven left. I suspected someone in the household of stealing one. But ten years’ worth of dust lay there undisturbed. I can’t make it out.”
 
-Yin smiled. *"Your golden cup has grown wings, then. But a treasure passed down through your family must not be lost. I have one at home that closely resembles this set. Let me send it to you."*
+“Your gold cup must have sprouted wings and flown away,” Yin said with a laugh.[^wings] “Still, it would be a pity to lose a family treasure. I have one very like it. Please let me make you a present of it.”
 
-He went back to his office at the end of the banquet, picked the cup out from where he kept it, and sent it over.
+Back at his offices after the banquet, Yin picked out the cup and sent it straight over.
 
-The host examined the cup. His face changed. He came in person to thank Yin, and asked him directly where it had come from. Yin told him the whole story.
+Zhu examined it in astonishment. He came in person to thank Yin and pressed him to say where it had come from. Yin told him the whole story from beginning to end.
 
-*That,* it was now understood, *was how it had happened. The fox clan can carry things a thousand* li *to where they need them. They cannot, in the end, keep them.*
+Only then did they learn that foxes could whisk things to them from a thousand *li* away, but dared not keep them for good.
 
----
+## Who gets thanked for the stolen cup?
 
-## Translator's Reflection
+At both dinners someone leans in to whisper about a theft. At the wedding the whisper points straight at the sleeping guest. The bride’s father stops it before it can reach his ears. At the second dinner a servant whispers to Zhu, who suspects someone in his own household. The same guest is sitting right there.
 
-The first time I read this I thought it was just a clever party trick of a story — young man slips a cup in his sleeve, walks out, has proof. Funny. Done.
+Then Yin offers to make Zhu a present of his own cup.
 
-It took me a second read to notice that this story has two endings, and the second one is the real one. The boy gets away with the cup. That's the comedy ending — he won the bet. The grown man, ten years later, sits across a table from the *human* family whose chest the fox clan had been quietly raiding for a decade, and realizes something colder: the supernatural in this story is not a special effect. It's a layer of the actual world, running alongside the human one, borrowing real objects from real households whenever it needs to throw a wedding.
+There’s a little joke in the word “present.” When Yin first meets the bride’s father, he apologizes for turning up without a wedding gift. He leaves with a gold cup. When he finally gives a gift, the man who thanks him is the man it belonged to all along.
 
-The fox clan in Pu Songling's universe is not a metaphor. They live in your abandoned buildings. They watch your career trajectory before you do — the old fox calls Yin "Yin Shangshu" before Yin has even passed his exam, casually, the way one might recognize a politician at a restaurant. They borrow your great-grandfather's golden cups. They cannot keep them.
+What about the ten years? That’s how long the dust on the storage chest has lain undisturbed. Pu gives us no date for the wedding. We know exactly how many cups Zhu found and how many he expected. We never hear whether Yin’s friends paid up with the feast they owed him.
 
-That last detail is what I keep turning over. *They cannot keep them.* Why? The story doesn't say. But the implication is structural — there's a rule. Foxes can move objects across great distances, can host parties, can read your future. But the cup belongs to the Zhu family. And by some law not stated, the cup eventually has to find its way back. The supernatural touches things; it does not own them.
+*In [The Fox Who Stole Dinner](/posts/the-fox-who-stole-dinner), the fox takes the whole meal and leaves the dishes behind. For another visitor who comes away from a night in a mysterious house with a story to check at daybreak, read [The Fox Woman Who Kept Her Vow](/posts/the-fox-woman-who-kept-her-vow).*
 
-I also love what Pu Songling does *not* do here. There's no moral. Yin doesn't get punished for stealing the cup. The foxes don't get punished for throwing the party. The Zhu family isn't punished for being haunted without knowing it. Nobody dies. Nobody is cursed. The story just ends, neatly, with everyone shaking hands and a piece of evidence quietly returning to its rightful chest.
+[^yin]: Yin is his surname. [*Tianguan* (天官)](https://dict.revised.moe.edu.tw/dictView.jsp?ID=53028&la=0&powerMode=0) is a title for the Minister of Personnel. Pu uses it in the opening line. The old man calls him 殷尚书, “Minister Yin,” well before we hear of Yin’s success in the examinations.
 
-What I'm left with is the image of the old fox crouched on the floor next to a stranger's sleeping body, apologizing for the inconvenience.
+[^cup]: 斗 (*dou*) is a measure of capacity. The Chinese says 数斗, several measures. Keep that enormous cup in mind as you watch it disappear up a sleeve.
 
-That's the part of Chinese ghost stories that's hardest to translate. Western ghost stories assume the supernatural is *trespassing*. In Pu Songling, the supernatural is a neighbor. A neighbor who would rather you didn't notice them, but who will, if you wake up at the wrong moment, kneel down and properly explain.
+[^place]: 历城, Licheng, is Yin’s home. 肥丘, Feiqiu, is the name Pu gives the place of his later posting. The change of place comes in a single sentence, just before the change of host.
 
----
-
-[^sedge]: 长莎 (*cháng shā*) is a tall coarse grass that grows shoulder-high in abandoned ground. Combined with mugwort (蒿艾), it's Pu Songling's standard shorthand for *nobody has cleared this path in years* — a visual signal to a Qing reader that you are about to walk into an event.
-
-[^yuetai]: 月台 (*yuètái*, "moon platform") was an open terrace on the upper floor or front of a hall, designed for viewing the moon and breezes. By Pu's time it was almost a status symbol — only larger compounds had them — which sharpens the contrast: this mansion was once important enough to have one, and is now empty enough that a poor scholar can sleep on it for free.
-
-[^niuwu]: The 牛女 (*Niú Nǚ*, "Cowherd and Weaving Maid") are the two stars on opposite sides of the Milky Way in the Chinese folk legend of star-crossed lovers separated by the heavens, allowed to meet only once a year on the seventh night of the seventh month. Yin Tianguan, lying on his back in a haunted house, is gazing at the most famous "marriage across an uncrossable gap" in Chinese mythology — which is a nice little authorial wink, given that he is about to be invited to a wedding between non-human beings inside a building no living person enters.
-
-[^geng]: One *gēng* (更) is a two-hour watch of the Chinese night. The first *gēng* runs roughly from 7 to 9 PM, so "the end of the first watch" places the haunting at about 9 PM — late but not yet deep night, the hour at which Qing readers would expect their fox stories to begin.
-
-[^shangshu]: 尚书 (*Shàngshū*) was the most senior bureaucratic post in a Ming–Qing ministry — roughly *Minister of State*. The old fox is not flattering Yin Tianguan; he's reading the future tense.
-
-[^jue]: 爵 (*jué*) was originally a three-legged ceremonial bronze drinking vessel from the Shang and Zhou dynasties, used in ancestral and wedding rites. By Pu Songling's day the word had become a polite, antiquarian term for "ceremonial cup" — calling a wedding cup a 金爵 (*gold* jué) frames the fox wedding as a deeply traditional rite, not a folk one. It is also why the cup is large enough to fit comfortably inside a man's sleeve.
-
-[^jinshi]: 进士 (*jìnshì*) was the highest examination degree in late imperial China, attained by passing the metropolitan exam in the capital. A *jìnshì* was eligible for direct appointment to office — which is why, in the very next sentence, Yin is suddenly a magistrate.
+[^wings]: 羽化 can suggest an ascent to immortality. As Yin jokes about a cup flying off, he knows just how it got out of the wedding hall.
 
 <details class="original-text">
-<summary>📜 Original Text in Classical Chinese · 文言原文</summary>
+<summary>Read the complete Chinese text · 蒲松龄《聊斋志异》卷一〈狐嫁女〉</summary>
 
 > 历城殷天官，少贫，有胆略。邑有故家之第，广数十亩，楼宇连亘。常见怪异，以故废无居人。久之蓬蒿渐满，白昼亦无敢入者。会公与诸生饮，或戏云：「有能寄此一宿者，共醵为筵。」公跃起曰：「是亦何难！」携一席往。众送诸门，戏曰：「吾等暂候之，如有所见，当急号。」公笑云：「有鬼狐当捉证耳。」
 >
-> 遂入，见长莎蔽径，蒿艾如麻。时值上弦，幸月色昏黄，门户可辨。摩娑数进，始抵后楼。登月台，光洁可爱，遂止焉。西望月明，惟衔山一线耳。坐良久，更无少异，窃笑传言之讹。席地枕石，卧看牛女。一更向尽，恍惚欲寐。楼下有履声籍籍而上。假寐睨之，见一青衣人挑莲灯，猝见公，惊而却退。语后人曰：「有生人在。」下问：「谁也？」答云：「不识。」俄一老翁上，就公谛视，曰：「此殷尚书，其睡已酣。但办吾事，相公倜傥，或不叱怪。」乃相率入楼，楼门尽辟。移时往来者益众。楼上灯辉如昼。公稍稍转侧作嚏咳。翁闻公醒，乃出跪而言曰：「小人有箕帚女，今夜于归。不意有触贵人，望勿深罪。」公起，曳之曰：「不知今夕嘉礼，惭无以贺。」翁曰：「贵人光临，压除凶煞，幸矣。即烦陪坐，倍益光宠。」公喜，应之。入视楼中，陈设绮丽。遂有妇人出拜，年可四十余。翁曰：「此拙荆。」公揖之。俄闻笙乐聒耳，有奔而上者，曰：「至矣！」翁趋迎，公亦立俟。少间笼纱一簇，导新郎入。年可十七八，丰采韶秀。翁命先与贵客为礼。少年目公。公若为傧，执半主礼。次翁婿交拜，已，乃即席。少间粉黛云从，酒胾雾霈，玉碗金瓯，光映几案。酒数行，翁唤女奴请小姐来。女奴诺而入，良久不出。翁自起，搴帏促之。俄婢娼辈拥新人出，环佩璆然，麝兰散馥。翁命向上拜。起，即坐母侧。微目之，翠凤明珰，容华绝世。既而酌以金爵，大容数斗。公思此物可以持验同人，阴内袖中。伪醉隐几，颓然而寝。皆曰：「相公醉矣。」居无何，闻新郎告行，笙乐暴作，纷纷下楼而去。已而主人敛酒具，少一爵，冥搜不得。或窃议卧客。翁急戒勿语，惟恐公闻。
+> 遂入，见长莎蔽径，蒿艾如麻。时值上弦，幸月色昏黄，门户可辨。摩娑数进，始抵后楼。登月台，光洁可爱，遂止焉。西望月明，惟衔山一线耳。坐良久，更无少异，窃笑传言之讹。席地枕石，卧看牛女。
+>
+> 一更向尽，恍惚欲寐。楼下有履声籍籍而上。假寐睨之，见一青衣人挑莲灯，猝见公，惊而却退。语后人曰：「有生人在。」下问：「谁也？」答云：「不识。」
+>
+> 俄一老翁上，就公谛视，曰：「此殷尚书，其睡已酣。但办吾事，相公倜傥，或不叱怪。」乃相率入楼，楼门尽辟。移时往来者益众。楼上灯辉如昼。
+>
+> 公稍稍转侧作嚏咳。翁闻公醒，乃出跪而言曰：「小人有箕帚女，今夜于归。不意有触贵人，望勿深罪。」公起，曳之曰：「不知今夕嘉礼，惭无以贺。」翁曰：「贵人光临，压除凶煞，幸矣。即烦陪坐，倍益光宠。」公喜，应之。
+>
+> 入视楼中，陈设绮丽。遂有妇人出拜，年可四十余。翁曰：「此拙荆。」公揖之。俄闻笙乐聒耳，有奔而上者，曰：「至矣！」翁趋迎，公亦立俟。少间笼纱一簇，导新郎入。年可十七八，丰采韶秀。翁命先与贵客为礼。少年目公。公若为傧，执半主礼。次翁婿交拜，已，乃即席。
+>
+> 少间粉黛云从，酒胾雾霈，玉碗金瓯，光映几案。酒数行，翁唤女奴请小姐来。女奴诺而入，良久不出。翁自起，搴帏促之。俄婢媪数辈拥新人出，环佩璆然，麝兰散馥。翁命向上拜。起，即坐母侧。微目之，翠凤明珰，容华绝世。
+>
+> 既而酌以金爵，大容数斗。公思此物可以持验同人，阴内袖中。伪醉隐几，颓然而寝。皆曰：「相公醉矣。」
+>
+> 居无何，闻新郎告行，笙乐暴作，纷纷下楼而去。已而主人敛酒具，少一爵，冥搜不得。或窃议卧客。翁急戒勿语，惟恐公闻。
 >
 > 移时内外俱寂。公始起。暗无灯火，惟脂香酒气，充溢四堵。视东方既白，乃从容出。探袖中，金爵犹在。及门，则诸生先候，疑其夜出而早入者。公出爵示之。众骇问，公以状告。共思此物非寒士所有，乃信之。
 >
-> 后公举进士，任肥丘。有世家朱姓宴公，命取巨觥，久之不至。有细奴掩口与主人语，主人有怒色。俄奉金爵劝客饮。谛视之，款式雕文，与狐物更无殊别。大疑，问所从制。答云：「爵凡八只，大人为京卿时，觅良工监制。此世传物，什袭已久。缘明府辱临，适取诸箱簏，仅存其七，疑家人所窃取，而十年尘封如故，殊不可解。」公笑曰：「金杯羽化矣。然世守之珍不可失。仆有一具，颇近似之，当以奉赠。」终筵归署，拣爵持送之。主人审视，骇绝。亲诣谢公，诘所自来，公为历陈颠末。始知千里之物，狐能摄致，而不敢终留也。
+> 后公举进士，任肥丘。有世家朱姓宴公，命取巨觥，久之不至。有细奴掩口与主人语，主人有怒色。俄奉金爵劝客饮。谛视之，款式雕文，与狐物更无殊别。大疑，问所从制。
+>
+> 答云：「爵凡八只，大人为京卿时，觅良工监制。此世传物，什袭已久。缘明府辱临，适取诸箱簏，仅存其七，疑家人所窃取，而十年尘封如故，殊不可解。」
+>
+> 公笑曰：「金杯羽化矣。然世守之珍不可失。仆有一具，颇近似之，当以奉赠。」终筵归署，拣爵驰送之。主人审视，骇绝。亲诣谢公，诘所自来，公为历陈颠末。始知千里之物，狐能摄致，而不敢终留也。
 
-*Source: 《聊斋志异·卷一·狐嫁女》— 清·蒲松龄. Public domain. [古文岛 gushiwen.cn](https://m.gushiwen.cn/guwen/bookv_5c4b13efe7fc.aspx).*
-
-</details>
-
-<details class="historical-context">
-<summary>🏛️ Historical Context · 历史背景</summary>
-
-**About Yin Tianguan.** The "Yin Tianguan" of this story is widely identified by Qing commentators with **Yin Shidan** (殷士儋, 1522–1582), a real Ming-dynasty official from Licheng (modern Jinan, Shandong) who rose to become a Grand Secretary in the cabinet of the Longqing and Wanli emperors. Pu Songling, writing roughly a century later in the same prefecture, is borrowing a locally famous statesman as his protagonist — a common Liaozhai technique. The honorific *Tianguan* (天官) in the title refers specifically to the Minister of Personnel post (吏部尚书), which Yin Shidan held; in everyday Ming–Qing usage *tianguan* meant "head of the personnel ministry," not "celestial official." By using this real-person frame, Pu Songling gives the haunted-mansion story a thin layer of historical plausibility — *yes, this happened, the man it happened to became a famous minister, his descendants still live in Jinan* — that turns the fox wedding from a fable into something closer to a county legend.
-
-**About fox weddings.** Fox spirits (狐 *hú*, or 狐仙 *húxiān*) in Chinese folklore are not always sinister. By the late imperial period they had developed a rich social life of their own — they married, held banquets, raised children, sometimes even passed exams (see Tale 12, *The Two-Hundred-Year-Old Fox Who Refused to Seduce*). A "fox wedding" (狐嫁女) was a recognized class of folk event: humans who stumbled into one were expected, by folk convention, to behave with courtesy and not panic. This story is in part a manual for that etiquette — Yin Tianguan, the model gentleman, *plays along*, and is rewarded with both a story and a souvenir.
-
-**About the missing cup.** The closing line — *the foxes can move things across vast distances, but cannot keep them in the end* — is Pu Songling stating a metaphysical rule that runs through much of *Liaozhai*. The supernatural world overlaps with the human world, but is constrained by it. Foxes can borrow; they cannot own. This rule is what makes Pu Songling's universe feel sturdy rather than chaotic: even the spirits live under law.
+*The public-domain tale in simplified characters, with paragraph breaks added. Compare [Gushiwen](https://www.gushiwen.cn/guwen/bookv_5c4b13efe7fc.aspx) and [volume 1 on Wikisource](https://zh.wikisource.org/wiki/聊齋志異/第01卷#狐嫁女). For the women accompanying the bride, the missing cup and its swift return, this text follows the readings 婢媼數輩, 少一爵 and 馳送之 in the latter.*
 
 </details>
-
-## Related Tales
-
-If you enjoyed this story, you might also like:
-
-- [The Fox Wife Whose Pranks Cured a Fool: A Qing Dynasty Story of Xiao Cui and Wang Yuanfeng](/posts/the-fox-wife-whose-pranks-cured-a-fool) — another tale of a fox who out-humans the humans
-- [The Night the Foxes Tried to Saw Down a Tree: A Qing Dynasty Ghost Story](/posts/the-night-the-foxes-tried-to-saw-down-a-tree) — a shapeshifter story where the transformation is emotional, not physical
-- [The Fox Girl Who Laughed at Everything: A Qing Dynasty Ghost Story](/posts/the-fox-girl-who-laughed-at-everything) — where the fox spirit is the most honest character in the room
-- [The Hell Judge Who Came Over for Drinks: A Qing Dynasty Ghost Story](/posts/the-hell-judge-who-came-over-for-drinks) — the afterlife as mirror of the magistrate's courtroom
-- [The Pedant Whose Ghost Friend Saw No Light: A Qing Dynasty Ghost Story](/posts/the-pedant-whose-ghost-friend-saw-no-light) — where the debt is paid not in revenge but in mercy

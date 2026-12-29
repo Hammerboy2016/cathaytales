@@ -261,9 +261,5 @@ Modern Chinese feminist criticism (including Wang Lihua, Yang Nianqun, Liu Renfu
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Country Where Two Schoolgirls Made the Old Scholar Sweat: A Qing Dynasty Satire](/posts/the-country-where-girls-quoted-the-classics) — a Taoist miracle that is also a riddle
-- [The Pillow That Dreamed a Lifetime in a Bowl of Millet: A Tang Dynasty Tale of Borrowed Glory](/posts/the-pillow-that-dreamed-a-lifetime) — where the Taoist sage is less wizard than mirror
-- [The Spendthrift Who Almost Became an Immortal: A Tang Dynasty Story of Du Zichun, the Alchemist Who Waited Three Hundred Years, and the One Thing He Could Not Give Up](/posts/the-spendthrift-who-almost-became-an-immortal) — a tale of supernatural wit that exposes a very human failing
-- [The Magistrate Who Climbed Down a Well into Hell: A Qing Dynasty Ghost Story](/posts/the-magistrate-who-climbed-down-into-hell) — the afterlife as mirror of the magistrate's courtroom
+- [The Country of Two Faces](/posts/the-country-of-two-faces) — The palace maids choose Lin’s clothes for him. At another stop he borrows a silk gown to test a stranger’s manners.
+- [The Country Where Politeness Killed Business](/posts/the-country-where-politeness-kills) — Lin’s sales trip takes a frightening turn. For a gentler surprise, follow his companions to a stall where a buyer begs to pay more.

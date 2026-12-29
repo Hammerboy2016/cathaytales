@@ -214,7 +214,7 @@ The historical note below gathers what is actually documented about the cricket 
 ## Related Tales
 
 - [The Painted Skin](/posts/the-painted-skin) — the Liaozhai tale in which a family's ruin also arrives disguised as something beautiful
-- [The Scholar Who Died to Take the Exam](/posts/the-scholar-who-died-to-take-the-exam) — another examination failure, another bargain with the invisible world
+- [The Exam for City God](/posts/the-scholar-who-died-to-take-the-exam) — Cheng Ming faces a brutal deadline. In another of Pu Songling’s tales, a scholar dares to ask the gods for an extension.
 - [The Beggar's Wife Whom the Judge Refused to Honor](/posts/the-beggars-wife-the-judge-refused-to-honor) — a Qing ghost story about what the law does to people who cannot afford it
 - [The Country Where Nobody Dared to Sleep](/posts/the-country-where-nobody-dared-to-sleep) — a Qing satire on a whole country organized around one irrational fear
 

@@ -1,37 +1,28 @@
 ---
-title: "The Cat That Grew Fangs in the Moonlight: A Qing Dynasty Cat-Demon Story from Zi Bu Yu"
+title: "The Cat That Grew Fangs in the Moonlight"
 slug: "the-cat-that-grew-fangs-in-the-moonlight"
 date: "2026-07-24"
-series: "zibuyu"
-volume: "Zi Bu Yu (子不语) — What the Master Would Not Discuss, Volume 6"
+updated: "2026-12-29"
+series: "fiction"
+author: "Cathay Tales"
+volume: "Fiction · Hangzhou"
 tale_number: 73
 title_zh: "武林猫怪"
 hub: "Hauntings & Ghost Encounters"
 noindex: true
 dynasty: "Qing"
-tags: ["ghost story", "Qing dynasty", "Yuan Mei", "Zi Bu Yu", "cat demon", "maoguai", "moon worship", "Taoist exorcism", "Hangzhou", "jiangnan", "yin energy", "animal spirit", "classical Chinese tale", "translated", "Qianlong reign"]
-excerpt: "A wealthy silk-merchant's household in Hangzhou took in a stray black cat during a rainstorm. For months it was a good mouser and slept by the kitchen stove. Then it began climbing to the roof at midnight and sitting motionless, facing the moon. It grew larger than any cat had a right to grow. Its eyes turned the colour of lamp-oil fire. The family's silkworms began to die. The youngest daughter began to sleep all day and wander all night. A Taoist priest from the Baojun Temple said three words when he saw the cat: 'This one has baiyue'd.' — It has worshipped the moon."
-seo_description: "A classical Chinese ghost story by Yuan Mei, translated: a Hangzhou family's stray cat begins worshipping the moon on the roof — and grows into something no longer quite a cat."
-scheduled: "18:28"
+tags: ["fiction", "cat", "moonlight", "Hangzhou", "animal spirit"]
+excerpt: "A fictional tale set in Hangzhou. The Shen family takes in a black kitten. Then the gatekeeper sees what it does on the roof at midnight."
+seo_description: "A story set in a silk merchant’s household in Hangzhou. A stray cat watches the moon and a gatekeeper begins keeping watch on the cat."
 ---
 
 # The Cat That Grew Fangs in the Moonlight / 武林猫怪
 
-### *In which a stray black cat in a Hangzhou silk-merchant's household begins worshipping the moon, grows too large, and forces the family to call a Taoist priest from the Baojun Temple*
+*Fiction set in Qing China · Cathay Tales · Revised with AI assistance.*
 
-*From **Zi Bu Yu** (子不语 · What the Master Would Not Discuss), Volume 6 — Compiled by Yuan Mei (袁枚, 1716–1797)*
+An earlier edition credited this story to Yuan Mei. We could not locate it in [volume six of Zibuyu](https://zh.wikisource.org/wiki/子不語/卷6), the volume we cited. We have withdrawn that attribution. Please read the family, dialogue and events here as fiction.
 
-*Translated and annotated by Cathay Tales*
-
----
-
-> **[Hook]** In the thirty-eighth year of the Qianlong reign — 1773 by the Western calendar — the Shen family of **Wulin** (武林), the old literary name for the city of **Hangzhou**,[^wulin] kept a black cat that they had found as a kitten during a summer rainstorm. For the first year it was a perfectly ordinary cat. It caught mice in the grain-store. It slept curled against the kitchen stove in winter. It purred when the cook's wife stroked its back. Then, in the second year, it began to climb onto the tiled roof of the main hall every night at the hour of *zi* — midnight — and sit perfectly still, facing east, with its two front paws folded neatly beneath its chest. The servants noticed first. Then the master of the house noticed. Then the cat began to grow.
-
----
-
-## The Story
-
-The **Shen family** (沈家) of Wulin were not grand people, but they were comfortable. They dealt in silk — not the highest-grade palace silk that went to the imperial workshops in Suzhou, but the good middle-weight *chóuduàn* (绸缎) that the merchants of Hangzhou sold to the gentry families of Zhejiang, Jiangsu, and Anhui. Their house sat on a lane behind the **Gushan** (孤山, Lone Hill) promontory on the north side of the West Lake, close enough to the water that on humid mornings the courtyard stones were damp with lake-mist. It was a good house: three courtyards deep, with a covered walkway connecting the inner quarters to a rear garden where the family kept four silkworm trays in the spring and a pomegranate tree that bore fruit the colour of cinnabar.[^gushan]
+The **Shen family** (沈家) of Wulin[^wulin] were not grand people, but they were comfortable. They dealt in silk — not the highest-grade palace silk that went to the imperial workshops in Suzhou, but the good middle-weight *chóuduàn* (绸缎) that the merchants of Hangzhou sold to the gentry families of Zhejiang, Jiangsu, and Anhui. Their house sat on a lane behind the **Gushan** (孤山, Lone Hill) promontory on the north side of the West Lake, close enough to the water that on humid mornings the courtyard stones were damp with lake-mist. It was a good house: three courtyards deep, with a covered walkway connecting the inner quarters to a rear garden where the family kept four silkworm trays in the spring and a pomegranate tree that bore fruit the colour of cinnabar.
 
 The master of the house, **Shen Yaocheng** (沈尧成), was a careful man in his late fifties. He kept two ledgers — one for the shop and one for the household — and he trusted neither his apprentices nor his servants to make entries in either without supervision. His wife, **Madam Xu** (许氏), was a woman from a neighboring county, Xiaoshan, who had brought with her a dowry that included, among the standard trousseau items, a small painted screen depicting a lady reading a letter by lamplight. She ran the inner household with the same careful attention her husband gave to the silk bolts: nothing wasted, nothing out of place.
 
@@ -43,9 +34,9 @@ The rain had been falling since the fourth watch of the second night when the co
 
 She brought it inside. She dried it with a cloth. She gave it a saucer of warm rice-water. The kitten drank, washed its face with one paw, and fell asleep on the warm bricks beside the stove.
 
-No one claimed ownership of the kitten. It was, in the way of cats in Chinese households, *self-adopting* — 自来猫 (*zìlái māo*), "the cat that came of its own will." There is an old saying in Jiangnan: *狗来富，猫来起大厝* — "A dog coming means wealth; a cat coming means a big house."[^cat-saying] The cook's wife took this as a good omen. She named the cat **Xiao Hei** (小黑, Little Black) and allowed it to live in the kitchen.
+No one claimed ownership of the kitten. It was, in the way of cats in Chinese households, *self-adopting* — 自来猫 (*zìlái māo*), "the cat that came of its own will." The cook’s wife had a saying. *狗来富，猫来起大厝* — "A dog coming means wealth; a cat coming means a big house." The cook's wife took this as a good omen. She named the cat **Xiao Hei** (小黑, Little Black) and allowed it to live in the kitchen.
 
-For the first year Xiao Hei was an excellent cat. It caught mice with a diligence that the cook's wife praised often. It did not steal fish from the kitchen. It did not fight with the neighbor's tomcat. It grew at a normal rate and developed a sleek black coat that the serving-maids admired. In the winter it slept by the stove. In the summer it slept in the shade of the pomegranate tree. It was, by every measure, a good household cat.
+For months Xiao Hei was an excellent cat. It caught mice with a diligence that the cook's wife praised often. It did not steal fish from the kitchen. It did not fight with the neighbor's tomcat. It grew at a normal rate and developed a sleek black coat that the serving-maids admired. In the winter it slept by the stove. In the summer it slept in the shade of the pomegranate tree. It was, by every measure, a good household cat.
 
 The change began in the spring of the following year.
 
@@ -63,19 +54,11 @@ The moon was full that night — the fifteenth of the second month — and it ca
 
 He told the cook's wife in the morning. She laughed. *Cats sit on roofs*, she said. *That is what cats do.*
 
-But Ah Fú did not laugh. He had been a gatekeeper for forty years, and he had seen things in households that the cook's wife had not. He told her: *That cat is baiyue.* 拜月. Worshipping the moon.
+But Ah Fú did not laugh. He had been a gatekeeper for forty years, and he had seen things in households that the cook's wife had not. “That cat is worshipping the moon,” he told her. *Bàiyuè* (拜月). He believed that a cat could drink in moonlight, night after night, until it became something else.
 
 ---
 
-In Chinese folk belief, certain animals — foxes, snakes, weasels, hedgehogs, and, less commonly, cats — can cultivate themselves (*liànyǎng* 炼养) by absorbing the essence of the sun and moon. The practice is called **baiyue** (拜月), "moon-worship": the animal sits facing the moon, usually at midnight on the fifteenth of a lunar month when the moon is fullest, and opens itself to the lunar *yin* essence. Over years — decades, sometimes centuries — the accumulated yin energy transforms the animal's body and mind. It grows larger. It grows smarter. Eventually it gains the ability to change its form. Such creatures are called **yāojing** (妖精) — "animal spirits" or, more loosely, "demons."
-
-The most famous moon-worshippers in Chinese folklore are fox spirits (*húli jīng* 狐狸精), which appear in story after story from the Tang dynasty onward. Cats are less common but not unknown. The great compendium of supernatural lore called the **Gujin Tushu Chengjian** (古今图书集成, completed 1726) records several cases of cat-demons (*māoguài* 猫怪) in its "Records of Anomalies" section, and the poet **Yuan Mei** — the same man who would later compile *Zi Bu Yu* — had written about a cat-spirit in an earlier collection.[^gujin]
-
-What Ah Fú knew — what every person who had lived long enough in a Jiangnan household knew — was that a cat that worshipped the moon was a cat on its way to becoming something else. And something else was not, usually, something good.
-
----
-
-Over the next three months, the changes in Xiao Hei were gradual but unmistakable.
+Over the months that followed, the changes in Xiao Hei were gradual but unmistakable.
 
 **Size.** The cat grew. Not the way a kitten grows into an adult cat — steadily, then stopping — but the way a thing grows when it is not finished becoming what it is meant to be. By the fifth month it was as large as a full-grown tom. By the sixth month it was larger than any cat Ah Fú had seen in forty years. By the eighth month — the autumn of 1774 — it was, the cook's wife said, *as big as a small dog*. Its body was long and heavy. Its paws were wide. When it walked across the courtyard flagstones, its footsteps made a sound that a cat's footsteps should not make.
 
@@ -129,7 +112,7 @@ Madam Xu tried locking the daughter's door from the outside at night. The girl s
 
 The cook's wife said what everyone was thinking but no one had said: *The cat is taking her.* 猫摄其魂. "The cat is stealing her soul-spirit."
 
-In Chinese folk medicine and supernatural belief, a cat-demon — a *māoguài* — has the power to **摄魂** (*shè hún*), "seize the soul." This is not the same as killing. It is a subtler and, in some ways, more frightening process: the demon slowly extracts a person's *hún* (魂, the higher soul-spirit that governs consciousness and identity) until the person becomes a hollow shell — alive, breathing, but no longer themselves. The process can take weeks or months. The victim sleeps more and more. The victim's eyes grow dull. The victim loses interest in food, in conversation, in the world. Eventually, the victim stops moving entirely.
+The cook’s wife had a name for what she feared was happening to the girl. *Shè hún* (摄魂). Stealing a soul, a little at a time.
 
 The cook's wife had seen this before — in her mother's household, in Xiaoshan, twenty years earlier. A cat that had worshipped the moon had taken the soul of a young servant-girl. The girl had lain in bed for three months before a Taoist priest was called. The priest had performed a ritual. The girl had recovered. But she had never been the same. She had laughed less. She had married a man she did not love. She had lived to be forty and died of a fever.
 
@@ -173,9 +156,9 @@ The cat stopped three paces from the priest. It sat. It looked at the sword. It 
 
 Not in words. Not exactly. The cook's wife, listening through the wall of the inner quarters, described it as *like a cat's yowl but with tones* — as if the animal were producing the *music* of speech without the articulation of consonants. The priest described it as the cat's yin energy *attempting to communicate through the medium of sound*. What the priest *understood* — he said, and Shen Yaocheng believed him — was this:
 
-The cat said it had been worshipping the moon for two and a half years. It said it was close to the threshold. It said it did not wish to be destroyed. It said it had not *meant* to harm the girl.
+The cat said it had been worshipping the moon for many months. It said it was close to the threshold. It said it did not wish to be destroyed. It said it had not *meant* to harm the girl.
 
-The priest, holding the sword, responded. He told the cat — and this, in Taoist exorcism tradition, is the priest's role: not to destroy but to *adjudicate* — that it had three choices.
+The priest stood there, sword in hand, and heard the cat out. Then he gave it three choices.
 
 **First**: It could continue on its current path. The priest would then be obliged to destroy it. The peach-wood sword was for this purpose. The talismans were for this purpose. If the cat chose to stay, to continue worshipping the moon, to continue accumulating yin energy, it would cross the threshold into full demonhood — and the priest would kill it before it could do more harm.
 
@@ -199,38 +182,16 @@ By morning, Shen Xiuyun was awake. She was, her mother said, herself again — c
 
 The silkworm trays were replaced. The rear garden was swept clean. The pomegranate tree leafed in the fifth month and bore fruit in the eighth, as it always had.
 
-Shen Yaocheng paid the priest. He also, at the priest's suggestion, commissioned a small stone to be placed at the rear gate — not a gravestone, but a *jièshí* (戒石), a "warning stone" — inscribed with four characters: 貓不拜月, *māo bù bàiyuè* — "Let no cat worship the moon."
+Shen Yaocheng paid the priest. He also, at the priest's suggestion, commissioned a small stone to be placed at the rear gate — not a gravestone, but a *jièshí* (戒石), a "warning stone" — inscribed with four characters, 貓不拜月, *māo bù bàiyuè*.[^stone]
 
-The stone was still there, Shen Yaocheng said, when Yuan Mei's correspondent visited the house many years later and recorded the story.
+## Who is the warning for?
 
----
+A stone at the gate is a curious way of making a rule for a cat. A cat can climb the roof without passing through the gate. And the only creatures in the household who can read the four characters are the people who let the kitten in.
 
-## Annotations
+Read the inscription once as a statement and once as a command. “Cats don’t worship the moon.” That would make the gatekeeper wrong about what he saw. “Let no cat worship the moon.” That would make him the one person in the household who knew when to raise the alarm.
 
-[^wulin]: **Wulin** (武林) is one of the oldest literary names for Hangzhou, deriving from the name of the hill range that the city's original walls were built against. By the Qianlong period it was used in polite and literary contexts as an elegant alternative to "Hangzhou." Yuan Mei uses it throughout *Zi Bu Yu* for stories set in the city.
+In [Judge Lu](/posts/the-hell-judge-who-came-over-for-drinks), a scholar takes the opposite risk. He invites a strange visitor home for a drink. Then someone lifts the curtain.
 
-[^gushan]: **Gushan** (孤山, Lone Hill) is a natural island at the northern end of the West Lake, connected to the shore by a causeway. It was, in the Qing, a centre of literary and artistic life — the site of the imperial library (*Wenlan Ge*), several temples, and the graves of famous poets. A silk-merchant's house on the lane behind Gushan would have been in a prestigious neighbourhood.
+[^wulin]: Wulin (武林) is an older name for Hangzhou. The Chinese heading uses it as the setting of this story.
 
-[^cat-saying]: The saying *狗来富，猫来起大厝* ("A dog coming means wealth; a cat coming means building a big house") is widespread in southern Chinese dialects, with regional variations. In the Minnan (Hokkien) tradition the wording is slightly different, but the meaning is the same: a stray animal that voluntarily joins a household is an omen of prosperity. The irony in this story — that the cat brings not prosperity but danger — is part of Yuan Mei's narrative craft.
-
-[^gujin]: The **Gujin Tushu Chengjian** (古今图书集成, "Complete Collection of Illustrations and Writings from the Earliest to Current Times"), compiled under the Kangxi and Yongzheng reigns and completed in 1726, is one of the largest encyclopaedias ever produced. Its section on "Records of Anomalies" (*yìzhì* 异志) includes several references to cat-demons. Yuan Mei, who was a prolific compiler and reader, would have known this material.
-
----
-
-## Editor's Note
-
-This story is from **Zi Bu Yu** (子不语, "What the Master Would Not Discuss"), a collection of supernatural tales compiled by **Yuan Mei** (袁枚, 1716–1797), one of the most celebrated literati of the Qianlong period. Yuan Mei was a poet, essayist, gastronome, and former county magistrate who, after resigning his post in his mid-thirties, spent the remaining four decades of his life writing, publishing, and running a literary salon at his garden estate on Xiao Cang Shan (小仓山) in Nanjing.
-
-*Zi Bu Yu* takes its title from a line in the *Analects* of Confucius — *zǐ bù yǔ* (子不语怪力乱神), "The Master did not speak of anomalies, violence, disorder, and spirits" — and the collection is, in a sense, a deliberate counterpoint to that Confucian silence. Yuan Mei collected these stories from oral sources, from other collections, and from his own experience, and he recorded them with a characteristic blend of deadpan narration, dry humour, and occasional scepticism.
-
-The cat-demon story belongs to a large category of Chinese supernatural narratives about **animal spirits that cultivate themselves** through absorbing natural energy — moonlight, sunlight, the essence of mountains and rivers. The process is drawn from Taoist inner alchemy (*nèidān* 内丹) and applied, in folk belief, to animals. A cat that worships the moon is not, in this worldview, doing anything unnatural — it is simply following the same path that a fox spirit or a snake spirit might follow. The question is always: how far has it gotten, and what is it willing to sacrifice to go further?
-
-In this story, the cat is neither wholly villainous nor wholly sympathetic. It has harmed a household — damaged the silkworms, slowly drained the girl's soul-spirit — but it has also, until recently, been a good mouser and a harmless presence in the kitchen. The priest's role is not to judge but to *set boundaries* — to give the cat a choice and enforce the consequences. The resolution — the cat's departure to the mountains — is the best possible outcome for all parties, and it reflects a characteristically Chinese supernatural cosmology in which the boundary between human and animal, living and dead, natural and supernatural is permeable, negotiable, and constantly being tested.
-
----
-
-*This translation is based on the text of "武林猫怪" as recorded in **Zi Bu Yu** (子不语), Volume 6. The original is in classical Chinese; the English is a translation, not a literal transcription, and takes certain liberties with pacing and detail for readability. Cultural annotations are provided in the footnotes.*
-
-*Source: Yuan Mei (袁枚), **Zi Bu Yu** (子不语 · What the Master Would Not Discuss), c. 1780s. Volume 6.*
-
----
+[^stone]: 貓 means “cat,” 拜 means “to bow to” or “to worship,” and 月 means “moon.” The negative 不 leaves room here for the family to describe what a cat ordinarily does or to lay down a household rule.

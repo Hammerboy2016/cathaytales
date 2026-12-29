@@ -280,5 +280,5 @@ The operations leave matching red lines. Zhu can cover his with his clothes. His
 
 ## Related Tales
 
-- [The Examination for City God](/posts/the-scholar-who-died-to-take-the-exam) — Another examiner from beyond the grave has a vacancy to fill. What kind of answer earns the job?
+- [The Exam for City God](/posts/the-scholar-who-died-to-take-the-exam) — Zhu needs a new heart to impress one judge. What does Song Tao write that wins over a whole panel of gods?
 - [Xi Fangping](/posts/the-son-who-would-not-stop-appealing) — A son tries to get justice from the underworld without a judge for a drinking companion.

@@ -215,13 +215,8 @@ The two poems that follow give the monk and Xu Xuan a turn each. Fahai warns the
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Courtesan Who Threw Her Treasures into the River](../posts/the-courtesan-who-threw-treasures-into-the-river) — Feng Menglong again: a woman with capital, a man without, and what the river is for
-- [The Merchant Who Found His Wife's Pearl Shirt on Another Man's Back](../posts/the-merchant-who-found-his-wifes-pearl-shirt-on-another-man) — another marriage in the *Sanyan* collections comes apart over an object that changes hands
-- [The Oil Peddler Who Won the Famous Courtesan](../posts/the-oil-peddler-who-won-the-famous-courtesan) — the mirror image: a poor man who spends everything he has on one woman, and is not punished for it
-- [The Fox Woman Who Kept Her Vow](../posts/the-fox-woman-who-kept-her-vow) — a shapeshifter who keeps her word, in a collection where that is rarer than magic
-- [The Country With a Hole Through Its Chest](../posts/the-country-with-a-hole-through-its-chest) — Li Ruzhen gives a crooked heart a physical address
+- Madam White puts silver into Xu Xuan’s hands. [Du Shiniang](/posts/the-courtesan-who-threw-treasures-into-the-river) insists on weighing the silver paid for her before she opens her jewel chest on the river.
+- Madam White meets Xu Xuan on a boat. [The Fox Woman Who Kept Her Vow](/posts/the-fox-woman-who-kept-her-vow) catches Zheng’s eye as he rides through Chang’an on a donkey.
 
 ---
 

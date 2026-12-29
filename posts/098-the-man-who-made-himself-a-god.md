@@ -188,4 +188,4 @@ The opening entry and three selected companion stories from [Soushen ji, book V]
 ## Related Tales
 
 - [The Thunder God Who Was Tricked](/posts/the-thunder-god-who-was-tricked) — Another powerful god claims authority over the living. What happens when a human turns the rules against him?
-- [The Examination for City God](/posts/the-scholar-who-died-to-take-the-exam) — Compare Jiang’s campaign for an appointment with a scholar’s unexpected interview for a divine post.
+- [The Exam for City God](/posts/the-scholar-who-died-to-take-the-exam) — Jiang Ziwen demands a shrine. Song Tao is offered a divine post and asks if the gods can wait.

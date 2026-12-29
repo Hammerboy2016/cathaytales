@@ -102,7 +102,7 @@ function renderFootnoteSection() {
     const htmlText = marked.parseInline(def.text);
     items.push(`<li id="fn-${id}"><p>${htmlText} <a href="#fnref-${id}" aria-label="back to text">↩</a></p></li>`);
   }
-  return `<section class="footnotes"><ol>${items.join('\n')}</ol></section>`;
+  return `<section id="notes" class="footnotes" aria-label="Notes"><ol>${items.join('\n')}</ol></section>`;
 }
 
 // ---------- helpers ----------
@@ -175,6 +175,10 @@ const SERIES = {
     author_line: 'Gan Bao (干宝, c. 286–336)',
     keywords: 'Gan Bao, Soushen Ji, In Search of the Supernatural, Jin dynasty, Six Dynasties, zhiguai, supernatural, ghost story',
   },
+  fiction: {
+    label: 'Fiction', full: 'Fiction · Cathay Tales', author: 'Cathay Tales',
+    author_line: 'Cathay Tales', keywords: 'Fiction, Chinese folklore',
+  },
   chuanqi: {
     label: 'Tang Tales of the Marvelous',
     full: 'Tang Tales of the Marvelous (唐传奇)',
@@ -191,6 +195,7 @@ function getSeries(slug) {
 // ---------- HUB registry (v2.5 双轴主导航 2026-06-05) ----------
 // hub frontmatter 字段必填且严格匹配 6 选 1；缺/拼错 → buildPost 抛错
 // long_intro：每个 hub 的编辑性原创导读（HTML 多段，不 escape），见 ./_hub_long_intros.js
+const {workshop, studyFor} = require('./_translation_desk');
 const HUB_LONG_INTROS = require('./_hub_long_intros');
 const readingRoutes = require('./_how_to_read');
 const HUBS = [
@@ -202,7 +207,7 @@ const HUBS = [
     seo_title: 'Chinese Fox Spirits & Shapeshifters — Classical Tales in English | Cathay Tales',
     seo_description: 'Translated Chinese fox spirit tales — huli jing, fox widows, shapeshifters and the mortals who loved or feared them, from Tang dynasty to Qing.',
     keywords: 'Chinese fox spirits, huli jing, fox widow, shapeshifters, Chinese folklore, Pu Songling, Liaozhai, Ji Yun, fox wife',
-    blurb: 'In Chinese folklore, the fox is the most famous shapeshifter — sometimes a seductress, sometimes a faithful wife, sometimes a Daoist apprentice on the road to immortality. These translated tales collect fox stories across centuries, from the cunning trickster of the Tang to the loyal fox widow of the Qing.',
+    blurb: 'A missing dinner, a stolen wedding cup, a warning about the road west. How do you know when a fox is telling the truth?',
   },
   {
     key: 'Love Across Death',
@@ -212,7 +217,7 @@ const HUBS = [
     seo_title: 'Chinese Ghost-Romance Tales: Love Across Death — Classical Stories in English | Cathay Tales',
     seo_description: 'Translated classical Chinese tales of love that survives death — ghost brides, returning lovers, vows that cross the grave. From Tang chuanqi to Qing strange tales.',
     keywords: 'Chinese ghost romance, ghost bride, ghost wife, love after death, Nie Xiaoqian, Chinese love story, chuanqi, undying love',
-    blurb: 'No love story in classical China ends at the grave. Lovers return as ghosts to keep promises. Husbands and wives meet again across realms. The lines between the living and the dead were never the border Western readers might expect.',
+    blurb: 'Who gets a bed, who sleeps outside, and who may light a lamp? In these stories a household has to make room for the dead.',
   },
   {
     key: 'Karma & Retribution',
@@ -222,7 +227,7 @@ const HUBS = [
     seo_title: 'Chinese Tales of Karma & Retribution — Classical Buddhist & Folk Stories in English | Cathay Tales',
     seo_description: 'Translated Chinese karma tales — past-life debts, reincarnation, animals who remember who you were, and the long arithmetic of right and wrong.',
     keywords: 'Chinese karma stories, Buddhist karma, reincarnation, past life, Chinese retribution tales, Ji Yun, Yuewei Caotang Biji, moral tales',
-    blurb: 'In Chinese folk Buddhism, karma is not metaphor — it is a debt with interest. These tales trace what happens when the debt comes due across lifetimes: animals that remember past insults, neighbors who recognize old enemies, and the strange patience of moral arithmetic.',
+    blurb: 'A boy wants a glimpse of a cricket. A dead man wants a shrine. Follow the cost of an order as it travels from an official to a family.',
   },
   {
     key: 'Afterlife & Underworld',
@@ -232,7 +237,7 @@ const HUBS = [
     seo_title: 'Chinese Afterlife & Underworld Tales — Classical Stories in English | Cathay Tales',
     seo_description: 'Translated Chinese underworld tales — courts of the dead, ghost magistrates, soul accounting, reincarnation queues, and the bureaucracy that even death cannot escape.',
     keywords: 'Chinese underworld, Chinese afterlife, Yama, Diyu, ghost magistrate, reincarnation, soul judgment, Chinese hell, bureaucracy of the dead',
-    blurb: 'The Chinese underworld is not a place of pure punishment — it is a bureaucracy. Courts, ledgers, registers, magistrates. Souls queue. Officials file paperwork. These tales follow what happens when the world below behaves exactly like the world above.',
+    blurb: 'One man sits an exam for a post among the dead. Another tries to bring a complaint against the officials who work there.',
   },
   {
     key: 'Hauntings & Ghost Encounters',
@@ -242,7 +247,7 @@ const HUBS = [
     seo_title: 'Chinese Ghost Stories: Hauntings & Encounters — Classical Tales in English | Cathay Tales',
     seo_description: 'Translated Chinese ghost-encounter tales — haunted temples, faces in the wall, late-night visitors, and the scholars who chose to keep reading anyway.',
     keywords: 'Chinese ghost stories, Chinese hauntings, ghost encounter, scholar and ghost, haunted house, Ji Yun, Pu Songling, Yuan Mei, fearless scholar',
-    blurb: 'Not every Chinese ghost wants revenge. Some just want a candle, a chat, or to be left alone. These translated tales collect the country\'s long catalogue of strange encounters — and the scholars, monks, and ordinary householders who learned to live next door to the dead.',
+    blurb: 'A stranger visits after dark. Listen for the first clue that gives the visitor away, and the lie that might save the host.',
   },
   {
     key: 'Taoist Marvels',
@@ -252,7 +257,7 @@ const HUBS = [
     seo_title: 'Chinese Taoist Marvels — Classical Immortal & Magic Tales in English | Cathay Tales',
     seo_description: 'Translated Chinese tales of Taoist marvels — immortals, alchemists, mountain hermits, talismans, sword-flying masters, and the long apprenticeship to the Way.',
     keywords: 'Chinese Taoist tales, xian, immortal, Chinese alchemy, mountain hermit, talisman, Taoist magic, Dao, qi cultivation, xiuzhen',
-    blurb: 'Long before xianxia, classical China was full of Taoist marvels — apprentices who learned to walk through walls, hermits who flew swords across mountains, alchemists who paid for immortality in years of their own lives. These tales translate the originals.',
+    blurb: 'A pupil wants to walk through a wall. Another must stay silent. Which is the harder lesson?',
   },
 ];
 
@@ -321,7 +326,7 @@ function seriesAnchor(series) {
 
 function renderHubNav() {
   const links = `<a href="/#stories">All tales</a><a href="/#themes">Themes</a>
-      <a href="/essays/">Essays</a><a href="/classics/">Classics</a><a href="/about">About</a>`;
+      <a href="/essays/">Translation desk</a><a href="/classics/">Classics · 中文</a><a href="/about">About</a>`;
   return `<nav class="reader-nav" aria-label="Main navigation">
     <div class="desktop-links">${links}</div>
     <div class="reader-actions">
@@ -442,7 +447,14 @@ function buildPost(filePath, template, allPosts) {
     .replace(/<h([1-6])[^>]*>\s*<\/h\1>/g, '')
     .replace(/(<hr>\s*){2,}/g, '<hr>');
 
-  const cleanedContent = fullContent;
+  const hasSource = fullContent.includes('<details class="original-text">');
+  const cleanedContent = fullContent.replace('<details class="original-text">', '<details class="original-text" id="source">');
+  const study = studyFor(meta.slug);
+  const paths = [
+    hasSource && '<a href="#source">Source ↓</a>',
+    footnotesHtml && '<a href="#notes">Notes ↓</a>',
+    study && `<a href="/essays/#${study}">Compare translations ↗</a>`,
+  ].filter(Boolean);
 
   const outName = `${meta.slug}.html`;
   const tags = (meta.tags || []).join(', ');
@@ -471,7 +483,8 @@ function buildPost(filePath, template, allPosts) {
       <span class="chip chip-dynasty">${escapeHtml(dynastyLabel)}</span>
       <span class="chip chip-difficulty">${diff.minutes} read</span>
       <a class="chip chip-series" href="${seriesAnchor(meta.series)}">${escapeHtml(series.label)}</a>
-    </nav>`;
+    </nav>
+    <nav class="passage-links" aria-label="Reading aids">${paths.join('')}</nav>`;
 
   // chip 注入：把 chip 放在第一个 </h1> 之后（精确定位到正文标题下）
   let contentWithChips = cleanedContent;
@@ -483,16 +496,17 @@ function buildPost(filePath, template, allPosts) {
     contentWithChips = chipHtml + '\n' + contentWithChips;
   }
 
-  // ---- Related Tales (same hub, newest 3, exclude self) ----
+  // Avoid duplicating a story the editor already recommended in the text.
+  const alreadyLinked = new Set([...cleanedContent.matchAll(/href="(?:\.\.\/|\/)posts\/([a-z0-9-]+)/g)].map(m=>m[1]));
   let relatedHtml = '';
   if (Array.isArray(allPosts) && allPosts.length) {
     const sameHub = allPosts
-      .filter(p => p.hub_obj && p.hub_obj.key === hub.key && p.slug !== meta.slug && !p.noindex)
+      .filter(p => p.hub_obj && p.hub_obj.key === hub.key && p.slug !== meta.slug && !alreadyLinked.has(p.slug) && !p.noindex)
       .sort((a, b) => new Date(b.date) - new Date(a.date))
-      .slice(0, 3);
+      .slice(0, 2);
     if (sameHub.length) {
       const cards = sameHub.map(p => {
-        const titleHtml = p.title_zh
+        const titleHtml = p.title_zh && !p.title.includes(p.title_zh)
           ? `${escapeHtml(p.title)} <span class="title-zh">/ ${escapeHtml(p.title_zh)}</span>`
           : escapeHtml(p.title);
         const chipLine = `
@@ -632,7 +646,7 @@ function buildHubs(posts, template) {
       </p>`;
     } else {
       cards = inHub.map(p => {
-        const titleHtml = p.title_zh
+        const titleHtml = p.title_zh && !p.title.includes(p.title_zh)
           ? `${escapeHtml(p.title)} <span class="title-zh">/ ${escapeHtml(p.title_zh)}</span>`
           : escapeHtml(p.title);
         const chipLine = `
@@ -698,6 +712,7 @@ function buildEssay(filePath, template) {
     TAGS: escapeHtml(tags),
     DATE: isoDate(meta.date),
     DATE_FORMATTED: formatDate(meta.date),
+    UPDATED: isoDate(meta.updated || meta.date),
     READING_TIME: String(readingTime),
     CONTENT: bodyHtml,
     HUB_NAV: renderHubNav(),
@@ -711,19 +726,20 @@ function buildEssay(filePath, template) {
     title: meta.title,
     deck: meta.deck,
     date: meta.date,
+    updated: meta.updated,
     readingTime,
     outPath,
   };
 }
 
 function buildEssaysIndex(essays) {
-  // Simple list page at /essays/ — uses essay template's structure but as a list
+  // The desk and its related reading guides share the permanent /essays/ address.
   const list = essays
     .slice()
     .sort((a, b) => (a.date < b.date ? 1 : -1))
     .map(e => `      <article class="essay-card">
         <div class="essay-card-meta">
-          <span class="essay-label">Editorial · Long-read</span>
+          <span class="essay-label">Reading guide</span>
           <time datetime="${e.date}">${formatDate(e.date)}</time>
           <span class="essay-reading-time">${e.readingTime} min read</span>
         </div>
@@ -736,12 +752,12 @@ function buildEssaysIndex(essays) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Essays · Cathay Tales</title>
-  <meta name="description" content="Long-form editorials on Chinese strange-tales: reading guides, cultural frameworks, and translator's notes from the editors of Cathay Tales.">
+  <title>Translation Desk · Classical Chinese in English · Cathay Tales</title>
+  <meta name="description" content="Compare two English renderings of eight passages from classical Chinese stories. Open each translation to see how it changes the scene.">
   <meta name="author" content="Cathay Tales">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Essays · Cathay Tales">
-  <meta property="og:description" content="Long-form editorials on Chinese strange-tales for English readers.">
+  <meta property="og:title" content="Translation Desk · Classical Chinese in English · Cathay Tales">
+  <meta property="og:description" content="Eight short passages, each with two English translations and a note on what changes.">
   <meta property="og:site_name" content="Cathay Tales — Classical Chinese Tales in English">
   <meta property="og:image" content="https://cathaytales.com/assets/og-image.png">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7452174054733876" crossorigin="anonymous"></script>
@@ -774,9 +790,15 @@ function buildEssaysIndex(essays) {
     </div>
   </header>
   <main class="container">
-    <section class="essay-list-page">
-      <h1>Essays &amp; Long-reads</h1>
-      <p class="essay-list-lead">Editorials from the Cathay Tales editors — reading guides, cultural frameworks, and notes on the craft of translating these tales into English.</p>
+    <section class="desk">
+      <p class="eyebrow">Translation desk <span>·</span> 譯讀</p>
+      <h1>One line, two readings</h1>
+      <p class="desk-intro">Can a fox keep a stolen cup? Has a suspect just confessed? Try two English versions of the same line. Open either one to see what a single word changes.</p>
+      <p class="desk-note">No Chinese required. Some passages reveal endings. <a href="#guides">Skip to the reading guide ↓</a></p>
+      ${workshop(escapeHtml)}
+      <p class="desk-note">These are alternative renderings by Cathay Tales, prepared with AI assistance. Each Chinese line links to its source. <a href="/about#method">How we work</a></p>
+    </section>
+    <section class="essay-list-page" id="guides">
 ${list}
     </section>
   </main>
@@ -1146,7 +1168,7 @@ function buildSitemap(posts, essays = [], classicUrls = []) {
     }] : []),
     ...essays.map(e => ({
       loc: `${SITE_URL}/essays/${e.slug}`,
-      lastmod: isoDate(e.date),
+      lastmod: isoDate(e.updated || e.date),
       priority: '0.85',
     })),
     ...classicUrls,

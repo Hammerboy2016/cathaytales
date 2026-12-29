@@ -148,10 +148,5 @@ Ji Yun is famously restrained in *Yuewei*. Unlike his contemporary Pu Songling, 
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Pedant Whose Ghost Friend Saw No Light: A Qing Dynasty Ghost Story](/posts/the-pedant-whose-ghost-friend-saw-no-light) — a story of karmic debt that refuses simple justice
-- [The Prince Who Tested His Father's Bones with a Drop of His Own Blood: A Forensic Test from 6th-Century China](/posts/the-prince-who-tested-his-fathers-bones) — a tale where retribution arrives from an unexpected quarter
-- [The Drowned Monk Whose Fists Were Empty: A 13th-Century Chinese Forensic Test](/posts/the-drowned-monk-whose-fists-were-empty) — proof that karma in these texts is never mechanical
-- [The Ghost Who Forgot to Vanish: A Qing Dynasty Murder Mystery](/posts/the-ghost-who-forgot-to-vanish) — proof that the scariest ghosts are the ones who sit down and stay
-- [The Country Where Even the Tavern Boys Spoke Classical Chinese: A Qing Dynasty Satire](/posts/the-country-where-the-tavern-boys-spoke-classical-chinese) — where the real magic is seeing clearly
+- The bandits’ father sorts stolen money by its source. In [The Flies and the Sickle](/posts/the-flies-that-pointed-to-the-killer), an examiner wonders why a dead man still has all his belongings.
+- What if someone hands you stolen silver as a gift? In [The White Snake](/posts/the-white-snake-buried-beneath-thunder-peak-pagoda), Xu Xuan spends some of it on a family dinner.

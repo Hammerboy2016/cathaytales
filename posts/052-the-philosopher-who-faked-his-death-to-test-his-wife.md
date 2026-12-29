@@ -23,10 +23,6 @@ seo_description: "A classical Chinese huaben by Feng Menglong, translated: Zhuan
 
 ---
 
-> **[Hook]** The classical *Zhuangzi* has a famous one-line scene: the philosopher's wife dies, his friend finds him sitting on the floor drumming on a basin and singing, and Zhuangzi explains that mourning would be a denial of nature. By the late Ming, that line had grown into a much darker story. In Feng Menglong's version, Zhuangzi walks past a young widow fanning her dead husband's grave dry so the soil settles fast enough for her to remarry. He goes home, picks a fight with his own wife about whether she would ever do the same, then fakes his death to find out. The test runs exactly the way he feared. The basin he drums on at the end is not his wife's coffin.
-
----
-
 ## The Story
 
 ### The Widow with the Fan
@@ -426,10 +422,5 @@ Only one of them ends with a corpse the singer dug up himself.
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Drowned Monk Whose Fists Were Empty: A 13th-Century Chinese Forensic Test](/posts/the-drowned-monk-whose-fists-were-empty) — a story of karmic debt that refuses simple justice
-- [The Flies That Pointed to the Killer: A 13th-Century Chinese Forensic Case](/posts/the-flies-that-pointed-to-the-killer) — a tale where retribution arrives from an unexpected quarter
-- [The Fifteen Strings of Cash: A Joke That Killed Four People](/posts/the-fifteen-strings-of-cash) — proof that karma in these texts is never mechanical
-- [The Jade Guanyin Who Chose to Die: A Southern Song Ghost Story](/posts/the-jade-guanyin-who-chose-to-die) — proof that the scariest ghosts are the ones who sit down and stay
-- [The Ghost Who Forgot to Vanish: A Qing Dynasty Murder Mystery](/posts/the-ghost-who-forgot-to-vanish) — an encounter that blurs the line between haunting and hospitality
+- One widow fans the earth to dry a grave. In [Han Ping and His Wife](/posts/the-couple-who-became-mandarin-ducks), a woman asks the king to let her share one.
+- For a test of loyalty with a price attached, watch a woman insist on weighing the silver herself in [Du Shiniang and the Jewel Chest in the Yangtze](/posts/the-courtesan-who-threw-treasures-into-the-river).

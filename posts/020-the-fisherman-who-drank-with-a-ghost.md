@@ -217,10 +217,5 @@ The story ends with a whirlwind circling a man on a country road, refusing to tu
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Hunter Who Married the Magistrate's Dead Daughter: A Han-Dynasty Ghost-Marriage Tale](/posts/the-hunter-who-married-the-magistrates-dead-daughter) — another tale of love across boundaries
-- [The Clerk Whose Wife Came Down from Heaven: A Wei Dynasty Immortal-Marriage Tale](/posts/the-clerk-whose-wife-came-down-from-heaven) — a romance that treats death as a minor inconvenience
-- [The Husband Who Broke a Three-Year Promise: A Han Dynasty Ghost Story](/posts/the-husband-who-broke-the-three-year-promise) — where devotion outlasts the body that held it
-- [The Fox Bride and the Stolen Cup: A Qing Dynasty Ghost Story](/posts/the-fox-bride-and-the-stolen-cup) — a fox tale that resists the easy moral
-- [The Old Gardener and the Flower Spirits: A Northern Song Tale of Cosmic Justice](/posts/the-old-gardener-and-the-flower-spirits) — where the real magic is seeing clearly
+- [Judge Lu](/posts/the-hell-judge-who-came-over-for-drinks) — Xu pours wine for the drowned. Zhu Erdan goes to a temple and carries his drinking companion home on his back.
+- [The Three Tricks Every Ghost Has](/posts/the-three-tricks-every-ghost-has) — Wang Liulang lets a woman cross the river safely. What happens when a ghost sets out to claim her replacement?

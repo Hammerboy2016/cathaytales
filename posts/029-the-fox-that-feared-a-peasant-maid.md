@@ -165,10 +165,5 @@ This is one of the very early stories in *Luanyang Xiaoxia Lu I*, the opening vo
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Friend Who Forgot How to Leave: A Qing Dynasty Ghost Story](/posts/the-friend-who-forgot-how-to-leave) — a ghost story that refuses the happy ending
-- [The Night the Dead Sat Up Crying: A Qing Dynasty Ghost Story](/posts/the-night-the-dead-sat-up-crying) — where the haunting is less about the ghost and more about the witness
-- [The Skull That Blew Cold Air Through the Mat: A Qing Dynasty Ghost Story](/posts/the-skull-that-blew-cold-air-through-the-mat) — a tale of supernatural persistence that feels strangely domestic
-- [The Night the Foxes Tried to Saw Down a Tree: A Qing Dynasty Ghost Story](/posts/the-night-the-foxes-tried-to-saw-down-a-tree) — a fox tale that resists the easy moral
-- [The Scholar Whose Ghost Kept Asking the Ancients One Question: A Qing Dynasty Ghost Story](/posts/the-scholar-whose-ghost-asked-the-ancients-one-question) — where the debt is paid not in revenge but in mercy
+- [The Exam for City God](/posts/the-scholar-who-died-to-take-the-exam) — The fox questions a magistrate’s motives. Song Tao’s exam essay takes up the delicate matter of when a good deed deserves no reward.
+- [The Fox Widow Who Raised Her In-Laws](/posts/the-fox-wife-who-raised-her-in-laws) — One fox stands in awe of a devoted daughter-in-law. Another fox takes on that duty herself.

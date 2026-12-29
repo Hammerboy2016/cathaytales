@@ -218,23 +218,11 @@ The Recorder of Strange Tales[^yishishi] adds:
 
 ## Translator's Reflection
 
-The first time I read this story, I thought it was just a horror story. *Painted Skin* — the demon paints a human skin every day and wears it like a coat to seduce men. Pu Songling has a real talent for that single image, the green face bent over the bed, working with a brush. I'd seen it referenced everywhere in modern Chinese horror movies and didn't know it came from him.
+Wang sees a demon lift a human skin and shake it out 如振衣状, as you’d shake out a garment. Later the Daoist rolls up the same skin like a painted scroll. It’s light enough for one person to handle either way.
 
-But that's not what the story is actually about. The story is about Wang's wife.
+Watch what it takes for Chen to put her husband back together. She needs both hands to hold the wound shut. The slightest easing of her grip lets the warmth escape. She tears strips of silk to do the work her hands can’t keep doing all night.
 
-Wang sees a pretty stranger on the road and brings her home into the room where he sleeps. He hides her from his wife at first. When his wife finds out, she begs him to send the girl away. He refuses. A Daoist warns him on the street that he is dying. He decides the Daoist is a con artist. The demon eventually rips his chest open and takes his heart.
-
-Then the *wife* — who did nothing wrong — has to do all the work. She has to send for help. She has to kneel in the dirt of the marketplace in front of a crowd. She has to let a filthy beggar slap her with a stick. She has to swallow his spit while strangers watch.
-
-That's where Pu Songling's last paragraph hits like a blow. *A man hunts other women for their looks, and his own wife, in the end, has to swallow a stranger's filth.* The disgrace bounces. He cheats — she ends up choking on a stranger's mouth.
-
-What I notice on a careful reading is that Pu Songling doesn't actually punish Wang very hard. Wang dies for one night and comes back. He gets to wake up and say, *I had a strange dream and my stomach hurts a bit.* That's it. That's his entire experience of being murdered.
-
-The wife, on the other hand, lives every minute of it. She holds his torn-open body. She walks to the market. She kneels. She gets hit. She eats the spit. She vomits the heart up. She binds the wound. She sits up half the night with the corpse, watching for breath at the nostrils.
-
-The horror of *Painted Skin* isn't really the demon. The demon is honest, in a way — it tells Wang the rules from the start (*don't tell anyone*), it warns the Daoist before it kills (*I'm not spitting up food I already swallowed*), it does what demons do. The horror is what an ordinary man's appetite makes a faithful wife do, while the man himself sleeps through most of it.
-
-There's one detail in the original I didn't want to flatten in translation. When Pu Songling describes the demon shaking out the skin, he uses *如振衣状* — *the way you shake out a coat*. The most chilling thing about the painted skin isn't that it's painted. It's that it's worn. Casually. Like clothes. That's the real picture you can't get out of your head.
+By morning Wang has a small ache and the impression he’s had a dream. Chen has had time to feel the lump go down her throat, wait for the heat to return to his body and check his breath in the dark. Ask the two of them how long that night was.
 
 ---
 
@@ -300,10 +288,5 @@ By Western conventions *Painted Skin* sits between two genres: the supernatural 
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Skull That Blew Cold Air Through the Mat: A Qing Dynasty Ghost Story](/posts/the-skull-that-blew-cold-air-through-the-mat) — a ghost story that refuses the happy ending
-- [The Scholar Who Wiped a Ghost's Mouth with Toilet Paper: A Qing Dynasty Ghost Story](/posts/the-man-who-welcomed-a-ghost) — where the haunting is less about the ghost and more about the witness
-- [The Friend Who Forgot How to Leave: A Qing Dynasty Ghost Story](/posts/the-friend-who-forgot-how-to-leave) — a tale of supernatural persistence that feels strangely domestic
-- [The Disciple Who Wanted to Walk Through Walls: A Qing Dynasty Tale of Daoist Magic](/posts/the-disciple-who-wanted-to-walk-through-walls) — proof that Taoist fiction is philosophy wearing a trickster's mask
-- [The Silver Needle That Turned Black: A 13th-Century Chinese Poison Test](/posts/the-silver-needle-that-turned-black) — where the debt is paid not in revenge but in mercy
+- [The Fox Woman Who Kept Her Vow](/posts/the-fox-woman-who-kept-her-vow) — Wang looks through a window. Zheng peers through a gate. Both have been warned about the woman they met.
+- [Judge Lu](/posts/the-hell-judge-who-came-over-for-drinks) — Wang’s wife needs a heart to save his life. Judge Lu thinks a new one might improve a scholar’s prose.

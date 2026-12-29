@@ -157,10 +157,5 @@ What makes the Chinese version distinctive is that the wife is not divine, not a
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Couple Who Became Mandarin Ducks: A Warring States Love Tragedy](/posts/the-couple-who-became-mandarin-ducks) — another tale of love across boundaries
-- [The Tavern Daughter Who Came Back from Her Grave: A Northern Song Ghost Love Story](/posts/the-tavern-daughter-who-came-back-from-her-grave) — a romance that treats death as a minor inconvenience
-- [The Courtesan Who Drowned a Fortune to Punish a Coward: A Ming Dynasty Tragedy](/posts/the-courtesan-who-threw-treasures-into-the-river) — where devotion outlasts the body that held it
-- [The Son Who Cut Off His Own Head for Revenge: A Six Dynasties Ghost Story](/posts/the-son-who-cut-off-his-own-head-for-revenge) — a karmic puzzle where the answer is quieter than you'd expect
-- [The Country Where Even the Tavern Boys Spoke Classical Chinese: A Qing Dynasty Satire](/posts/the-country-where-the-tavern-boys-spoke-classical-chinese) — where the real magic is seeing clearly
+- A lamp comes between Tan and his wife. In [Nie Xiaoqian](/posts/nie-xiaoqian-the-ghost-bride), a swordsman’s bag keeps a ghost from crossing the threshold.
+- For another marriage that leaves a child and a puzzle behind, follow the wounded deer in [The Hunter Who Married the Magistrate’s Dead Daughter](/posts/the-hunter-who-married-the-magistrates-dead-daughter).

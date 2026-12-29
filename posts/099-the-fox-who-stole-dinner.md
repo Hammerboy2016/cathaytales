@@ -57,7 +57,7 @@ The little word “even” in “if even one of us” brings out just how little
 
 Then Yuan Mei gives each man four characters of his own. 錢公登第, Qian passed. 蔡遲一科, Cai was a sitting behind. The man whose question saved dinner has the longer wait.
 
-*For another exam with a supernatural twist, try [The Scholar Who Died to Take the Exam](/posts/the-scholar-who-died-to-take-the-exam). For a banquet where a human steals from the foxes, read [The Fox Bride and the Stolen Cup](/posts/the-fox-bride-and-the-stolen-cup).*
+*Cai bargains for a meal. In [The Exam for City God](/posts/the-scholar-who-died-to-take-the-exam), a successful candidate bargains for nine more years at home. For a banquet where a human steals from the foxes, read [The Fox Bride and the Stolen Cup](/posts/the-fox-bride-and-the-stolen-cup).*
 
 [^names]: Yuan Mei slips an official title between each man’s family name and given name. In 錢方伯琦 the name is 錢琦, Qian Qi. In 蔡觀察應彪 it is 蔡應彪, Cai Yingbiao. The titles give the reader a glimpse of both men’s futures before either has sat down to dinner.
 

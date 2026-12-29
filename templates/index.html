@@ -53,9 +53,14 @@
   </header>
 
   <main class="container library">
+    <section id="reading-list" class="saved-shelf" aria-labelledby="saved-title" hidden>
+      <div class="shelf-title"><h2 id="saved-title">Your reading list</h2><a href="#stories">Find a tale ↓</a></div>
+      <p>Saved in this browser. Open a tale or remove it from your list.</p>
+      <ul></ul>
+    </section>
     {{HOW_TO_READ}}
     <section class="archive" id="stories" aria-labelledby="archive-title">
-      <div class="shelf-title"><h2 id="archive-title">The story archive</h2><a href="#series-list">Browse by book ↓</a></div>
+      <div class="shelf-title"><h2 id="archive-title">The story archive</h2><a href="#series-list">Browse by collection ↓</a></div>
       <div class="archive-controls" hidden>
         <label>Search<input type="search" id="find-tale" placeholder="Story, character or Chinese title" autocomplete="off"></label>
         <label>Collection<select id="book-filter"><option value="">All collections</option>{{SOURCE_OPTIONS}}</select></label>
@@ -67,7 +72,7 @@
     </section>
     {{HUB_ENTRIES}}
     <section class="book-index" id="series-list" aria-labelledby="book-heading">
-      <h2 id="book-heading">Browse by book</h2>
+      <h2 id="book-heading">Browse by collection</h2>
       {{SOURCES}}
     </section>
     <section id="subscribe" class="subscribe-section">

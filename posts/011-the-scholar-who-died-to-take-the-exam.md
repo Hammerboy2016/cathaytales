@@ -1,151 +1,132 @@
 ---
-title: "The Scholar Who Died to Take the Exam: A Qing Dynasty Ghost Story"
+title: "The Exam for City God"
 slug: "the-scholar-who-died-to-take-the-exam"
 date: "2026-06-08"
+updated: "2026-12-29"
 series: "liaozhai"
+source_book: "Liaozhai Zhiyi (聊斋志异)"
 volume: "Liaozhai Zhiyi (聊斋志异) — Volume I, Tale 1"
 tale_number: 11
 title_zh: "考城隍"
 hub: "Afterlife & Underworld"
 dynasty: "Qing"
-tags: ["ghost story", "underworld", "Qing dynasty", "Pu Songling", "Liaozhai", "filial piety", "karmic justice", "classical Chinese tale"]
-excerpt: "A scholar lies dying — and a messenger arrives on a white horse to escort him to an examination hall. The examiners are ghosts. The test question: one line about intention."
-seo_description: "A classical Chinese ghost story by Pu Songling, translated: a scholar is called to the underworld to take an exam — and his answer changes him."
+tags: ["City God", "Chenghuang", "Song Tao", "Pu Songling", "Liaozhai", "Guan Yu", "filial piety", "civil service exams", "Qing dynasty"]
+excerpt: "Two desks, two candidates, one vacancy. The gods want Song Tao to start work at once. Who will look after his mother?"
+seo_description: "Read Pu Songling’s The Exam for City God in English, with the Chinese text. What does Song Tao’s answer say about good deeds, harm and intent?"
 ---
 
-# The Scholar Who Died to Take the Exam / 考城隍
+# The Exam for City God / 考城隍
 
-### *The opening tale of Liaozhai — the ghost story collection that invented the Chinese ghost genre*
+*By Pu Songling (蒲松龄) · The opening tale of [Liaozhai Zhiyi, volume 1](https://zh.wikisource.org/wiki/聊齋志異/第01卷#考城隍) · Complete English translation and notes by Cathay Tales with AI assistance.*
 
-*From **Strange Tales from a Chinese Studio** (聊斋志异), Volume I, Tale 1 — by Pu Songling (蒲松龄, 1640–1715) · Translated with annotations*
+My elder sister’s husband had a grandfather named Song Tao. He was a student on a stipend at the county school.[^student]
 
----
+One day, as he lay sick in bed, he saw a clerk coming toward him, a summons in hand, leading a horse with a white blaze on its forehead.
 
-> A scholar lay sick in bed when a messenger rode up on a white horse and said: "You are summoned to take an examination." The scholar had been dead for three days.
+“Please come and sit the exam.”
 
----
+“But the education commissioner hasn’t arrived yet,” said Song. “How can there be an exam already?”
 
-## The Story
+The clerk gave no answer. He just kept hurrying him along.
 
-One autumn day, Song Tao (宋焘, a county-level *shengyuan* — a government-sponsored student)[^linshi] fell ill and lay resting on his bed. Around midday, he heard voices outside and looked up to see an official in ceremonial robes, holding a summons, leading a horse with a white blaze on its forehead.
+Sick as he was, Song managed to get on the horse and follow. The road was quite strange to him. They came to a walled city grand enough to be a king’s capital. After a while they entered an official residence with magnificent halls.
 
-"Your presence is requested at the examination," the official announced.
+More than ten officials sat above him. He could put a name to only one of them, Guan Yu.[^guan]
 
-Song Tao was confused. "The Provincial Commissioner hasn't announced a session yet," he said. "How can there already be an examination?"
+Under the eaves stood two desks and two stools. A scholar had already taken the lower seat. Song sat down shoulder to shoulder with him. There were brushes and paper on both desks.
 
-The official said nothing, only urged him to hurry.
+Down flew a sheet of paper with the essay topic. Eight characters in all.
 
-Song Tao mounted the horse despite his fever, and they rode out. The roads were completely unfamiliar. After some hours, they came to a city — grander than any he had seen, with gates like a royal capital. Inside the official compound, the halls were magnificent.
+> One person, two people. With intent, without intent.
 
-At the head of the hall sat more than a dozen officials. Song Tao recognized none of them, except one: **Guan Yu** (关羽, a Three Kingdoms general who became a god — known as *Guan Gong*, "Lord Guan"), seated among the divine judges[^guan].
+The two men finished their essays and submitted them to the court. One passage in Song’s essay ran as follows.
 
-Two writing desks had been set beneath the eaves. A young man already sat at one; Song Tao joined him at the other. Paper and brushes waited at each station.
+> Do good deliberately and, good though the deed may be, it earns no reward. Do wrong unwittingly and, wrong though the deed may be, it earns no punishment.
 
-A question fluttered down from above. It read:
+The gods passed his essay around, praising it to the skies. They called Song forward.
 
-> **"One person or two. With intention or without."**
+“There’s a vacancy for a City God in Henan.[^god] You’re just the man for the job.”
 
-Both men wrote their essays in silence. When Song Tao submitted his, one passage read: *"An act of goodness done with intention deserves no reward — even though the act was good. An act of harm done without intention warrants no punishment — even though the harm occurred."*
+Only then did Song understand. He knocked his forehead against the ground and wept.
 
-The officials passed the essay among themselves, praising it. Song Tao was called forward.
+“How could I possibly turn down such an honor? But my mother is seventy. There’s no one else to look after her. Please let me stay until she’s lived out her days. Then I’ll serve wherever you send me.”
 
-"The position of **City God** (城隍, a guardian spirit of a specific city in the bureaucratic underworld)[^yinshi] for Henan Province has opened," they told him. "You are qualified for the role."
+One of the figures above him, a man who looked like an emperor, immediately ordered a check of his mother’s lifespan in the registers.
 
-Only then did Song Tao understand. He had died. He dropped to his knees and wept.
+A long-bearded clerk took up a volume, leafed through it and reported, “Nine years left in the world of the living.”
 
-"I dare not refuse the imperial appointment," he said. "But my mother is seventy years old. She has no one else to care for her. I ask only to serve out her remaining days on earth — then I will take up my post."
+While they were all wondering what to do, Lord Guan spoke up.
 
-The highest-ranked official ordered a clerk to consult the register of lifespans. A long-bearded scribe flipped through the records and reported: "She has nine years remaining."
+“Why don’t we let Scholar Zhang hold the seal of office for nine years? Then they can change places.”[^seal]
 
-The officials conferred. Guan Yu spoke up: "Let the young scholar here serve in the meantime. After nine years, Song Tao can take over."
+So they told Song, “You ought to take up your post at once. In consideration of your kindness and devotion to your mother, we grant you nine years’ leave. When the time is up, we’ll send for you again.”
 
-So it was decided. The official told Song Tao: "You showed such filial devotion toward your mother that we grant you leave. Return to the living world. At the end of nine years, we will summon you again."
+They had a few words of encouragement for the other scholar too. The two men bowed low and came down together.
 
-The officials gave the young scholar some words of encouragement, and both men bowed and descended from the hall.
+The scholar took Song’s hand and walked with him out into the countryside. He introduced himself as a man named Zhang from Changshan and gave Song a poem in farewell. All that anyone remembers of it now are these lines.
 
-The young scholar walked Song Tao to the outer gates. At the city wall, he clasped Song Tao's hand and said goodbye.
+> With flowers and wine, spring stays forever.<br>
+> Without candle or lamp, night shines by itself.
 
-"I am Zhang of Longshan," he said. Then he pressed a poem into Song Tao's hand — but by the time Song Tao reached home, he could only recall two lines:
+Song mounted the horse and the two parted. As he reached his village, it was as if he’d suddenly woken from a dream.
 
-> *Where there are flowers and wine, spring lasts forever;*  
-> *Without candles or lamps, night shines of itself.*
+He’d been dead for three days.
 
-Song Tao rode home. The moment he crossed his threshold, it was like waking from a dream.
+His mother heard groaning inside the coffin and helped him out. Half a day passed before he could speak.
 
-He had been dead for three days.
+Inquiries in Changshan turned up a scholar named Zhang who had indeed died that very day.
 
-His mother heard a groan from inside the coffin. She pried it open. It took half a day before Song Tao could speak.
+Nine years later, just as the clerk had said, Song’s mother died. Once he’d seen to her burial, he washed, went into his room and died.
 
-He made inquiries about Longshan. Yes — there had been a Zhang scholar there. He had died on that very same day.
+His wife’s family lived just inside the west gate of the city. Suddenly they saw Song in a great procession of carriages and horses. His horse wore an ornate breast strap and had red silk at the bit. Song stepped into their hall, bowed once and went on his way.
 
-Nine years later, Song Tao's mother passed away. After the funeral rites, Song Tao washed himself, entered his room, and died peacefully.
+They looked at one another in astonishment. They had no idea he’d become a god. They hurried to the village to ask after him. He was already dead.
 
-His father-in-law lived on the western side of the city. One afternoon he looked up to see Song Tao arriving in an official's carriage, wearing golden ornamentation and red bridles, followed by a grand procession. Song Tao bowed once at the hall and left.
+Song himself wrote a short account of his life. Sadly, it was lost in the troubles. These are just the bare outlines.
 
-The family was bewildered — was he alive? A god? They sent someone to Song Tao's village to ask. He had been dead for some time.
+## What did the gods ask?
 
----
+Read the exam paper again. 一人二人，有心无心. Eight characters, four pairs. The last two pairs give us the puzzle about intent. The first two could be counting the candidates under the eaves.
 
-## Translator's Reflection
+Pu lets us see just a scrap of one essay. It picks up the second half of the question, 有心无心. Song keeps the words *good* and *wrong* even when he takes away the reward and the punishment. Even the wrong done by accident still counts as a wrong.
 
-This is the opening tale of *Liaozhai Zhiyi*[^chuanqi] — the collection that would eventually grow to nearly five hundred stories and define the Chinese ghost genre for three centuries. Pu Songling began writing it at nineteen, spent decades accumulating stories told by travelers and villagers, and died before it was finished.
+But why would anyone lose out by doing good on purpose? One way to read 有心 is to imagine someone doing a kindness with one eye on the prize. Try a harder example. Song has just made a deliberate choice to care for his mother. The gods praise him for it. Does that make his nine years a reward?
 
-What gets me about this story isn't the ghost examination — that premise is strange enough on its own. It's the test question. "One person or two. With intention or without." Eight characters. And Song Tao's answer isn't a philosophical treatise — it's a single, devastating sentence about whether the universe grades on intent or outcome.
+Look at how they arrive at the number. The clerk opens the register to his **mother’s** entry. If she had five years left, five would have done. The time is measured by her need.
 
-*"An act of goodness done with intention deserves no reward."*
+And here the first four characters begin to matter. One person, two people. For one man to go home, someone else must take the job. We never get to read a word of Zhang’s essay. Instead we get two lines of his poem, and then, from Changshan, the news of his death.
 
-I've been sitting with that line. Because on the surface it sounds generous — reward the heart behind the action, not the result. But read again and it cuts the other way: if you did something good *because you wanted the credit*, the universe is keeping score. The good you did is still good. But the motivation? Noted.
+*In [Judge Lu](/posts/the-hell-judge-who-came-over-for-drinks), the judge marks Zhu Erdan’s essays in red. Then he decides it’s the writer who needs work. In [The Fox Who Stole Dinner](/posts/the-fox-who-stole-dinner), a hungry candidate tries to win back dinner for a whole party on the strength of a single passing grade.*
 
-And the second half — harm done without intent deserves no punishment — that's harder. It asks: if someone makes a terrible mistake with no malice, should they be held to account? The answer here is no. But it also implies the reverse: harm done *with* intent will be punished, even if it fails.
+[^student]: A [*shengyuan* (生员)](https://dict.revised.moe.edu.tw/dictView.jsp?ID=132590&la=1&powerMode=0) had earned a place at a local government school by examination. Song was a [*linsheng* (廪生)](https://dict.revised.moe.edu.tw/dictView.jsp?ID=64841&la=0&powerMode=0), one of the students who received a government allowance.
 
-Where does that leave us? Somewhere complicated. Not the tidy karmic ledger I might have expected from a Qing dynasty moral tale — more like a quiet argument between justice and mercy, played out in the underworld examination hall.
+[^guan]: The one face Song recognizes belongs to Guan Yu. Pu first calls him 关壮缪, using his posthumous title, then 关帝, Lord Guan, when he speaks. See [the notes to the Chinese text](https://zh.wikisource.org/wiki/聊齋志異/第01卷#考城隍).
 
-What I also can't stop thinking about: Guan Yu is there. The actual historical general, the war hero who became a god. And he's the one who makes the practical call — let Zhang serve for nine years. No judgment from him about whether the system is fair. Just: here's a solution, let's move.
+[^god]: A [*chenghuang* (城隍)](https://dict.revised.moe.edu.tw/dictView.jsp?ID=124385) guards a city and has authority over the local dead. The gods say there’s a post open somewhere in Henan. They leave the city unnamed.
 
-Zhang's two-line parting poem stuck with me too: *"Where there are flowers and wine, spring lasts forever; without candles or lamps, night shines of itself."* A scholar who died young, sent to serve as a City God, and his farewell is about finding light in darkness. That hit me harder than I expected.
-
----
-
-[^guan]: **Guan Yu** (关羽, 160–220 CE) was a Three Kingdoms general who served Liu Bei. After his death he was deified, accumulating titles over centuries until he became one of the most revered gods in the Chinese pantheon — a guardian of justice, wealth, and the scholarly examination system. In the underworld bureaucracy of folk religion, he serves as a divine judge.
-
-[^yinshi]: **Yīnshì** (阴司) — the bureaucratic underworld in Chinese folk religion, modeled on the imperial court. City Gods (城隍) are its local magistrates, governing the spirits of the dead within a specific territory, much as their human counterparts govern the living.
-
-[^chuanqi]: **Chuánqí** (传奇) means tales of the marvelous. The opening story of *Liaozhai* borrows a device familiar from tales of the strange. Names, local offices and a survivor’s testimony make an impossible encounter read like a case that could be checked.
-
-[^linshi]: **Shēngyuán** (生员, literally "living students") — students who passed the county-level civil examination and earned government recognition. They were the lowest tier of the formal examination hierarchy, entitled to a small stipend and certain legal privileges. Song Tao was a *lǐn shēng* (廪生), a senior rank within this tier.
+[^seal]: 摄篆 means to exercise authority temporarily in someone else’s place. Pu’s verbs tell us who holds the job and who can wait. Zhang takes charge of the seal. Song is granted leave, 给假, before he’s worked a day.
 
 <details class="original-text">
-<summary>📜 Original Text in Classical Chinese · 文言原文</summary>
+<summary>Read the complete Chinese text · 蒲松龄《聊斋志异》卷一〈考城隍〉</summary>
 
-> 予姊丈之祖，宋公讳焘，邑廪生。一日，病卧，见吏人持牒，牵白颠马来，云："请赴试。"公言："文宗未临，何遽得考？"吏不言，但敦促之。公力疾乘马从去。路甚生疏。至一城郭，如王者都。移时入府廨，宫室壮丽。上坐十余官，都不知何人，惟关壮缪可识。檐下设几、墩各二，先有一秀才坐其末，公便与连肩。几上各有笔札。俄题纸飞下，视之，八字，云："一人二人，有心无心。"二公文成，呈殿上。公文中有云："有心为善，虽善不赏；无心为恶，虽恶不罚。"诸神传赞不已。召公上，谕曰："河南缺一城隍，君称其职。"公方悟，顿首泣曰："辱膺宠命，何敢多辞？但老母七旬，奉养无人，请得终其天年，惟听录用。"上一帝王像者，即命稽母寿籍。有长须吏，捧册翻阅一过，白："有阳算九年。"共踌躇间，关帝曰："不妨令张生摄篆九年，瓜代可也。"乃谓公："应即赴任，今推仁孝之心，给假九年。及期，当复相召。"又勉励秀才数语。二公稽首并下。秀才握手，送诸郊野，自言长山张某。以诗赠别，都忘其词，中有"有花有酒春常在，无烛无灯夜自明"之句。公既骑，乃别而去。及抵里，豁若梦寤。时卒已三日。母闻棺中呻吟，扶出，半日始能语。问之长山，果有张生，于是日死矣。后九年，母果卒。营葬既毕，浣濯入室而殁。其岳家居城中西门内，忽见公镂膺朱幩，舆马甚众，登其堂，一拜而行。相共惊疑，不知其为神。奔讯乡中，则已殁矣。公有自记小传，惜乱后无存，此其略耳。
+> 予姊丈之祖，宋公讳焘，邑廪生。一日，病卧，见吏人持牒，牵白颠马来，云：“请赴试。”公言：“文宗未临，何遽得考？”吏不言，但敦促之。公力疾乘马从去。路甚生疏。至一城郭，如王者都。移时入府廨，宫室壮丽。上坐十余官，都不知何人，惟关壮缪可识。
+>
+> 檐下设几、墩各二，先有一秀才坐其末，公便与连肩。几上各有笔札。俄题纸飞下，视之，八字，云：“一人二人，有心无心。”二公文成，呈殿上。公文中有云：“有心为善，虽善不赏；无心为恶，虽恶不罚。”
+>
+> 诸神传赞不已。召公上，谕曰：“河南缺一城隍，君称其职。”公方悟，顿首泣曰：“辱膺宠命，何敢多辞？但老母七旬，奉养无人，请得终其天年，惟听录用。”
+>
+> 上一帝王像者，即命稽母寿籍。有长须吏，捧册翻阅一过，白：“有阳算九年。”共踌躇间，关帝曰：“不妨令张生摄篆九年，瓜代可也。”乃谓公：“应即赴任，今推仁孝之心，给假九年。及期，当复相召。”又勉励秀才数语。
+>
+> 二公稽首并下。秀才握手，送诸郊野，自言长山张某。以诗赠别，都忘其词，中有“有花有酒春常在，无烛无灯夜自明”之句。
+>
+> 公既骑，乃别而去。及抵里，豁若梦寤。时卒已三日。母闻棺中呻吟，扶出，半日始能语。问之长山，果有张生，于是日死矣。
+>
+> 后九年，母果卒。营葬既毕，浣濯入室而殁。
+>
+> 其岳家居城中西门内，忽见公镂膺朱幩，舆马甚众，登其堂，一拜而行。相共惊疑，不知其为神。奔讯乡中，则已殁矣。
+>
+> 公有自记小传，惜乱后无存，此其略耳。
 
-*Source: 《聊斋志异·卷一·考城隍》 — 蒲松龄 (1640–1715). Public domain. [汉典古籍 zdic.net](https://gj.zdic.net/jibu/904/28329.html).*
+*The public-domain tale in simplified characters, with paragraph breaks added. This text keeps the opening 予姊丈之祖, also found in [the simplified text at Gushiwen](https://www.gushiwen.cn/guwen/bookv_2db2dae7fe3f.aspx). [Wikisource](https://zh.wikisource.org/wiki/聊齋志異/第01卷#考城隍) has 予姊夫之祖. Both identify Song as the grandfather of the narrator’s older sister’s husband.*
 
 </details>
-
-<details class="historical-context">
-<summary>🏛️ Historical Context · 历史背景</summary>
-
-**About the Author: Pu Songling (蒲松龄, 1640–1715)**
-
-Pu Songling took the imperial civil examination thirty-one times without passing beyond the provincial level. He spent most of his life as a village schoolteacher and private tutor, scraping by on modest fees. He began collecting strange tales from travelers who stopped at his village teahouse, eventually assembling nearly five hundred stories under the title *Liaozhai Zhiyi* ("Strange Tales from a Chinese Studio"). The collection was never published in his lifetime. It circulated in manuscript form among friends and eventually reached print in the 1760s, decades after his death.
-
-**Why This Is Tale One**
-
-*Liaozhai* was compiled over decades, and its arrangement varied across manuscripts. But "Examination of the City God" appears first in nearly every edition, including Pu Songling's original draft. Scholars read it as the author's statement of purpose: a tale about the帘 (帘) — the moral logic of the universe, where good intentions and good outcomes are weighed separately, and where even death cannot void a filial promise.
-
-**The Underworld Examination Hall**
-
-The idea of the dead taking civil service examinations reflects Song dynasty and Ming dynasty folk religion's systematization of the afterlife. Underworld bureaucracy became a mirror of the living bureaucracy — with the same ranks, the same procedures, and the same examination culture that defined the lives of ambitious men like Pu Songling. For a man who failed thirty-one examinations, writing a story where his protagonist passes the death-version test might have been its own small consolation.
-
-</details>
-
-## Related Tales
-
-If you enjoyed this story, you might also like:
-
-- [The Ghost Who Resigned Twice: A Ming Dynasty Ghost Story](/posts/the-ghost-who-resigned-twice) — a journey into the bureaucracy of the dead
-- [The Magistrate Who Climbed Down a Well into Hell: A Qing Dynasty Ghost Story](/posts/the-magistrate-who-climbed-down-into-hell) — where the underworld runs on the same paperwork as the living
-- [The Hell Judge Who Came Over for Drinks: A Qing Dynasty Ghost Story](/posts/the-hell-judge-who-came-over-for-drinks) — a story of what happens after the last breath — and the first complaint
-- [Nie Xiaoqian, the Ghost Bride of Lan Ruo Temple: A Qing Dynasty Ghost Story](/posts/nie-xiaoqian-the-ghost-bride) — a love story in which the grave is a threshold, not a wall
-- [The Pillow That Dreamed a Lifetime in a Bowl of Millet: A Tang Dynasty Tale of Borrowed Glory](/posts/the-pillow-that-dreamed-a-lifetime) — where the real magic is seeing clearly

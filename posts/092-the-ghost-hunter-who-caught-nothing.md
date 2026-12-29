@@ -230,10 +230,5 @@ What I did not expect, translating it, is how little the story needs its ghost. 
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Young Man Who Sold a Ghost at the Market](../posts/the-young-man-who-sold-a-ghost) — the tale Jiang Sanmang heard, and mistook for a business model
-- [The Pedant Whose Ghost Friend Saw No Light](../posts/the-pedant-whose-ghost-friend-saw-no-light) — Ji Yun on what a scholar's learning looks like from the other side
-- [The Scholar Whose Ghost Asked the Ancients One Question](../posts/the-scholar-whose-ghost-asked-the-ancients-one-question) — a man destroyed by taking old books literally
-- [The Ghost Who Sat Beneath the Lilac Tree](../posts/the-ghost-who-sat-beneath-the-lilac-tree) — the same collection at its most tender
-- [The Beggar's Wife the Judge Refused to Honor](../posts/the-beggars-wife-the-judge-refused-to-honor) — the same collection at its most bitter
+- [The Young Man Who Sold a Ghost at the Market](/posts/the-young-man-who-sold-a-ghost) is the tale Jiang Sanmang mistook for a business model. See what the original seller does with a mouthful of spit.
+- Jiang takes a ghost story literally. [Liu Yuchong](/posts/the-scholar-whose-ghost-asked-the-ancients-one-question) puts the same faith in a book on irrigation and nearly drowns a village.

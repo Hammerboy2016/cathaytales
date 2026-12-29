@@ -24,6 +24,24 @@
     if(e.target.open && e.target.matches('.original-text')) logEvent('read_source');
   }, true);
 
+  // Only expand a passage when a reader chooses its link.
+  const source = one('details#source');
+  if (source) {
+    const reveal = () => {
+      if (location.hash === '#source') source.open = true;
+    };
+    reveal();
+    window.addEventListener('hashchange', reveal);
+    one('.passage-links a[href="#source"]')?.addEventListener('click', () => { source.open = true; });
+  }
+  document.querySelectorAll('.line-choices details').forEach(option => {
+    option.addEventListener('toggle', () => {
+      if (!option.open || option.dataset.counted) return;
+      option.dataset.counted = 'yes';
+      logEvent('compare_translation', {passage:option.dataset.study});
+    });
+  });
+
   const search = one('#find-tale');
   if (search) {
     const book = one('#book-filter'), length = one('#length-filter'), more = one('#more-tales');
@@ -122,4 +140,92 @@
     progress();
     checkDepth();
   }
+})();
+
+// Opt-in reading list. Render titles from the local catalogue, never from storage.
+(() => {
+  const shelf = document.querySelector('#reading-list');
+  const end = document.querySelector('.save-actions');
+  if (!shelf && !end) return;
+  const key = 'ct-saved-v1';
+  const valid = path => typeof path==='string' && /^\/posts\/[a-z0-9-]+$/.test(path);
+  const current = new URL(document.querySelector('link[rel="canonical"]').href).pathname;
+  const getList = () => {
+    const list = JSON.parse(localStorage.getItem(key) || '[]');
+    return Array.isArray(list) ? [...new Set(list.filter(valid))] : [];
+  };
+  const catalog = new Map([...document.querySelectorAll('#catalog a')].map(a=>[a.pathname,a]));
+  const button = (label, action) => {
+    const el = document.createElement('button');
+    el.type='button';
+    el.textContent=label;
+    el.addEventListener('click',action);
+    return el;
+  };
+  function toggle(item) {
+    try {
+      const list = getList(), add = !list.includes(item);
+      const next = add ? [item,...list] : list.filter(path=>path!==item);
+      if(next.length) localStorage.setItem(key,JSON.stringify(next));
+      else localStorage.removeItem(key);
+      paint();
+      if (add && location.hostname==='cathaytales.com' && typeof window.gtag==='function') {
+        window.gtag('event','save_tale');
+      }
+    } catch {
+      for (const block of document.querySelectorAll('.save-actions')) {
+        block.textContent='Browser storage unavailable. Use your browser’s bookmark instead.';
+      }
+    }
+  }
+  const controls = [];
+  if (end && valid(current)) {
+    const first = document.querySelector('.passage-links');
+    for (const holder of [first,end]) {
+      if(!holder) continue;
+      const block = holder===end ? end : document.createElement('span');
+      if (holder!==end) {block.className='save-actions';holder.append(block);}
+      const save = button('Save for later',()=>toggle(current));
+      const link=document.createElement('a');
+      link.href='/#reading-list';
+      link.textContent='Your list';
+      block.append(save,link);
+      controls.push({save,link,block});
+    }
+  }
+  function paint(){
+    let list;
+    try {list=getList();} catch {return;}
+    for(const {save,link,block} of controls) {
+      save.setAttribute('aria-pressed',String(list.includes(current)));
+      save.textContent=list.includes(current)?'Saved ✓':'Save for later';
+      link.hidden=!list.length;
+      block.hidden=false;
+    }
+    if(!shelf) return;
+    const ul=shelf.querySelector('ul');
+    ul.replaceChildren();
+    for(const item of list){
+      const story = catalog.get(item);
+      if(!story) continue;
+      const title=story.querySelector('h3').textContent;
+      const row=document.createElement('li'),link=document.createElement('a');
+      link.href=item;
+      link.dataset.entry='reading_list';
+      link.textContent=title;
+      const remove=button('Remove',()=>{
+        const index=[...ul.children].indexOf(row);
+        toggle(item);
+        const neighbor=ul.children[index]||ul.lastElementChild;
+        (neighbor?.querySelector('button')||document.querySelector('.primary-link'))?.focus();
+      });
+      remove.setAttribute('aria-label','Remove '+title+' from list');
+      row.append(link,remove);
+      ul.append(row);
+    }
+    shelf.hidden=!ul.children.length;
+  }
+  paint();
+  window.addEventListener('pageshow',paint);
+  window.addEventListener('storage',e=>{if(e.key===key||!e.key)paint()});
 })();

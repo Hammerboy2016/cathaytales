@@ -23,13 +23,9 @@ seo_description: "A classical Chinese ghost story by Yuan Mei, translated: a Sha
 
 ---
 
-> **[Hook]** In the sixth year of the Qianlong reign, a Huzhou clerk named Dong Changʼan[^dongchangan] took up a private-secretary posting under the magistrate of **Ruicheng county** in Shanxi. Ruicheng had a small temple whose front door had been chained shut for so long that no one in the district remembered why. Locals said there was *something inside*. Twice a year the chain was struck off for the seasonal sacrifices, and twice a year it went straight back on. Even the monk who was, on paper, in charge of the incense there did not dare sleep in the building. Then one evening a Shaanxi sheep-trader with a thousand head of livestock and nowhere to bed them down asked for the key. He had a heavy staff. He was, he said, not the kind of man who cared about local ghost stories. The villagers unlocked the door and stepped back. Six hours later he was in the top branches of a tree outside the town wall. Six hours after that, the county magistrate — a Manchu named **Tong** (佟公)[^tonggong] — arrived with shovels.
-
----
-
 ## The Story
 
-In the **sixth year of the Qianlong reign** — that is, 1741 by the Western reckoning — a man named **Dong Changʼan** (董畅庵), a native of Huzhou[^huzhou] in the wet green rice country of northern Zhejiang, traveled some fifteen hundred *li* northwest across two mountain ranges to take up a *mù* (幕) position — a private confidential secretary — in the magistrate's office of **Ruicheng county** (芮城县) in southern Shanxi. Ruicheng sits at the corner where the Yellow River bends east and starts to gouge its way toward the sea, on a strip of terraced loess that had been continuously farmed since before the founding of the Han. It was, in Qing administrative terms, a mid-sized county — populous enough to warrant its own magistrate, remote enough that the magistrate got to run it more or less as his own small kingdom.
+In the **sixth year of the Qianlong reign** — that is, 1741 by the Western reckoning — a man named **Dong Changʼan** (董畅庵)[^dongchangan], a native of Huzhou[^huzhou] in the wet green rice country of northern Zhejiang, traveled some fifteen hundred *li* northwest across two mountain ranges to take up a *mù* (幕) position — a private confidential secretary — in the magistrate's office of **Ruicheng county** (芮城县) in southern Shanxi. Ruicheng sits at the corner where the Yellow River bends east and starts to gouge its way toward the sea, on a strip of terraced loess that had been continuously farmed since before the founding of the Han. It was, in Qing administrative terms, a mid-sized county — populous enough to warrant its own magistrate, remote enough that the magistrate got to run it more or less as his own small kingdom.
 
 The county had, among its other institutions, a temple.
 
@@ -71,7 +67,7 @@ Nobody wanted to be the person who opened it.
 
 They filed a formal petition[^diegao] with the magistrate's office.
 
-**Magistrate Tong**, hearing the account, gave the practical, procedural, and — from the villagers' perspective — deeply alarming order that only a Qing official could give with any legal authority. He directed that *the platform holding the three statues of the sworn brothers be moved aside, and the ground beneath it dug up*.
+**Magistrate Tong**,[^tonggong] hearing the account, gave the practical, procedural, and — from the villagers' perspective — deeply alarming order that only a Qing official could give with any legal authority. He directed that *the platform holding the three statues of the sworn brothers be moved aside, and the ground beneath it dug up*.
 
 They dug. About ten feet down (*深丈许*, roughly one *zhàng* deep, which in Qing measurement is close to ten Western feet), they struck a coffin. The coffin was rotten. Its wood had gone soft and crumbled apart as they lifted the lid. Inside there was a corpse. Its burial clothes had entirely disintegrated. The body itself, however, was intact — and from head to foot it was covered in the same green fur that the sheep-trader had described from the night before.
 
@@ -117,9 +113,9 @@ But somewhere in Ruicheng county, in 1741, there was a house that had once been 
 
 ---
 
-[^dongchangan]: 董畅庵 was, by the internal logic of Yuan Mei's collection, a real person — a Zhejiang literatus who had taken a private-secretary (*mù* 幕) posting in a Shanxi county magistrate's office. In the Qing bureaucratic system, county magistrates arrived at their postings alone and hired their own confidential staff — legal secretaries, tax secretaries, and general clerks — out of pocket. These *muyou* (幕友) formed a professional class of educated men who never held official rank but who ran much of the actual administrative work of the empire. Yuan Mei's own father had served as such a *muyou* in Guangxi, and Yuan Mei used the *muyou* network as one of his richest sources for the material in *Zi Bu Yu*: they were literate, they traveled, they saw the courtroom filings, and they were happy to gossip.
+[^dongchangan]: The name 董畅庵 identifies the visitor from Huzhou. The sheep trader who stays at the temple is a different man.
 
-[^tonggong]: 佟公 — *Master Tong* — is one of Yuan Mei's characteristic naming choices. Tong (佟) is a Manchu clan-name; in the early Qing, members of the Tong lineage held some of the highest offices in the empire, and by the Qianlong era the surname had entered the general Manchu-elite pool. By naming the magistrate only *Master Tong*, Yuan Mei signals two things: that the magistrate was a bannerman (a Manchu, or a Han bannerman), not a Han Chinese official, and that the informant chain — Dong Changʼan → the Ruicheng magistrate's office → Yuan Mei's circle in Nanjing — was intact enough to place the surname without needing to embarrass the family with a full given name.
+[^tonggong]: In 佟公, Tong is the surname and 公 is a respectful form of address. The title in the English identifies his role in the story.
 
 [^huzhou]: 湖州 (Huzhou) is the district on the southern shore of Lake Tai (太湖), in northern Zhejiang. In the Qing it was one of the wealthiest districts in the empire, famous for its silk industry, its writing brushes (*Hu bi*, 湖笔), and its dense pipeline of literate men flowing into the imperial bureaucracy. A Huzhou man taking a *muyou* post fifteen hundred *li* northwest in Shanxi was following one of the most standard career paths of the mid-Qing educated class.
 
@@ -157,10 +153,5 @@ But somewhere in Ruicheng county, in 1741, there was a house that had once been 
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Ghost Who Forgot to Vanish: A Qing Dynasty Murder Mystery](/posts/the-ghost-who-forgot-to-vanish) — a ghost story that refuses the happy ending
-- [The Friend Who Forgot How to Leave: A Qing Dynasty Ghost Story](/posts/the-friend-who-forgot-how-to-leave) — where the haunting is less about the ghost and more about the witness
-- [The Fox That Feared a Peasant Maid: A Qing Dynasty Ghost Story](/posts/the-fox-that-feared-a-peasant-maid) — a tale of supernatural persistence that feels strangely domestic
-- [The Magistrate Who Climbed Down a Well into Hell: A Qing Dynasty Ghost Story](/posts/the-magistrate-who-climbed-down-into-hell) — the afterlife as mirror of the magistrate's courtroom
-- [The Country Where Politeness Killed Business: A Qing Dynasty Satire](/posts/the-country-where-politeness-kills) — where the real magic is seeing clearly
+- The sheep trader has company in the treetops. In [The Night the Foxes Tried to Saw Down a Tree](/posts/the-night-the-foxes-tried-to-saw-down-a-tree), the man hiding in the branches hears a saw start up.
+- The trader gets a warning before he beds down. The guest in [The Coffin Bed](/posts/the-old-man-who-slept-in-his-own-coffin) gets a close look at his roommate through a gap in the curtains.

@@ -189,10 +189,5 @@ The tale survives in modern Chinese partly because of the line attributed to Shi
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Ghost Who Forgot to Vanish: A Qing Dynasty Murder Mystery](/posts/the-ghost-who-forgot-to-vanish) — a ghost story that refuses the happy ending
-- [The Night the Dead Sat Up Crying: A Qing Dynasty Ghost Story](/posts/the-night-the-dead-sat-up-crying) — where the haunting is less about the ghost and more about the witness
-- [The Old Man Who Slept in His Own Coffin: A Qing Dynasty Ghost Story](/posts/the-old-man-who-slept-in-his-own-coffin) — a tale of supernatural persistence that feels strangely domestic
-- [The Couple Who Became Mandarin Ducks: A Warring States Love Tragedy](/posts/the-couple-who-became-mandarin-ducks) — a love story in which the grave is a threshold, not a wall
-- [The Fifteen Strings of Cash: A Joke That Killed Four People](/posts/the-fifteen-strings-of-cash) — where the debt is paid not in revenge but in mercy
+- Jiang Sanmang hears what Song Dingbo got for his ghost and starts calculating a daily wage. Follow him into the graveyard in [The Ghost Hunter Who Caught Nothing](/posts/the-ghost-hunter-who-caught-nothing).
+- Another traveler gets the upper hand by telling a ghost exactly what she’s about to do in [The Three Tricks Every Ghost Has](/posts/the-three-tricks-every-ghost-has).

@@ -158,10 +158,5 @@ It is also worth noticing that Ji Yun does not let himself off the hook. The gho
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Son Who Cut Off His Own Head for Revenge: A Six Dynasties Ghost Story](/posts/the-son-who-cut-off-his-own-head-for-revenge) — a story of karmic debt that refuses simple justice
-- [The Silver Needle That Turned Black: A 13th-Century Chinese Poison Test](/posts/the-silver-needle-that-turned-black) — a tale where retribution arrives from an unexpected quarter
-- [The Flies That Pointed to the Killer: A 13th-Century Chinese Forensic Case](/posts/the-flies-that-pointed-to-the-killer) — proof that karma in these texts is never mechanical
-- [The Fox That Feared a Peasant Maid: A Qing Dynasty Ghost Story](/posts/the-fox-that-feared-a-peasant-maid) — proof that the scariest ghosts are the ones who sit down and stay
-- [The Courtesan Who Drowned a Fortune to Punish a Coward: A Ming Dynasty Tragedy](/posts/the-courtesan-who-threw-treasures-into-the-river) — proof that in these texts, grief is just love with nowhere to go
+- For another theory about water, try [The Stone Beasts That Swam Upstream](/posts/the-stone-beasts-that-swam-upstream). A lecturer and an old soldier disagree about where to look for two stone lions.
+- Wang learns how to walk through a wall in [The Daoist of Mount Lao](/posts/the-disciple-who-wanted-to-walk-through-walls). The real test comes when he tries it at home.

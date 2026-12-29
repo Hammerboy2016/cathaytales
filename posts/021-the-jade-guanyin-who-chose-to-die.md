@@ -118,17 +118,11 @@ Later people said:
 
 ## Translator's Reflection
 
-The first time I read this story I was surprised by the ending. The woman — Xiu Xiu, though she's never actually called by name in the title — spends the whole story acting with extraordinary agency. She engineers the escape, she engineers the reunion, she engineers the revenge. She is not passive. She is not a victim who accepts her fate quietly.
+Guo talks. Xiu Xiu takes revenge. Cui Ning dies. The closing verse gives each of these people a line, and the commissioner gets one too.
 
-And then she kills Cui Ning.
+Read just the four expressions of inability. 捺不下, 禁不住, 舍不得, 撇不脱. The commissioner can’t master his temper. Guo can’t hold his tongue. Xiu Xiu can’t bear to part with the living man she loves. Cui Ning can’t get free of her.
 
-That seemed wrong to me, the first time. But the story doesn't present it as a villain's act. It presents it as a conclusion. The four-character summary — *four ghosts, one grave* — sounds almost peaceful. A family, reunited, finally.
-
-What was the alternative? She couldn't stay as a ghost — everyone knew. She couldn't exist alone. She couldn't live in the normal world. She had given everything she had to come back and make Guo suffer, and when it was done she had nowhere left to go. In the folk logic of this story, the only path forward was down.
-
-Feng Menglong — who compiled this tale in 1624, in the last years of the Ming dynasty — was one of the great editors of Chinese vernacular literature. He spent his life collecting stories about women who had no legal standing and no family protection, and he wrote about their suffering with a directness that embarrassed later moralizing editors. The closing quatrain is his: four lines, one for each person, each ending on a word that names their fundamental nature. For the seamstress it is *shē* (舍) — to cling, to refuse to let go. She clings to her living love. That is what she is. That is what kills them both.
-
-I keep coming back to the moment she gets into the palanquin. She knows she's going to disappear. She goes anyway. Not because she's forced. Because she wants Guo to see her. Because she wants the commissioner to know. The disappearing is the point.
+The first two lines give a powerful man’s temper and a subordinate’s gossip exactly the same weight on the page. The last two describe a single grip from opposite sides. By then the story has shown us Xiu Xiu reaching out with both hands.
 
 ---
 
@@ -194,10 +188,5 @@ I keep coming back to the moment she gets into the palanquin. She knows she's go
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Night the Dead Sat Up Crying: A Qing Dynasty Ghost Story](/posts/the-night-the-dead-sat-up-crying) — a ghost story that refuses the happy ending
-- [The Three Tricks Every Ghost Has: A Qing Dynasty Ghost Story](/posts/the-three-tricks-every-ghost-has) — where the haunting is less about the ghost and more about the witness
-- [The Teacher Whose Entire Wedding Party Was Dead: A Southern Song Ghost Story](/posts/the-teacher-whose-entire-wedding-party-was-dead) — a tale of supernatural persistence that feels strangely domestic
-- [The Philosopher Who Faked His Death to Test His Wife: A Late Ming Retelling of Zhuangzi](/posts/the-philosopher-who-faked-his-death-to-test-his-wife) — a karmic puzzle where the answer is quieter than you'd expect
-- [The Scholar Who Died to Take the Exam: A Qing Dynasty Ghost Story](/posts/the-scholar-who-died-to-take-the-exam) — where death is not an exit but a transfer
+- [The Exam for City God](/posts/the-scholar-who-died-to-take-the-exam) — Xiu Xiu comes back for Cui Ning. Song Tao asks the gods to let him go home for the sake of his mother.
+- [Han Ping and His Wife](/posts/the-couple-who-became-mandarin-ducks) — A lord tears Xiu Xiu and Cui Ning apart. Another ruler tries to keep two lovers apart even in burial.

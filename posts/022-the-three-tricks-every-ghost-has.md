@@ -134,10 +134,5 @@ I keep coming back to her last gesture. She doesn't argue with him. She doesn't 
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Teacher Whose Entire Wedding Party Was Dead: A Southern Song Ghost Story](/posts/the-teacher-whose-entire-wedding-party-was-dead) — a ghost story that refuses the happy ending
-- [The Beauty Wearing a Painted Skin: A Qing Dynasty Ghost Story](/posts/the-painted-skin) — where the haunting is less about the ghost and more about the witness
-- [The Girl Who Volunteered to Feed the Mountain Serpent: A Jin Dynasty Ghost Story](/posts/the-girl-who-volunteered-to-feed-the-mountain-serpent) — a tale of supernatural persistence that feels strangely domestic
-- [The Young Monk Who Could Not Forget the Tiger: A Qing Dynasty Ghost Story](/posts/the-young-monk-who-could-not-forget-the-tiger) — proof that Taoist fiction is philosophy wearing a trickster's mask
-- [The Fox Wife Whose Pranks Cured a Fool: A Qing Dynasty Story of Xiao Cui and Wang Yuanfeng](/posts/the-fox-wife-whose-pranks-cured-a-fool) — proof that the fox in Chinese fiction is philosopher, not monster
+- [The Scholar Who Welcomed a Ghost](/posts/the-man-who-welcomed-a-ghost) — Lü counts off a ghost’s tricks. Xu Nanjin greets a blazing face as if a friend had brought a lamp.
+- [The Young Man Who Sold a Ghost](/posts/the-young-man-who-sold-a-ghost) — Lü knows what ghosts can do. Song Dingbo takes a chance and asks one what it fears.

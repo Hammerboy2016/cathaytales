@@ -226,10 +226,5 @@ In Wu, in this story, they cannot.
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Fisherman Who Drank with a Drowning Ghost: A Qing Dynasty Ghost Story](/posts/the-fisherman-who-drank-with-a-ghost) — another tale of love across boundaries
-- [The Husband Who Broke a Three-Year Promise: A Han Dynasty Ghost Story](/posts/the-husband-who-broke-the-three-year-promise) — a romance that treats death as a minor inconvenience
-- [The Lover Who Came Back for One Night: A Tang Dynasty Ghost Story](/posts/the-lover-who-came-back-for-one-night) — where devotion outlasts the body that held it
-- [The Son Who Cut Off His Own Head for Revenge: A Six Dynasties Ghost Story](/posts/the-son-who-cut-off-his-own-head-for-revenge) — a karmic puzzle where the answer is quieter than you'd expect
-- [The Jade Guanyin Who Chose to Die: A Southern Song Ghost Story](/posts/the-jade-guanyin-who-chose-to-die) — an encounter that blurs the line between haunting and hospitality
+- [Han Ping and His Wife](/posts/the-couple-who-became-mandarin-ducks) — Ziyu’s father refuses the marriage. Another king refuses a shared grave, then challenges the couple to join their tombs.
+- [The Husband Who Broke a Three-Year Promise](/posts/the-husband-who-broke-the-three-year-promise) — Han Zhong returns after three years away. Can Tan Sheng wait that long to see his wife by lamplight?

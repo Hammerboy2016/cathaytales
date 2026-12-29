@@ -176,10 +176,5 @@ Retold by Cathay Tales from Gan Bao's *In Search of the Supernatural*. This is o
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Old Man Who Slept in His Own Coffin: A Six Dynasties Tale](/posts/the-old-man-who-slept-in-his-own-coffin) — another story of a man who arranged the far side of life on his own terms
-- [The Princess Who Came Back for Three Days: A Spring and Autumn Era Ghost Story](/posts/the-princess-who-came-back-for-three-days) — a dead loved one's promise kept across the grave in the same collection
-- [The Husband Who Broke the Three-Year Promise: A Han Dynasty Ghost Tale](/posts/the-husband-who-broke-the-three-year-promise) — what happens when the one who should keep faith does not
-- [The Hunter Who Married the Magistrate's Dead Daughter: A Han-Dynasty Ghost-Marriage Tale](/posts/the-hunter-who-married-the-magistrates-dead-daughter) — the bonds the dead still hold in Han-dynasty imagination
-- [The Skull That Blew Cold Air Through the Mat: A Qing Dynasty Ghost Story](/posts/the-skull-that-blew-cold-air-through-the-mat) — a tale of the dead and the living sharing one room
+- Fan Shi keeps a promise made two years ahead. Can [Tan Sheng](/posts/the-husband-who-broke-the-three-year-promise) keep his for three years with a lamp within reach?
+- A coffin refuses to move until a friend arrives. In [Han Ping and His Wife](/posts/the-couple-who-became-mandarin-ducks), two trees take on the task of bringing separate graves together.

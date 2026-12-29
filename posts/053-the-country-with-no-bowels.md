@@ -228,9 +228,5 @@ The line I think Li Ruzhen is quietly putting under all of this is: *miserliness
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Country Where Everyone Wore a Mask Over the Back of Their Head: A Qing Dynasty Satire](/posts/the-country-of-two-faces) — a Taoist miracle that is also a riddle
-- [The Country Where Your Soul Showed Beneath Your Feet: A Qing Dynasty Satire](/posts/the-country-where-your-soul-showed-beneath-your-feet) — where the Taoist sage is less wizard than mirror
-- [The Country Where Men Bound Their Feet: A Qing Dynasty Satire](/posts/the-country-where-men-bound-their-feet) — a tale of supernatural wit that exposes a very human failing
-- [Nie Xiaoqian, the Ghost Bride of Lan Ruo Temple: A Qing Dynasty Ghost Story](/posts/nie-xiaoqian-the-ghost-bride) — a love story in which the grave is a threshold, not a wall
+- Lin Zhiyang has another question about anatomy in [The Country with a Hole Through Its Chest](/posts/the-country-with-a-hole-through-its-chest). Where do the inhabitants keep their hearts?
+- In [The Country Where Your Soul Showed Beneath Your Feet](/posts/the-country-where-your-soul-showed-beneath-your-feet), Tang Ao looks down to judge a stranger. Everyone rides a little cloud whose color gives them away.

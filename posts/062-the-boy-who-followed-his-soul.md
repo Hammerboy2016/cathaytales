@@ -216,10 +216,5 @@ There is also something quietly radical about A Bao in this story. She begins as
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Man Who Carried a Letter to the Dragon King: A Tang Dynasty Ghost Story](/posts/the-man-who-carried-a-letter-to-the-dragon-king) — another tale of love across boundaries
-- [The Tavern Daughter Who Came Back from Her Grave: A Northern Song Ghost Love Story](/posts/the-tavern-daughter-who-came-back-from-her-grave) — a romance that treats death as a minor inconvenience
-- [The Lover Who Came Back for One Night: A Tang Dynasty Ghost Story](/posts/the-lover-who-came-back-for-one-night) — where devotion outlasts the body that held it
-- [The Disciple Who Wanted to Walk Through Walls: A Qing Dynasty Tale of Daoist Magic](/posts/the-disciple-who-wanted-to-walk-through-walls) — proof that Taoist fiction is philosophy wearing a trickster's mask
-- [The Country Where Even the Tavern Boys Spoke Classical Chinese: A Qing Dynasty Satire](/posts/the-country-where-the-tavern-boys-spoke-classical-chinese) — where the real magic is seeing clearly
+- While Sun’s soul follows A Bao, who is minding his body? In [The Two Lives of Qianniang](/posts/the-soul-that-walked-out-the-door), a father and a lover each know exactly where the same woman is.
+- Try trading Sun’s parrot for [a fighting cricket](/posts/the-cricket-that-cost-a-boy-his-soul). A boy wakes up with a remarkably detailed account of his bouts.

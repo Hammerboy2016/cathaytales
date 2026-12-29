@@ -220,9 +220,5 @@ Lin Zhiyang catches the tone in his voice and does not press. The next chapter, 
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Disciple Who Wanted to Walk Through Walls: A Qing Dynasty Tale of Daoist Magic](/posts/the-disciple-who-wanted-to-walk-through-walls) — a Taoist miracle that is also a riddle
-- [The Country with No Bowels: A Qing Dynasty Satire on Misers](/posts/the-country-with-no-bowels) — where the Taoist sage is less wizard than mirror
-- [The Pillow That Dreamed a Lifetime in a Bowl of Millet: A Tang Dynasty Tale of Borrowed Glory](/posts/the-pillow-that-dreamed-a-lifetime) — a tale of supernatural wit that exposes a very human failing
-- [The Night the Foxes Tried to Saw Down a Tree: A Qing Dynasty Ghost Story](/posts/the-night-the-foxes-tried-to-saw-down-a-tree) — a fox tale that resists the easy moral
+- After his encounter with the schoolgirls, Duo Jiugong goes looking for a learned man his own age in [The Country Where the Teacher Read Every Character Wrong](/posts/the-country-where-the-teacher-read-every-character-wrong).
+- How much of what you read stays with you? In [The Pedant Whose Ghost Friend Saw No Light](/posts/the-pedant-whose-ghost-friend-saw-no-light), a ghost can tell at a glance.

@@ -231,7 +231,7 @@ If this casebook of consequences held you, you might also take:
 
 - [The Fifteen Strings of Cash](/posts/the-fifteen-strings-of-cash) — the other great Sanyan case of a wrongful conviction from circumstantial evidence, where a jest overheard in the wrong place sends two innocents toward the block
 - [The Bruise That Went Soft Under the Magistrate's Thumb](/posts/the-bruise-that-went-soft-under-the-magistrates-thumb) — Judge Li Nangong and the forensic test that tells a fresh mark from a forged one, from the world of Song detective practice
-- [The Flies That Pointed to the Killer](/posts/the-flies-that-pointed-to-the-killer) — a coroner's story in which the insects themselves deliver the verdict
+- [The Flies and the Sickle in Song Ci’s Book of Inquests](/posts/the-flies-that-pointed-to-the-killer) — A bird can change the course of a case. What can a cluster of flies tell an examiner, and what does he already know?
 - [The Silver Needle That Turned Black](/posts/the-silver-needle-that-turned-black) — poison testing, false evidence, and the forensic arts of the old Chinese magistrate
 
 <details class="original-text">

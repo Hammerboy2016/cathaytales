@@ -27,10 +27,11 @@
     "headline": "{{TITLE}}",
     "description": "{{SEO_DESCRIPTION}}",
     "author": {
-      "@type": "Person",
-      "name": "Cathay Tales Editorial"
+      "@type": "Organization",
+      "name": "Cathay Tales"
     },
     "datePublished": "{{DATE}}",
+    "dateModified": "{{UPDATED}}",
     "inLanguage": "en"
   }
   </script>
@@ -77,13 +78,13 @@
   <main class="container">
     <article class="essay">
       <div class="essay-meta-top">
-        <span class="essay-label">Editorial · Long-read</span>
+        <span class="essay-label">Reading guide</span>
         <time datetime="{{DATE}}">{{DATE_FORMATTED}}</time>
       </div>
 
       <h1 class="essay-title">{{TITLE}}</h1>
       <p class="essay-deck">{{DECK}}</p>
-      <p class="essay-byline">By <strong>Cathay Tales Editorial</strong> · <span class="essay-reading-time">{{READING_TIME}} min read</span></p>
+      <p class="essay-byline">By <strong>Cathay Tales</strong> with AI assistance · Revised <time datetime="{{UPDATED}}">{{UPDATED}}</time> · <span class="essay-reading-time">{{READING_TIME}} min read</span></p>
 
       <div class="essay-body">
         {{CONTENT}}

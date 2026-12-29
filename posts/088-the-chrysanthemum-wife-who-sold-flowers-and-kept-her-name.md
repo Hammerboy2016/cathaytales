@@ -155,12 +155,8 @@ I have kept the retelling's spine exactly as Pu Songling laid it, but readers co
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Peony Sisters Who Vanished Into Their Roots](/posts/the-peony-sisters-who-vanished-into-their-roots) — the other great Liaozhai flower-spirit marriage, where doubt destroys what commerce could not
-- [The Scholar Whose Love Brought a Flower Back From the Dead](/posts/the-scholar-whose-love-brought-a-flower-back-from-the-dead) — a white peony, a red camellia, and a love that outlasts the root
-- [The Fox Wife Whose Pranks Cured a Fool](/posts/the-fox-wife-whose-pranks-cured-a-fool) — a Liaozhai shapeshifter who fixes a family and then leaves
-- [The Spendthrift Who Almost Became an Immortal](/posts/the-spendthrift-who-almost-became-an-immortal) — another Qing comic tale of money, morals, and the path not taken
+- Ma would spend his last coin on a rare bloom. [The Old Gardener](/posts/the-old-gardener-and-the-flower-spirits) has a different extravagance. He talks to his flowers, and one night they answer.
+- If selling a chrysanthemum makes Ma uneasy, imagine his relief in [the Country of Gentlemen](/posts/the-country-where-politeness-kills), where customers insist on paying more than the asking price.
 
 <details class="original-text">
 <summary>📜 Original Text in Classical Chinese · 文言原文（《聊斋志异》卷十一·黄英节选）</summary>

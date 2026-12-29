@@ -336,10 +336,5 @@ I don't think it was. I think the cry over the baby is the only line in the whol
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Fox Who Passed the Civil Service Exam: A Qing Dynasty Ghost Story](/posts/the-fox-scholar-who-passed-the-immortal-exam) — a Taoist miracle that is also a riddle
-- [The Country Where Even the Tavern Boys Spoke Classical Chinese: A Qing Dynasty Satire](/posts/the-country-where-the-tavern-boys-spoke-classical-chinese) — where the Taoist sage is less wizard than mirror
-- [The Disciple Who Wanted to Walk Through Walls: A Qing Dynasty Tale of Daoist Magic](/posts/the-disciple-who-wanted-to-walk-through-walls) — a tale of supernatural wit that exposes a very human failing
-- [The Lover Who Came Back for One Night: A Tang Dynasty Ghost Story](/posts/the-lover-who-came-back-for-one-night) — a love story in which the grave is a threshold, not a wall
-- [The Drowned Monk Whose Fists Were Empty: A 13th-Century Chinese Forensic Test](/posts/the-drowned-monk-whose-fists-were-empty) — where the debt is paid not in revenge but in mercy
+- [The Daoist of Mount Lao](/posts/the-disciple-who-wanted-to-walk-through-walls) — Du Zichun must sit still. Wang must cut firewood. How long will either pupil last?
+- [The Pillow Dream at Handan](/posts/the-pillow-that-dreamed-a-lifetime) — Du’s ordeal begins on a tiger skin. At an inn in Handan, a borrowed pillow holds a lifetime of its own.

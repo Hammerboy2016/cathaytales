@@ -143,10 +143,5 @@ I think about this one when I am working too long on a deadline and my own writi
 
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Killer Who Walked Into His Own Execution: A Tang Dynasty Tale of Honor and Murder](/posts/the-killer-who-walked-into-his-own-execution) — a story of karmic debt that refuses simple justice
-- [The Hanged Man Whose Rope Mark Went the Wrong Way: A 13th-Century Chinese Forensic Test](/posts/the-hanged-man-whose-rope-mark-went-the-wrong-way) — a tale where retribution arrives from an unexpected quarter
-- [The Red Umbrella That Made Old Bones Speak: A 13th-Century Forensic Technique](/posts/the-red-umbrella-that-made-old-bones-speak) — proof that karma in these texts is never mechanical
-- [The Night the Foxes Tried to Saw Down a Tree: A Qing Dynasty Ghost Story](/posts/the-night-the-foxes-tried-to-saw-down-a-tree) — a fox tale that resists the easy moral
-- [The Skull That Blew Cold Air Through the Mat: A Qing Dynasty Ghost Story](/posts/the-skull-that-blew-cold-air-through-the-mat) — an encounter that blurs the line between haunting and hospitality
+- [The Scholar Who Welcomed a Ghost](/posts/the-man-who-welcomed-a-ghost) — If books can give off light for ghosts, can a ghost give a scholar enough light to read?
+- [Judge Lu](/posts/the-hell-judge-who-came-over-for-drinks) — The pedant has to coax a verdict out of his friend. Judge Lu reaches for the red ink.

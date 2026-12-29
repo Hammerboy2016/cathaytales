@@ -65,15 +65,11 @@ With that, the ghost said nothing more. Song asked his name, but received no ans
 
 ## Translator's Reflection
 
-I laughed out loud the first time I read this. The setup is almost a joke: man quits corrupt office, dies, gets assigned to corrupt afterlife office, quits *again*. The punchline lands when he's sitting in a freezing cave in the rain and calls it paradise — because at least nobody is plotting against him.
+The magistrate can resign from two jobs. How does he resign from having neighbors?
 
-What I didn't expect is how sad it gets on the second read. He asked not to be reincarnated. That's a serious request in Chinese religious thinking — most souls *want* another turn at life. He was so disgusted by one lifetime of office politics that he chose eternal ghosthood instead. And then the underworld turned out to be the same office with different desks.
+At first he has quite specific complaints. His colleagues compete for money and promotion. At the graveyard the trouble is simply that the other ghosts keep coming and going. By the time Song finds him, one visitor who wants to talk is enough to make him move house.
 
-The Peach Blossom Spring reference at the end is what pushes it from satire into melancholy. In Tao Yuanming's famous fable, a fisherman stumbles into a hidden utopia where people have lived in peace for centuries, untouched by the dynastic wars outside. He leaves, tells the authorities, and they try to find it again — but the entrance has vanished. The ghost is quoting that story at Song: *don't come back and ruin this for me*. He's chosen his own Peach Blossom Spring, and it's a damp cave in the mountains where nothing ever happens. The bar for paradise, for this ghost, is simply: nobody bothering you.
-
-I had to look up 忉利天 — the Trāyastriṃśa Heaven. It's a Buddhist celestial realm, one of the higher heavens, often described as a place of surpassing contentment. The ghost is being deeply ironic: a cold cave is heaven *compared to* the bureaucracy. The joke is on us, not on the cave.
-
-Ji Yun doesn't add a moral. He just gives you the two characters Song wrote on the rock and walks away. I think that's the point — there isn't a lesson. There's just a ghost who wanted to be left alone, and couldn't be, even in death.
+The ghost refuses to give his name. Song happens to have a brush and ink, so he gives the place a name instead. Imagine the next traveler looking for shelter in a storm and finding two large characters at the entrance to an otherwise unremarkable cave. “Ghost in Hiding.” Would you walk on?
 
 ---
 
@@ -117,20 +113,7 @@ Tao Yuanming's *Peach Blossom Spring* has been read as a political allegory sinc
 
 </details>
 
-## Translator's Note
-
-This tale from Ji Yun's *Notes from the Thatched Study* has always struck me for its bureaucratic absurdity and genuine dread. Ji Yun's restraint — he shows the crime and lets karma speak — is its own kind of fury, quieter than any scream.
-
-— *Wang Cai*
-
-
-
 ## Related Tales
 
-If you enjoyed this story, you might also like:
-
-- [The Magistrate Who Climbed Down a Well into Hell: A Qing Dynasty Ghost Story](/posts/the-magistrate-who-climbed-down-into-hell) — a journey into the bureaucracy of the dead
-- [The Scholar Who Died to Take the Exam: A Qing Dynasty Ghost Story](/posts/the-scholar-who-died-to-take-the-exam) — where the underworld runs on the same paperwork as the living
-- [The Hell Judge Who Came Over for Drinks: A Qing Dynasty Ghost Story](/posts/the-hell-judge-who-came-over-for-drinks) — a story of what happens after the last breath — and the first complaint
-- [The Night the Foxes Tried to Saw Down a Tree: A Qing Dynasty Ghost Story](/posts/the-night-the-foxes-tried-to-saw-down-a-tree) — a fox tale that resists the easy moral
-- [The Teacher Whose Entire Wedding Party Was Dead: A Southern Song Ghost Story](/posts/the-teacher-whose-entire-wedding-party-was-dead) — an encounter that blurs the line between haunting and hospitality
+- [The Exam for City God](/posts/the-scholar-who-died-to-take-the-exam) — The ghost in the cave has quit twice. Can a scholar get leave before his first day on the job?
+- [The Man Who Made Himself a God](/posts/the-man-who-made-himself-a-god) — The magistrate flees his noisy neighbors. Jiang Ziwen wants a whole town to build him a shrine.
