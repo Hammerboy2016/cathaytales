@@ -2,8 +2,10 @@
 title: "Judge Lu (陆判) — A Strange Tale from Pu Songling’s Liaozhai"
 slug: "the-hell-judge-who-came-over-for-drinks"
 date: "2026-06-17"
-updated: "2026-12-29"
+updated: "2026-12-30"
 series: "liaozhai"
+author: "Cathay Tales"
+source_book: "Liaozhai Zhiyi (聊斋志异)"
 volume: "Liaozhai Zhiyi (聊斋志异) — Volume II"
 tale_number: 33
 title_zh: "陆判"
@@ -11,14 +13,14 @@ hub: "Afterlife & Underworld"
 dynasty: "Qing"
 tags: ["ghost story", "underworld", "Qing dynasty", "Pu Songling", "Liaozhai", "hell judge", "heart transplant", "head transplant", "friendship", "classical Chinese tale"]
 excerpt: "A scholar dares to invite an underworld judge home. The guest arrives the next evening, drinks ten cups at a stretch and takes a very close interest in his host’s examination essays."
-seo_description: "Read Judge Lu (Lu Pan), Pu Songling’s tale of a new heart and a borrowed head, with an English translation, notes and the classical Chinese text."
+seo_description: "Read Judge Lu (Lu Pan) in English and Chinese. Pu Songling’s judge gives a scholar a new heart. What happens when he gives the man’s wife a dead woman’s head?"
 ---
 
 # Judge Lu (陆判) — A Strange Tale from Pu Songling’s Liaozhai
 
-*Lu Pan (Lù Pàn) · An annotated English translation from Pu Songling’s Strange Tales from a Chinese Studio, volume II*
+*By Pu Songling (蒲松龄) · From [Liaozhai Zhiyi, volume 2](https://zh.wikisource.org/wiki/聊齋志異/第02卷#陸判) · English translation and notes by Cathay Tales with AI assistance. The translation includes the tale and Pu’s closing comment. Some dialogue and descriptions are condensed.*
 
-Zhu Erdan invites a wooden judge to drink with him. By the time Zhu thinks to ask for a favour, the judge has already read his essays and taken matters into his own hands.
+Zhu Erdan carries a wooden judge out of a temple on his back. The next evening the judge comes calling on his own.
 
 *This story includes violence, an attempted sexual assault and two supernatural operations.*
 
@@ -114,7 +116,9 @@ A few nights later there was a knock at midnight. Zhu hurried to let him in. By 
 
 “The thing you asked for has been hard to come by,” said Lu. “I’ve just got hold of a beautiful woman’s head.”
 
-He urged Zhu to hurry inside without waking the dogs or poultry. Zhu was worried about the bolts on the doors, but at a touch from Lu they swung open. In the bedroom Zhu’s wife lay asleep on her side.
+Zhu drew the robe aside to look. The blood on the neck was still wet.
+
+Lu urged him to hurry inside without waking the dogs or poultry. Zhu was worried about the bolts on the doors, but at a touch from Lu they swung open. In the bedroom Zhu’s wife lay asleep on her side.
 
 <details class="content-warning">
 <summary>How Lu made the exchange (description of an injury)</summary>
@@ -135,9 +139,9 @@ She loosened her collar. A red line ran all the way round her neck. Above and be
 
 There was a beautiful young woman in the family of Censor Wu.[^censor] Twice engaged, she had lost both men before the wedding. At nineteen she was still unmarried.
 
-At the Lantern Festival a man spotted her in the crowd at the Ten Kings’ Hall. He found out where she lived, climbed in by ladder at night and cut through her bedroom door. He killed a maid beside the bed and tried to rape the young woman. She fought back and cried out. In a rage he killed her too.
+At the Lantern Festival a man spotted her in the crowd at the Ten Kings’ Hall. He found out where she lived, climbed in by ladder at night and cut through her bedroom door. He killed a maid at the foot of the bed and tried to rape the young woman. She fought back and cried out. In a rage he killed her too.
 
-Her mother heard a faint commotion and sent a maid to look. The whole household was soon awake. They laid the daughter’s body in the hall, her head beside her neck, and the sound of weeping went on all night.
+Her mother heard a faint commotion and sent another maid to look. The sight of the body nearly frightened the maid to death. Soon the whole household was awake. They laid the daughter’s body in the hall, her head beside her neck, and the sound of weeping went on all night.
 
 At dawn they lifted the coverlet. The body was there. The head was gone.
 
@@ -199,7 +203,7 @@ Every few days Zhu came home. Sometimes he stayed the night with his wife. He sa
 
 The boy was clever too. At nine he could write essays. At fifteen he entered the county school, still quite unaware that he had grown up without a living father.
 
-Zhu came less often after that. One evening he told his wife, “This time I’ve come to say goodbye for good.”
+After that the visits grew fewer, until Zhu came only now and then. One evening he told his wife, “This time I’ve come to say goodbye for good.”
 
 “Where are you going?”
 
@@ -215,7 +219,7 @@ He walked out of the gate. The visits stopped.
 
 At twenty-five Wei earned the *jinshi* degree and became an imperial envoy. On his way through Huayin to offer sacrifices at the Western Peak, he saw another procession, with feathered canopies, sweeping into his escort. He looked closely at the man in the carriage. His father.
 
-Wei got down and fell weeping by the roadside. His father halted the carriage.
+Wei dismounted and fell weeping by the roadside. His father halted the carriage.
 
 “You have a good name in office. I can close my eyes in peace.”
 
@@ -225,7 +229,7 @@ Wei stayed on the ground. Zhu ordered the carriage on. It sped away without a ba
 
 Wei tried to follow, but the whole procession scattered like wind. He stood grieving a long while. Then he drew the knife. Exquisite workmanship. A single line was engraved on it.
 
-> Be bold in courage and careful at heart. Let your wit be round and your conduct square.
+> Be bold of spirit and cautious at heart. Let your wits be round and your conduct square.[^knife]
 
 Wei rose to the office of *sima*. He had five sons, Chen, Qian, Mi, Hun and Shen. One night his father came to him in a dream. “Give the knife to Hun.” He did. Hun grew up to head the censorate and earned a reputation for good government.
 
@@ -233,7 +237,11 @@ Wei rose to the office of *sima*. He had five sons, Chen, Qian, Mi, Hun and Shen
 
 What folly, cutting down a crane’s legs to lengthen a duck’s! Yet what ingenuity in the first man who grafted one plant onto another. What, then, shall we say of a man who takes a chisel to the innards and a blade to the neck? Master Lu has beautiful bones under an ugly hide. The last years of the Ming are hardly so long ago. Is Master Lu still in Lingyang? Does he still have his powers? How gladly I would run beside his carriage, whip in hand![^historian]
 
-## A note on the translation
+## Who dreamed it?
+
+When Wu questions him, Zhu tells him his wife dreamed the whole thing. Think back to the bedroom. Which of them was asleep? Which of them stood there holding the head?
+
+The story gives us a second dream with two witnesses. Wu sees his daughter, and so does his wife. They wake with a name the authorities can check. An arrest and a confession follow. Zhu, who could have described the operation from a few inches away, has given Wu the least useful account of it.
 
 Zhu asks whether a **face** can be changed. Lu brings him a **head**. Keeping the two nouns distinct preserves the shock of the answer. The same precision matters in the first operation. A reader can understand *xīn* (心) as the seat of understanding until Lu puts it on the table.
 
@@ -245,22 +253,24 @@ The operations leave matching red lines. Zhu can cover his with his clothes. His
 
 [^panguan]: In *Lù Pàn* (陆判), Lu is the surname and *pàn* is short for *pànguān* (判官), a judicial officer. When Zhu asks, the visitor gives only his surname. The story assigns him no numbered court.
 
-[^heart]: The judge calls the replacement a *huìxīn* (慧心), a heart capable of understanding. The first tangible result is Zhu’s improved memory for what he reads.
+[^heart]: The judge calls the replacement a *huìxīn* (慧心), a heart capable of understanding. After the exchange, ideas come easily and Zhu can remember anything he reads just once.
 
-[^exams]: The story distinguishes a qualifying test, the autumn provincial examination and the metropolitan examination. Lu predicts the limit of Zhu’s success before he takes the first two.
+[^exams]: Zhu places first in the qualifying test (科试). For the autumn provincial exam the texts below differ over the wording of his distinction. Both put him among the leading candidates. Three later attempts at the metropolitan exam end in disqualification. Pu never tells us which rule he broke.
 
 [^censor]: *Shìyù* (侍御) is a title associated with the censorate, whose officers scrutinised official conduct. Wu reports the murder to the local authorities.
 
 [^kin]: The short phrase *wéi wēngxù* (为翁婿) gives the two men a kinship. Pu leaves the women’s reactions to that arrangement unrecorded.
 
+[^knife]: The inscription pairs 大 and 小, big and small, then 圆 and 方, round and square. The advice asks Wei to be daring and attentive to detail, flexible in his thinking and upright in his dealings. The first heart Lu gives the family sits in Zhu’s body. Here 心, “heart,” is engraved on a knife that can pass from father to son.
+
 [^historian]: Pu appends his own comment under the name *Yìshǐshì* (异史氏). The image of the crane and duck also occurs in the [“Webbed Toes” chapter of the Zhuangzi](https://zh.wikisource.org/wiki/莊子/駢拇).
 
 <details class="original-text">
-<summary>📜 Original Text in Classical Chinese · 文言原文</summary>
+<summary>Read the Chinese text · 蒲松龄《聊斋志异》卷二〈陆判〉</summary>
 
-> 陵阳朱尔旦，字小明，性豪放，然素钝，学虽笃，尚未知名。一日文社众饮，或戏之云：「君有豪名，能深夜赴十王殿，负得左廊判官来，众当醵作筵。」盖陵阳有十王殿，神鬼皆以木雕，妆饰如生。东庑有立判，绿面赤须，貌尤狞恶。或夜闻两廊下拷讯声，入者毛皆森竖，故众以此难朱。朱笑起，径去。居无何，门外大呼曰：「我请髯宗师至矣！」众起。俄负判入，置几上，奉觞酹之三。众睹之，瑟缩不安于坐，仍请负去。朱又把酒灌地，祝曰：「门生狂率不文，大宗师谅不为怪。荒舍匪遥，合乘兴来觅饮，幸勿为畛畦。」乃负之去。次日众果招饮，抵暮半醉而归，兴未阑，挑灯独酌。
+> 陵阳朱尔旦，字小明，性豪放，然素钝，学虽笃，尚未知名。一日文社众饮，或戏之云：「君有豪名，能深夜负十王殿左廊下判官来，众当醵作筵。」盖陵阳有十王殿，神鬼皆木雕，妆饰如生。东庑有立判，绿面赤须，貌尤狞恶。或夜闻两廊下拷讯声，入者毛皆森竖，故众以此难朱。朱笑起，径去。居无何，门外大呼曰：「我请髯宗师至矣！」众起。俄负判入，置几上，奉觞酹之三。众睹之，瑟缩不安于坐，仍请负去。朱又把酒灌地，祝曰：「门生狂率不文，大宗师谅不为怪。荒舍匪遥，合乘兴来觅饮，幸勿为畛畦。」乃负之去。次日众果招饮，抵暮半醉而归，兴未阑，挑灯独酌。
 
-> 忽有人搴帘入，视之，则判官也。起曰：「噫，吾殆将死矣！前夕冒渎，今来加斧鑕耶？」判启浓髯微笑曰：「非也。昨蒙高义相订，夜偶暇，敬践达人之约。」朱大悦，牵衣促坐，自起涤器爇火。判曰：「天道温和，可以冷饮。」朱如命，置瓶案上。奔告家人治肴果，妻闻大骇，戒勿出。朱不听，立俟治具以出。易盏交酬，始询姓氏。曰：「我陆姓，无名字。」与谈典故，应答如响。问：「知制艺否？」曰：「妍媸亦颇辨之。阴司诵读，与阳世亦略同。」陆豪饮，一举十觥。朱因竟日饮，遂不觉玉山倾颓，伏几醺睡。比醒，则残烛昏黄，鬼客已去。自是三两日辄一来，情益洽，时抵足卧。朱献窗稿，陆辄红勒之，都言不佳。一夜朱醉先寝，陆犹自酌。忽醉梦中，脏腹微痛。醒而视之，则陆危坐床前，破腔出肠胃，条条整理。愕曰：「夙无仇怨，何以见杀？」陆笑云：「勿惧！我与君易慧心耳。」从容纳肠已，复合之，末以裹足布束朱腰。作用毕，视榻上亦无血迹，腹间觉少麻木。见陆置肉块几上，问之。曰：「此君心也。作文不快，知君之毛窍塞耳。适在冥间，于千万心中，拣得佳者一枚，为君易之，留此以补缺数。」乃起，掩扉去。天明解视，则创缝已合，有线而赤者存焉。自是文思大进，过眼不忘。数日又出稿示陆，陆曰：「可矣。但君福薄，不能大显贵，乡、科而已。」问：「何时？」曰：「今岁必魁。」未几，科试冠军，秋闱果中魁元。同社中诸生素揶揄之，及见闱墨，相视而惊，细询始知其异。共求朱先容，愿纳交陆。陆诺之。众大设以待之。更初陆至，赤髯生动，目炯炯如电。众茫乎无色，齿欲相击，渐引去。
+> 忽有人搴帘入，视之，则判官也。起曰：「噫，吾殆将死矣！前夕冒渎，今来加斧鑕耶？」判启浓髯微笑曰：「非也。昨蒙高义相订，夜偶暇，敬践达人之约。」朱大悦，牵衣促坐，自起涤器爇火。判曰：「天道温和，可以冷饮。」朱如命，置瓶案上。奔告家人治肴果，妻闻大骇，戒勿出。朱不听，立俟治具以出。易盏交酬，始询姓氏。曰：「我陆姓，无名字。」与谈典故，应答如响。问：「知制艺否？」曰：「妍媸亦颇辨之。阴司诵读，与阳世亦略同。」陆豪饮，一举十觥。朱因竟日饮，遂不觉玉山倾颓，伏几醺睡。比醒，则残烛昏黄，鬼客已去。自是三两日辄一来，情益洽，时抵足卧。朱献窗稿，陆辄红勒之，都言不佳。一夜朱醉先寝，陆犹自酌。忽醉梦中，脏腹微痛。醒而视之，则陆危坐床前，破腔出肠胃，条条整理。愕曰：「夙无仇怨，何以见杀？」陆笑云：「勿惧！我与君易慧心耳。」从容纳肠已，复合之，末以裹足布束朱腰。作用毕，视榻上亦无血迹，腹间觉少麻木。见陆置肉块几上，问之。曰：「此君心也。作文不快，知君之毛窍塞耳。适在冥间，于千万心中，拣得佳者一枚，为君易之，留此以补缺数。」乃起，掩扉去。天明解视，则创缝已合，有线而赤者存焉。自是文思大进，过眼不忘。数日又出稿示陆，陆曰：「可矣。但君福薄，不能大显贵，乡、科而已。」问：「何时？」曰：「今岁必魁。」未几，科试冠军，秋闱果中经元。同社中诸生素揶揄之，及见闱墨，相视而惊，细询始知其异。共求朱先容，愿纳交陆。陆诺之。众大设以待之。更初陆至，赤髯生动，目炯炯如电。众茫乎无色，齿欲相击，渐引去。
 
 > 朱乃携陆归饮，既醺，朱曰：「湔肠伐胃，受赐已多。尚有一事相烦，不知可否？」陆便请命。朱曰：「心肠可易，面目想亦可更。予结发人，下体颇亦不恶，但面目不甚佳丽。欲烦君刀斧，如何？」陆笑曰：「诺！容徐以图之。」过数日，半夜来叩门。朱急起延入，烛之，见襟裹一物。诘之，曰：「君曩所嘱，向艰物色。适得美人首，敬报君命。」朱拨视，颈血犹湿。陆力促急入，勿惊禽犬。朱虑门户夜扃。陆至，以手推扉，扉自开。引至卧室，见夫人侧身眠。陆以头授朱抱之，自于靴中出白刃如匕首，按夫人项，着力如切腐状，迎刃而解，首落枕畔。急于朱怀取美人首合项上，详审端正，而后按捺。已而移枕塞肩际，命朱瘗首静所，乃去。朱妻醒觉颈间微麻，面颊甲错，搓之得血片。甚骇，呼婢汲盥。婢见面血狼藉，惊绝，濯之盆水尽赤。举首则面目全非，又骇极。夫人引镜自照，错愕不能自解，朱入告之。因反覆细视，则长眉掩鬓，笑靥承颧，画中人也。解领验之，有红线一周，上下肉色，判然而异。
 
@@ -270,11 +280,13 @@ The operations leave matching red lines. Zhu can cover his with his clothes. His
 
 > 自是三数日辄一来，时而留宿缱绻，家中事就便经纪。子玮方五岁，来辄捉抱，至七八岁，则灯下教读。子亦慧，九岁能文，十五入邑庠，竟不知无父也。从此来渐疏，日月至焉而已。又一夕来谓夫人曰：「今与卿永诀矣。」问：「何往？」曰：「承帝命为太华卿，行将远赴，事烦途隔，故不能来。」母子持之哭，曰：「勿尔！儿已成立，家计尚可存活，岂有百岁不拆之鸾凤耶！」顾子曰：「好为人，勿堕父业。十年后一相见耳。」径出门去，于是遂绝。
 
-> 后玮二十五举进士，官行人。奉命祭西岳道经华阴，忽有舆从羽葆驰冲卤薄。讶之。审视车中人，其父也，下车哭伏道左。父停舆曰：「官声好，我瞑目矣。」玮伏不起。朱促舆行，火驰不顾。去数步回望，解佩刀遣人持赠。遥语曰：「佩之则贵。」玮欲追从，见舆马人从飘忽若风，瞬息不见。痛恨良久。抽刀视之，制极精工，镌字一行，曰：「胆欲大而心欲小，智欲圆而行欲方。」玮后官至司马。生五子，曰沉，曰潜，曰沕，曰浑，曰深。一夕梦父曰：「佩刀宜赠浑也。」从之。浑仕为总宪，有政声。
+> 后玮二十五举进士，官行人。奉命祭西岳道经华阴，忽有舆从羽葆驰冲卤簿。讶之。审视车中人，其父也，下马哭伏道左。父停舆曰：「官声好，我瞑目矣。」玮伏不起。朱促舆行，火驰不顾。去数步回望，解佩刀遣人持赠。遥语曰：「佩之则贵。」玮欲追从，见舆马人从飘忽若风，瞬息不见。痛恨良久。抽刀视之，制极精工，镌字一行，曰：「胆欲大而心欲小，智欲圆而行欲方。」玮后官至司马。生五子，曰沉，曰潜，曰沕，曰浑，曰深。一夕梦父曰：「佩刀宜赠浑也。」从之。浑仕为总宪，有政声。
 
 > 异史氏曰：「断鹤续凫，矫作者妄。移花接木，创始者奇。而况加凿削于心肝，施刀锥于颈项者哉？陆公者，可谓媸皮裹妍骨矣。明季至今，为岁不远，陵阳陆公犹存乎？尚有灵焉否也？为之执鞭，所忻慕焉。」
 
-*Chinese reading text in simplified characters. Compare [Pu Songling, Liaozhai zhiyi, volume II, “Lu Pan”](https://zh.wikisource.org/wiki/聊齋志異/第02卷#陸判). The online text differs in places, including the reading of Zhu’s provincial examination result. The translation leaves his exact placing there open.*
+*This simplified Chinese reading text follows [Gushiwen](https://m.gushiwen.cn/guwen/bookv_6c422dc9f4d0.aspx) with punctuation and paragraph breaks adjusted. In three places it follows [Wikisource](https://zh.wikisource.org/wiki/聊齋志異/第02卷#陸判) and [Shidian Guji](https://www.shidianguji.com/zh/book/LZZYyswPSL/chapter/1mdad3wokcphc). The exam result reads 经元 in place of 魁元, the official procession 卤簿 in place of 卤薄, and Wei dismounts (下马) where Gushiwen has him step down from a carriage (下车).*
+
+*Two other details follow Gushiwen and Shidian Guji. The blood on the neck is still wet (湿), and Lu gives Zhu five days (五日) to live. Wikisource has 温, “warm,” and 王日 at those points.*
 
 </details>
 
