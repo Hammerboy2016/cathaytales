@@ -1,30 +1,29 @@
 # GA4 Daily Report (auto-generated)
-# Generated: 2026-12-28 10:15:34 CST
-# Workflow run: 52208047460
+# Generated: 2027-01-01 11:44:03 CST
+# Workflow run: 53083901085
 # Source: .github/workflows/ga4-daily.yml
 # ---
+[window override] 2026-12-01 ~ 2026-12-31
 ============================================================
   Cathay Tales GA4 数据简报
   Property ID: 540045995
-  日期范围: 2026-11-29 ~ 2026-12-28
+  日期范围: 2026-12-01 ~ 2026-12-31
 ============================================================
 
-📊 概览 (2026-11-29 ~ 2026-12-28)
+📊 概览 (2026-12-01 ~ 2026-12-31)
 ------------------------------------------------------------
-  活跃用户 (Active Users)     : 580
-  新用户 (New Users)          : 578
-  会话数 (Sessions)           : 601
-  页面浏览 (Page Views)       : 619
-  每会话 PV (Pages/Session)   : 1.03
-  人均参与时长                 : 8.4 秒 (0.1 分)
-  参与率 (Engagement Rate)    : 13.3%
-  跳出率 (Bounce Rate)        : 86.7%
+  活跃用户 (Active Users)     : 624
+  新用户 (New Users)          : 621
+  会话数 (Sessions)           : 651
+  页面浏览 (Page Views)       : 675
+  每会话 PV (Pages/Session)   : 1.04
+  人均参与时长                 : 8.6 秒 (0.1 分)
+  参与率 (Engagement Rate)    : 15.4%
+  跳出率 (Bounce Rate)        : 84.6%
 
-📈 每日趋势 (2026-11-29 ~ 2026-12-28)
+📈 每日趋势 (2026-12-01 ~ 2026-12-31)
 ------------------------------------------------------------
   日期                 活跃      新用户       会话       PV
-  2026-11-29         27       27       29       28
-  2026-11-30         19       19       19       19
   2026-12-01         14       14       14       16
   2026-12-02         19       19       20       21
   2026-12-03         13       13       13       13
@@ -52,16 +51,19 @@
   2026-12-25         18       18       18       18
   2026-12-26         22       22       24       23
   2026-12-27         12       12       12       12
-  2026-12-28          5        5        5        5
+  2026-12-28         19       18       19       20
+  2026-12-29         26       25       29       36
+  2026-12-30         22       20       22       21
+  2026-12-31         31       31       31       31
 
-📄 Top 10 页面 (2026-11-29 ~ 2026-12-28)
+📄 Top 10 页面 (2026-12-01 ~ 2026-12-31)
 ------------------------------------------------------------
    1. /
       Cathay Tales — Classical Chinese Tales i
-      PV=145  独立访客=142  人均停留=9s
+      PV=182  独立访客=173  人均停留=9s
    2. /posts/the-fox-girl-who-laughed-at-everything
       The Fox Girl Who Laughed at Everything: 
-      PV=21  独立访客=21  人均停留=16s
+      PV=20  独立访客=20  人均停留=17s
    3. /posts/the-hell-judge-who-came-over-for-drinks
       The Hell Judge Who Came Over for Drinks:
       PV=16  独立访客=8  人均停留=133s
@@ -73,72 +75,72 @@
       PV=12  独立访客=12  人均停留=11s
    6. /posts/the-pedant-whose-ghost-friend-saw-no-light
       The Pedant Whose Ghost Friend Saw No Lig
-      PV=12  独立访客=12  人均停留=9s
+      PV=11  独立访客=11  人均停留=10s
    7. /posts/the-philosopher-who-faked-his-death-to-test-his-wife
       The Philosopher Who Faked His Death to T
       PV=10  独立访客=7  人均停留=23s
    8. /posts/the-silence-that-was-worth-three-fortunes
       The Silence That Was Worth Three Fortune
-      PV=9  独立访客=9  人均停留=0s
-   9. /posts/the-scholar-who-died-to-take-the-exam
-      The Scholar Who Died to Take the Exam: A
-      PV=8  独立访客=8  人均停留=3s
-  10. /posts/the-white-snake-buried-beneath-thunder-peak-pagoda
-      The White Snake Buried Beneath Thunder P
-      PV=8  独立访客=8  人均停留=4s
+      PV=8  独立访客=8  人均停留=0s
+   9. /hubs/karma-and-retribution
+      Chinese Tales of Karma & Retribution — C
+      PV=7  独立访客=7  人均停留=3s
+  10. /posts/the-governor-of-nanke
+      The Governor of Nanke: A Tang Dynasty Dr
+      PV=7  独立访客=7  人均停留=1s
 
 ⭐ Top 20 页面参与度（按总停留时长排）
 ----------------------------------------------------------------------
   路径                                              PV   UV       人均      跳出率      质量分
-  /                                              145  142    8.9s   70.8% 🔻  3.7
-  /posts/the-hell-judge-who-came-over-for-drin    16    8  132.8s   66.7% 🔥 14.4
+  /                                              182  173    9.1s   67.6% 🔻  4.0
+  /posts/the-hell-judge-who-came-over-for-drin    17    9  118.0s   68.8% 🔥 13.0
   /posts/the-killer-who-walked-into-his-own-ex     3    3  301.3s   66.7% 🔥 28.4
-  /posts/the-fox-girl-who-laughed-at-everythin    21   21   15.9s   90.5% 🔻  2.3
+  /posts/the-fox-girl-who-laughed-at-everythin    20   20   16.6s   90.0% 🔻  2.4
   /posts/the-philosopher-who-faked-his-death-t    10    7   23.7s   50.0% ✓   7.0
   /hubs/fox-spirits                               12   12   10.8s   50.0% ✓   5.9
-  /posts/the-pedant-whose-ghost-friend-saw-no-    12   12    9.3s   91.7% 🔻  1.6
-  /hubs/hauntings                                  5    5   21.2s   60.0% ✓   5.8
+  /hubs/hauntings                                  6    6   20.8s   50.0% ✓   6.7
+  /posts/the-pedant-whose-ghost-friend-saw-no-    11   11    9.8s   90.9% 🔻  1.7
   /posts/the-fox-woman-who-kept-her-vow           13   11    7.1s   85.7% 🔻  2.0
-  /posts/the-boy-who-followed-his-soul             4    4   14.8s   50.0% ✓   6.2
-  /posts/the-cat-that-grew-fangs-in-the-moonli     3    3   15.0s   66.7% 🔻  4.6
+  /posts/the-consort-behind-the-curtain            3    3   19.7s  100.0% 🔻  1.6
+  /posts/the-cat-that-grew-fangs-in-the-moonli     4    4   11.2s   75.0% 🔻  3.4
   /classics/zizhi-tongjian/themes/                 2    1   44.0s    0.0% 🔥 13.7
-  /hubs/afterlife-and-underworld                   7    7    5.6s   71.4% 🔻  3.3
+  /posts/the-old-gardener-and-the-flower-spiri     4    4   10.0s   50.0% ✓   5.8
   /posts/hubs/posts/hubs/classics/hubs/hubs/hu     1    1   37.0s    0.0% 🔥 13.1
-  /posts/the-white-snake-buried-beneath-thunde     8    8    4.0s   87.5% 🔻  1.6
-  /posts/the-painted-skin                          5    5    5.8s   80.0% 🔻  2.5
+  /posts/the-white-snake-buried-beneath-thunde     9    9    3.6s   88.9% 🔻  1.4
+  /essays/                                         6    6    5.0s   50.0% ✓   5.4
+  /posts/the-painted-skin                          6    6    4.8s   83.3% 🔻  2.1
   /posts/essays/posts/posts/essays/hubs/classi     1    1   28.0s    0.0% 🔥 12.3
   /contact                                         4    4    6.8s   75.0% 🔻  3.1
-  /classics/zizhi-tongjian/themes/hubs/hubs/hu     1    1   23.0s    0.0% 🔥 11.9
-  /posts/classics/posts/hubs/posts/posts/posts     1    1   23.0s    0.0% 🔥 11.9
+  /posts/the-drowned-monk-whose-fists-were-emp     3    3    8.0s   66.7% 🔻  4.0
 
 🛬 Top 15 着陆页（用户进站第一页 = SEO/外链入口）
 ----------------------------------------------------------------------
   路径                                                会话     用户      参与率       人均
-  /                                                143    141   28.7%   10.1s
-  /posts/the-fox-girl-who-laughed-at-everythin      20     20    5.0%   16.6s
-  /posts/the-hell-judge-who-came-over-for-drin      14      7   28.6%  152.6s
+  /                                                174    171   30.5%   10.0s
+  /posts/the-fox-girl-who-laughed-at-everythin      19     19    5.3%   17.5s
+  /posts/the-hell-judge-who-came-over-for-drin      15      8   26.7%  133.5s
   /posts/the-fox-woman-who-kept-her-vow             13     11   15.4%    7.1s
-  /posts/the-pedant-whose-ghost-friend-saw-no-      12     12    8.3%    9.3s
+  /posts/the-fifteen-strings-of-cash                11     11    9.1%    1.6s
+  /posts/the-pedant-whose-ghost-friend-saw-no-      11     11    9.1%    9.8s
   /hubs/fox-spirits                                  9      9   33.3%    7.2s
   /posts/the-philosopher-who-faked-his-death-t       9      7   55.6%   23.7s
-  /posts/the-silence-that-was-worth-three-fort       9      9   11.1%    0.1s
-  /posts/the-scholar-who-died-to-take-the-exam       8      8    0.0%    2.8s
-  (not set)                                          7      3    0.0%    3.0s
+  /posts/the-silence-that-was-worth-three-fort       8      8    0.0%    0.0s
+  /posts/the-white-snake-buried-beneath-thunde       8      8    0.0%    0.0s
+  (not set)                                          7      4   14.3%    3.0s
   /hubs/karma-and-retribution                        7      7   14.3%    2.9s
-  /posts/the-fifteen-strings-of-cash                 7      7   14.3%    2.1s
   /posts/the-governor-of-nanke                       7      7    0.0%    0.7s
-  /posts/the-white-snake-buried-beneath-thunde       7      7    0.0%    0.0s
-  /hubs/afterlife-and-underworld                     6      6   16.7%    2.7s
+  /posts/the-painted-skin                            6      6   16.7%    4.8s
+  /classics                                          5      5    0.0%    0.0s
 
-🚀 Top 10 流量来源 (2026-11-29 ~ 2026-12-28)
+🚀 Top 10 流量来源 (2026-12-01 ~ 2026-12-31)
 ------------------------------------------------------------
   来源 / 媒介                                   会话       用户       参与会话
-  (direct) / (none)                        537      533         55
-  google / organic                          38       23         16
-  chatgpt.com / ai-assistant                 7        7          3
+  (direct) / (none)                        590      579         76
+  google / organic                          37       23         15
+  chatgpt.com / ai-assistant                 5        5          3
   aocr.org / referral                        4        4          0
+  (not set) / (not set)                      3        3          0
   facebook.com / referral                    3        3          3
-  (not set) / (not set)                      2        2          0
   l.meta.ai / referral                       2        1          0
   bing / organic                             1        1          1
   cn.bing.com / referral                     1        1          1
@@ -146,106 +148,99 @@
 
 🔗 真渠道细分（剔除 direct/google/(not set)）
 ----------------------------------------------------------------------
-  来源                 媒介         落地页                              会话   用户       人均
-  chatgpt.com        ai-assist  /                                 5    5   37.8s
+  暂无真渠道流量（除 direct/google 外都是空）
 
-🔍 来源 × 国家交叉 (Top 20, 2026-11-29 ~ 2026-12-28)
+🔍 来源 × 国家交叉 (Top 20, 2026-12-01 ~ 2026-12-31)
 ----------------------------------------------------------------------
   来源                   国家                       会话     用户     参与       人均时长
-  (direct)             Singapore               265    265      0      0.0s
-  (direct)             United States            85     84     16      5.5s
-  (direct)             China                    61     61      1      0.2s
-  (direct)             Brazil                   16     16      3      8.3s
-  (direct)             United Kingdom           16     16      5      8.4s
+  (direct)             Singapore               277    277      0      0.0s
+  (direct)             United States           109    108     20      4.9s
+  (direct)             China                    50     50      0      0.3s
+  (direct)             United Kingdom           28     23     11     10.4s
+  (direct)             France                   20     20      8     11.1s
+  (direct)             Brazil                   16     16      6     11.8s
   google               United States            16      8      4     14.5s
-  (direct)             France                   12     12      6     13.0s
-  (direct)             Germany                  10     10      2     94.1s
-  (direct)             Hong Kong                 4      4      0      0.0s
-  (direct)             Indonesia                 4      4      0      0.8s
+  (direct)             Germany                   8      8      2    116.9s
+  (direct)             Hong Kong                 7      7      1      2.4s
+  (direct)             India                     5      5      0      7.6s
+  (direct)             Indonesia                 5      5      1      4.4s
   (direct)             Japan                     4      4      0      0.0s
   (direct)             Norway                    4      2      2     32.5s
-  (direct)             Pakistan                  4      4      1      8.5s
   aocr.org             United States             4      4      0      0.0s
   google               Greece                    4      1      2    153.0s
-  (direct)             Argentina                 3      3      0      4.3s
   (direct)             Bangladesh                3      3      1     10.0s
+  (direct)             Colombia                  3      3      3     22.7s
   (direct)             Ethiopia                  3      3      2      9.3s
-  (direct)             India                     3      3      0      8.0s
+  (direct)             Pakistan                  3      3      1     11.3s
   (direct)             Peru                      3      3      2     12.7s
 
-🌏 Top 10 国家 (2026-11-29 ~ 2026-12-28)
+🌏 Top 10 国家 (2026-12-01 ~ 2026-12-31)
 ------------------------------------------------------------
-   1. Singapore                 用户=   268  会话=   269
-   2. United States             用户=   106  会话=   116
-   3. China                     用户=    63  会话=    63
-   4. Brazil                    用户=    16  会话=    16
-   5. United Kingdom            用户=    16  会话=    16
-   6. France                    用户=    12  会话=    12
-   7. Germany                   用户=    11  会话=    11
-   8. India                     用户=     6  会话=     6
-   9. Indonesia                 用户=     5  会话=     5
-  10. Bangladesh                用户=     4  会话=     4
+   1. Singapore                 用户=   280  会话=   280
+   2. United States             用户=   128  会话=   138
+   3. China                     用户=    52  会话=    52
+   4. United Kingdom            用户=    23  会话=    28
+   5. France                    用户=    20  会话=    20
+   6. Brazil                    用户=    16  会话=    16
+   7. Germany                   用户=     9  会话=     9
+   8. Hong Kong                 用户=     7  会话=     8
+   9. India                     用户=     7  会话=     7
+  10. Indonesia                 用户=     6  会话=     6
 
 👥 新 vs 老用户对比（粘性指标）
 ----------------------------------------------------------------------
   类型                  用户     会话    PV       人均时长     人均PV
-  new                580    580   603      8.4s     1.04
-  returning            7     12    11      1.4s     1.57
-  (not set)            0      9     5      0.0s     0.00
+  new                623    624   647      8.5s     1.04
+  returning           10     19    24     10.5s     2.40
+  (not set)            0      7     4      0.0s     0.00
 
-📱 设备分布 (2026-11-29 ~ 2026-12-28)
+📱 设备分布 (2026-12-01 ~ 2026-12-31)
 ------------------------------------------------------------
-  desktop      用户=   499 (86.0%)  会话=   507
-  mobile       用户=    78 (13.4%)  会话=    91
+  desktop      用户=   551 (88.3%)  会话=   564
+  mobile       用户=    70 (11.2%)  会话=    83
   tablet       用户=     3 (0.5%)  会话=     3
 
 🕐 24 小时流量分布（UTC，北京时间 +8）
 ----------------------------------------------------------------------
    UTC    北京    用户    会话   PV  柱状(PV)
-     0    8:00    22    23   22  ████████████████
-     1    9:00    20    20   19  ██████████████
+     0    8:00    32    33   36  ███████████████████████████
+     1    9:00    28    28   27  ████████████████████
      2   10:00    20    21   20  ███████████████
-     3   11:00    20    20   28  █████████████████████
-     4   12:00    15    15   17  █████████████
-     5   13:00    16    16   16  ████████████
-     6   14:00    26    26   28  █████████████████████
-     7   15:00    33    33   35  ██████████████████████████
+     3   11:00    21    21   29  █████████████████████
+     4   12:00    14    14   16  ████████████
+     5   13:00    17    17   17  ████████████
+     6   14:00    31    31   33  ████████████████████████
+     7   15:00    36    36   38  ████████████████████████████
      8   16:00    18    18   18  █████████████
-     9   17:00    19    19   19  ██████████████
-    10   18:00    18    18   17  █████████████
-    11   19:00    31    31   31  ███████████████████████
-    12   20:00    21    21   20  ███████████████
-    13   21:00    20    20   20  ███████████████
-    14   22:00    32    33   33  █████████████████████████
-    15   23:00    25    25   27  ████████████████████
-    16    0:00    30    32   31  ███████████████████████
-    17    1:00    26    27   28  █████████████████████
-    18    2:00    27    27   27  ████████████████████
-    19    3:00    32    34   32  ████████████████████████
-    20    4:00    30    30   30  ███████████████████████
-    21    5:00    32    32   33  █████████████████████████
-    22    6:00    35    35   39  ██████████████████████████████
-    23    7:00    28    29   29  ██████████████████████
+     9   17:00    23    23   23  █████████████████
+    10   18:00    20    20   19  ██████████████
+    11   19:00    34    34   34  █████████████████████████
+    12   20:00    23    23   22  ████████████████
+    13   21:00    22    22   22  ████████████████
+    14   22:00    36    37   38  ████████████████████████████
+    15   23:00    30    30   32  ████████████████████████
+    16    0:00    32    32   32  ████████████████████████
+    17    1:00    29    30   31  ███████████████████████
+    18    2:00    21    21   21  ███████████████
+    19    3:00    33    35   33  ████████████████████████
+    20    4:00    34    34   34  █████████████████████████
+    21    5:00    25    26   30  ██████████████████████
+    22    6:00    36    36   40  ██████████████████████████████
+    23    7:00    29    31   30  ██████████████████████
 
 📅 周几流量分布（0=周日, 6=周六）
 ----------------------------------------------------------------------
   星期        用户    会话    PV       人均时长  柱状(PV)
-  周日       106   109   108     11.5s  █████████████████████████
-  周一        93    96    97     10.8s  ██████████████████████
-  周二        76    82    83      5.8s  ███████████████████
-  周三        62    64    65     11.8s  ███████████████
-  周四        70    71    82      7.4s  ██████████████████
-  周五        81    83    83      3.1s  ███████████████████
-  周六        94    96   101      7.9s  ███████████████████████
+  周日        79    80    80     14.7s  ████████████████
+  周一        88    91    93     11.9s  ███████████████████
+  周二       102   111   119      6.3s  █████████████████████████
+  周三        84    86    86      9.9s  ██████████████████
+  周四       101   102   113      7.0s  ███████████████████████
+  周五        81    83    83      3.1s  █████████████████
+  周六        94    96   101      7.9s  █████████████████████
 
-🌐 每日 × 国家（bot 识别，2026-11-29 ~ 2026-12-28）
+🌐 每日 × 国家（bot 识别，2026-12-01 ~ 2026-12-31）
 ------------------------------------------------------------
-  2026-11-29 | China                  users=  10 sess=  10 eng=  0
-  2026-11-29 | Singapore              users=   5 sess=   6 eng=  0
-  2026-11-29 | Brazil                 users=   3 sess=   3 eng=  0
-  2026-11-30 | China                  users=   6 sess=   6 eng=  1
-  2026-11-30 | Singapore              users=   6 sess=   6 eng=  0
-  2026-11-30 | United States          users=   3 sess=   3 eng=  0
   2026-12-01 | Brazil                 users=   3 sess=   3 eng=  1
   2026-12-01 | United States          users=   3 sess=   3 eng=  1
   2026-12-02 | Singapore              users=  10 sess=  10 eng=  0
@@ -302,29 +297,40 @@
   2026-12-26 | United States          users=   6 sess=   6 eng=  3
   2026-12-27 | Singapore              users=   5 sess=   5 eng=  0
   2026-12-27 | France                 users=   3 sess=   3 eng=  1
+  2026-12-28 | United States          users=   7 sess=   7 eng=  1
+  2026-12-28 | Singapore              users=   5 sess=   5 eng=  0
+  2026-12-28 | United Kingdom         users=   3 sess=   3 eng=  1
+  2026-12-29 | United States          users=   7 sess=   7 eng=  0
+  2026-12-29 | France                 users=   5 sess=   5 eng=  1
+  2026-12-29 | Singapore              users=   4 sess=   4 eng=  0
+  2026-12-29 | United Kingdom         users=   4 sess=   7 eng=  4
+  2026-12-30 | Singapore              users=   7 sess=   7 eng=  0
+  2026-12-30 | United Kingdom         users=   3 sess=   3 eng=  1
+  2026-12-31 | United States          users=  13 sess=  13 eng=  3
+  2026-12-31 | Singapore              users=   9 sess=   9 eng=  0
 
 🎯 增长信号分析（旺财自动总结）
 ----------------------------------------------------------------------
 
   🔥 应该放大（高质量+有流量，质量分≥10）：
-    /posts/the-hell-judge-who-came-over-for-drinks     质量14.4 停留133s PV16
+    /posts/the-hell-judge-who-came-over-for-drinks     质量13.0 停留118s PV17
 
   🔻 哑火警告（流量有但质量低，需复盘标题/开篇/选材）：
-    /posts/the-fox-girl-who-laughed-at-everything      质量2.3 停留16s PV21
+    /posts/the-fox-girl-who-laughed-at-everything      质量2.4 停留17s PV20
     /posts/the-fox-woman-who-kept-her-vow              质量2.0 停留7s PV13
-    /posts/the-pedant-whose-ghost-friend-saw-no-light  质量1.6 停留9s PV12
-    /posts/the-silence-that-was-worth-three-fortunes   质量1.1 停留0s PV9
-    /posts/the-scholar-who-died-to-take-the-exam       质量0.2 停留3s PV8
+    /posts/the-fifteen-strings-of-cash                 质量1.0 停留2s PV11
+    /posts/the-pedant-whose-ghost-friend-saw-no-light  质量1.7 停留10s PV11
+    /posts/the-white-snake-buried-beneath-thunder-peak 质量1.4 停留4s PV9
 
   💎 潜力股（质量高但流量低，应外推到 Medium/Reddit）：
     暂无
 
   🗂️  Hub 引流健康度：
     /hubs/fox-spirits                                  PV12 UV12 停留11s
-    /hubs/afterlife-and-underworld                     PV7 UV7 停留6s
     /hubs/karma-and-retribution                        PV7 UV7 停留3s
-    /hubs/hauntings                                    PV5 UV5 停留21s
-    /hubs/love-across-death                            PV5 UV5 停留0s
-    /hubs/taoist-marvels                               PV4 UV4 停留0s
+    /hubs/hauntings                                    PV6 UV6 停留21s
+    /hubs/afterlife-and-underworld                     PV5 UV5 停留5s
+    /hubs/taoist-marvels                               PV5 UV5 停留0s
+    /hubs/love-across-death                            PV4 UV4 停留0s
 
 ============================================================
